@@ -6,6 +6,7 @@ const Seed = preload("res://scripts/data/world_seed.gd")
 const Fixture = preload("res://scripts/builder/builder_fixture.gd")
 static var rules: Dictionary = Seed.read_json("res://data/team_multiplayer.json")
 var socket := WebSocketPeer.new()
+var health := ConnectionHealth.new()
 var synchronized := false
 var status := "Team multiplayer offline"
 var members: Dictionary = {}
@@ -69,11 +70,13 @@ func configure(world_url: String, headers: PackedStringArray, tls_options: TLSOp
 func set_world(id: String, epoch: int, profile: Dictionary) -> void:
 	if id != authority_id or epoch != generation or profile.researcher_id != self_id:
 		suspend("Team resynchronizing")
+		_blocked = false
 		authority_id = id
 		generation = epoch
 		self_id = profile.researcher_id
 
 func suspend(reason: String = "Team disconnected") -> void:
+	health.stop(reason, _blocked)
 	socket.close()
 	synchronized = false
 	members.clear()
@@ -92,6 +95,7 @@ func close() -> void:
 	_headers.clear()
 	_tls_options = null
 	suspend("Team multiplayer offline")
+	health.reset()
 
 func rejoin() -> void:
 	_blocked = false
@@ -104,6 +108,7 @@ func poll(delta: float, ready: bool) -> void:
 		if synchronized or socket.get_ready_state() != WebSocketPeer.STATE_CLOSED: suspend()
 		return
 	socket.poll()
+	health.observe(socket)
 	_elapsed += delta
 	_last_packet += delta
 	var state: int = socket.get_ready_state()
@@ -139,7 +144,7 @@ func poll(delta: float, ready: bool) -> void:
 			socket.outbound_buffer_size = 4096
 			socket.max_queued_packets = 8
 			socket.handshake_headers = _headers
-			socket.connect_to_url(_url, _tls_options)
+			health.start(socket.connect_to_url(_url, _tls_options))
 			_last_packet = 0.0
 			_retry = 2.0
 			status = "Connecting to research team"
@@ -173,6 +178,7 @@ func handle(packet: Dictionary) -> void:
 	_signature = signature
 	members = peers
 	synchronized = true
+	health.confirm()
 	status = "%s / %d online" % [rules.team_name, members.size()]
 	changed.emit()
 

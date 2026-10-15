@@ -147,3 +147,12 @@ Next recommended task:
 - Fence authority, world generation and session. Verify duplicate-identity replacement, idle expiry, reconnect history, no disconnected send queue, and no automatic pending-message replay.
 - Clear chat on reset, restore, restart and identity changes; preserve offline play and save version 10. Test actual reset/restore routes and unchanged viewer mutation permissions.
 - Reuse existing private LAN/TLS/Host/Origin/peer policies. Record in-process verification honestly; do not claim live TCP or graphical acceptance without a successful run.
+
+## Milestone 21 — Shared session readiness
+
+- Present world, selected regions, presence and chat together. Distinguish configured, connecting, awaiting baseline, ready, blocked and cached states. Require open transport plus current validated scope before claiming readiness.
+- Show authenticated identity/role only after confirmation. Preserve offline controls, viewer permissions and one world authority. A failed optional channel cannot disable a healthy world.
+- Offer independent region/presence/chat recovery and a world reconnect that rejects unconfirmed requests without replay. Preserve credentials/TLS privately and keep confirmed caches read-only while disconnected.
+- Bound issue/attempt observations and public status output. Exclude credentials, headers, raw errors/close reasons, private paths, chat text and full state. Use actionable local configuration hints and honest unknown-cause transport failures.
+- Refresh visible status without requiring simulation clock events. Test real panel controls, keyboard/selectable status, offline switching and pending-request cancellation.
+- Provide read-only LAN client-file preflight and a guided two-machine acceptance procedure. Never derive verified LAN acceptance from local files, synthetic open-socket inputs or a single client's readiness.

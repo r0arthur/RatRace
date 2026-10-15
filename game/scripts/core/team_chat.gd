@@ -7,6 +7,7 @@ const Fixture = preload("res://scripts/builder/builder_fixture.gd")
 static var rules: Dictionary = Seed.read_json("res://data/team_chat.json")
 const REASONS := ["invalid_message", "chat_resync_required", "chat_session_replaced", "chat_rate_limited", "chat_request_conflict", "chat_sequence_exhausted"]
 var socket := WebSocketPeer.new()
+var health := ConnectionHealth.new()
 var synchronized := false
 var status := "Team chat offline"
 var delivery := ""
@@ -94,6 +95,7 @@ func set_world(id: String, epoch: int, identity: Dictionary) -> void:
 		profile = identity.duplicate(true)
 
 func suspend(reason: String = "Team chat disconnected / cached history", clear_history: bool = false) -> void:
+	health.stop(reason, _blocked)
 	socket.close()
 	synchronized = false
 	session_id = ""
@@ -118,6 +120,7 @@ func close() -> void:
 	authority_id = ""
 	generation = -1
 	profile = {}
+	health.reset()
 
 func rejoin() -> void:
 	_blocked = false
@@ -172,6 +175,7 @@ func handle(packet: Dictionary) -> void:
 	_signature = signature
 	messages = packet.messages.duplicate(true)
 	synchronized = true
+	health.confirm()
 	status = "Private team chat / viewers and operators can send"
 	if not pending.is_empty() and packet.result.request_id == pending and packet.result.status != "idle":
 		if packet.result.status == "accepted":
@@ -191,6 +195,7 @@ func poll(delta: float, ready: bool) -> void:
 		if synchronized or socket.get_ready_state() != WebSocketPeer.STATE_CLOSED: suspend()
 		return
 	socket.poll()
+	health.observe(socket)
 	_last_packet += delta
 	_ping += delta
 	if not pending.is_empty():
@@ -229,7 +234,7 @@ func poll(delta: float, ready: bool) -> void:
 			socket.outbound_buffer_size = 4096
 			socket.max_queued_packets = 2
 			socket.handshake_headers = _headers
-			socket.connect_to_url(_url, _tls_options)
+			health.start(socket.connect_to_url(_url, _tls_options))
 			_last_packet = 0.0
 			_ping = 0.0
 			_retry = 2.0

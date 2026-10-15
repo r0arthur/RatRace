@@ -10,6 +10,7 @@ const RegionFeed = preload("res://scripts/regions/regional_stream.gd")
 var region_feed := RegionFeed.new()
 var team_feed := TeamPresence.new()
 var chat_feed := TeamChat.new()
+var health := ConnectionHealth.new()
 var socket := WebSocketPeer.new()
 var connected := false
 var status := "Backend connecting / read-only"
@@ -33,6 +34,7 @@ func open(url: String, token: String = "", certificate_path: String = "", finger
 	close()
 	var connection: Dictionary = BackendEndpoint.plan(url, token, certificate_path, fingerprint)
 	if not connection.error.is_empty():
+		health.stop(connection.error)
 		_set_status(connection.error)
 		return false
 	_url = url
@@ -54,7 +56,7 @@ func _connect() -> void:
 	socket.outbound_buffer_size = MAX_PACKET
 	socket.max_queued_packets = 64
 	socket.handshake_headers = _headers
-	socket.connect_to_url(_url, _tls_options)
+	health.start(socket.connect_to_url(_url, _tls_options))
 	_last_packet = 0.0
 	_retry = _backoff
 	_set_status("Backend connecting / read-only")
@@ -75,6 +77,13 @@ func close() -> void:
 	socket.close()
 	_queue.clear()
 	_pending.clear()
+	health.reset()
+
+func retry_world() -> void:
+	if _url.is_empty(): return
+	_disconnect("Backend manual retry / read-only")
+	_backoff = 1.0
+	_retry = 0.0
 
 func poll(delta: float) -> void:
 	team_feed.poll(delta, connected and researcher_session.mode == "shared")
@@ -82,6 +91,7 @@ func poll(delta: float) -> void:
 	region_feed.poll(delta)
 	if _url.is_empty(): return
 	socket.poll()
+	health.observe(socket)
 	_last_packet += delta
 	var state: int = socket.get_ready_state()
 	if state == WebSocketPeer.STATE_OPEN:
@@ -110,6 +120,7 @@ func poll(delta: float) -> void:
 		_disconnect("Backend connection failed / read-only")
 
 func _disconnect(reason: String) -> void:
+	health.stop(reason)
 	team_feed.suspend()
 	chat_feed.suspend()
 	connected = false
@@ -173,6 +184,7 @@ func _handle(packet: Dictionary) -> void:
 		authority_id = packet.authority_id
 		generation = int(packet.generation)
 		connected = true
+		health.confirm()
 		researcher_session = profile.duplicate(true)
 		collaboration = shared.duplicate(true)
 		team_feed.set_world(authority_id, generation, researcher_session)

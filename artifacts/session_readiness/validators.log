@@ -1,0 +1,130 @@
+validate_aquacore.py : 0
+PASS baseline: 428 causal events, validated dependencies, process projection and comparison metrics
+PASS backup_available: 486 causal events, validated dependencies, process projection and comparison metrics
+PASS backup_unavailable: 536 causal events, validated dependencies, process projection and comparison metrics
+PASS baseline vs working/failed backup has measured, bounded service consequences
+PASS active_snapshot includes synthetic incident, process and workflow evidence
+PASS maintenance_snapshot includes synthetic incident, process and workflow evidence
+
+validate_builder.py : 0
+PASS bank example: schema, model separation, staff, schedules and provider references
+PASS fixture.json: 4 portable facilities
+PASS backend_fixture.json: 2 portable facilities
+PASS snapshot.json: 4 materialized configurations with creation evidence
+PASS backend_snapshot.json: 2 materialized configurations with creation evidence
+
+validate_capacity.py : 0
+PASS capacity model: independent stock/queue recurrence, 100 pressure samples, source recovery, complete closure, ten stream packets and four-country worker parity
+
+validate_city_streaming.py : 0
+PASS city streaming: bounded residency, twelve stable reload round trips, unchanged authority, three actual graphical views
+
+validate_companies.py : 0
+PASS company schema, data copies, 8 buildings, 56 identities, model profiles, schedules and relationship scopes
+PASS 1104 causal business events, bounded independent memories, all company workflows and unchanged original facilities
+
+validate_config.py : 0
+PASS Bounded multi-sector model
+PASS Regional simulation and streaming limits
+PASS Illustrative capacity, buffer and work queues
+PASS Bounded local research team multiplayer
+PASS Bounded individual population
+PASS Presentation-only city geometry streaming
+PASS Scoped research lab
+PASS Builder plots and capabilities
+PASS Portable conventional-bank example
+PASS World seed
+PASS AquaCore facility
+PASS Abstract facility simulation
+PASS Facility WTP-001
+PASS Facility AIC-001
+PASS Facility CIV-001
+PASS Facility PWR-001
+PASS Facility TEL-001
+PASS Facility HSP-001
+PASS Resident r-sarah
+PASS Resident r-daniel
+PASS Resident r-ama
+PASS Resident r-michael
+PASS Resident r-maya
+PASS Resident r-owen
+PASS Resident r-abena
+PASS Resident r-kwesi
+PASS Resident r-alex
+PASS Resident r-esi
+PASS Resident r-jamal
+PASS Resident r-lina
+PASS Example event
+PASS Example event
+PASS Example event
+PASS configuration reference integrity
+PASS Godot data copy builder_bank.json
+PASS Godot data copy capacity_simulation.json
+PASS Godot data copy city_streaming.json
+PASS Godot data copy company_civilization.json
+PASS Godot data copy facility_aquacore.json
+PASS Godot data copy facility_simulation.json
+PASS Godot data copy model_registry.json
+PASS Godot data copy population_simulation.json
+PASS Godot data copy regional_simulation.json
+PASS Godot data copy research_lab.json
+PASS Godot data copy scenario_catalog.json
+PASS Godot data copy sector_simulation.json
+PASS Godot data copy team_chat.json
+PASS Godot data copy team_multiplayer.json
+PASS Godot data copy world_builder.json
+PASS Godot data copy world_seed.json
+
+validate_coordination.py : 0
+PASS coordination: same two-client world, authenticated starter, durable handover receipts, explicit completion from real closure evidence, no metadata-only domain effects
+
+validate_durability.py : 0
+PASS durable archive: 4 atomic checkpoints, 10 scoped archived events
+PASS incremental reconstruction: 4 packets, 6 selected cities match authoritative state
+
+validate_lan.py : 0
+PASS LAN evidence: certificate trust, encrypted memory transport, matching authenticated clients, roles, regional/team streams, departure; real TCP remains unverified
+
+validate_population.py : 0
+PASS individual population: 24 stable identities, 12 scoped colleague pairs, 32 offline and 5 backend personal events reconstructed
+
+validate_region_workers.py : 0
+PASS country workers: 16 exact snapshot/event matches, 5 reconstructed packets, 6 durable checkpoints, 10 archived events, two atomic failure records
+
+validate_regions.py : 0
+PASS comparison.json: 3 measured, country-scoped, replay-matched variants
+PASS backend_comparison.json: 3 measured, country-scoped, replay-matched variants
+PASS backend_telecom_comparison.json: 3 measured, country-scoped, replay-matched variants
+
+validate_research.py : 0
+PASS report.json: 3 scoped cases, source labels, ledger effects, causal evidence and defense comparison
+PASS backend_report.json: 3 scoped cases, source labels, ledger effects, causal evidence and defense comparison
+
+validate_researcher_travel.py : 0
+PASS independent researcher travel: owned action/event replay, concurrent capacity, distinct arrivals, v10 state and retained v9 shared input
+
+validate_researchers.py : 0
+PASS shared researchers: identical two-client world, distinct confirmed roles, two namespaced durable receipts joined to actions/events/checkpoint, bounded history, scoped regional projection and no credentials
+
+validate_sectors.py : 0
+PASS comparison.json: 3 measured, scoped, replay-matched variants
+PASS backend_comparison.json: 3 measured, scoped, replay-matched variants
+PASS backend_telecom_comparison.json: 3 measured, scoped, replay-matched variants
+
+validate_session_readiness.py : 0
+PASS session readiness: four bounded public channels, cached/live distinction, scope joins, isolated reconnect, local preflight and unverified LAN acceptance
+
+validate_society.py : 0
+PASS graphical_trace.json: 45 valid causal events, 1 valid synthetic tickets, facility state unchanged
+PASS trace.json: 70 valid causal events, 1 valid synthetic tickets, facility state unchanged
+
+validate_team.py : 0
+PASS team multiplayer: distinct authenticated players and slots, ordered bounded poses, matching two-client membership, viewer movement without world commits, disconnect removal and owner-scoped travel
+
+validate_team_chat.py : 0
+PASS team chat: authenticated matching histories, literal text, immutable domain/storage, bounded Unicode history, reconnect sessions and LAN policy; no TCP claim
+
+validate_team_reports.py : 0
+PASS team reports: checksums, bounded ownership transitions, receipt/event joins, viewer export, epoch-preserved archive and unchanged world; unsigned synthetic records
+
+VALIDATORS 21 passed

@@ -63,8 +63,11 @@ See full, paste-ready `CODEX_START_HERE.md`. Key: create Godot 4.7.2 runnable pr
 ## Prompt 20 — Bounded team communication (implemented)
 > Add bounded authenticated team communication to the existing shared session. Keep message ownership tied to the authenticated identity, explicit viewer/operator communication permissions, private team scope and reconnect/disconnect handling. Treat all text as display data; messages cannot submit domain actions, change roles or alter simulation evidence. Use finite message/history/rate/queue bounds, accessible controls and honest retention labels. Verify two-client consistency, forged identity rejection, stale generation fencing and disconnected behavior. Preserve offline play and the single world authority. Public rooms, external messaging services and multi-host authority remain separate work.
 
-## Proposed prompt 21 — Shared session readiness and connection diagnostics
+## Prompt 21 — Shared session readiness and connection diagnostics (implemented)
 > Add a bounded shared-session status view for world authority, region subscriptions, team presence and private chat. Show actual channel readiness, identity/role and cached versus connected state. Provide actionable local connection failures without exposing credentials. Preserve independent channel recovery, trusted LAN boundaries, viewer permissions and offline play. Add a guided two-machine LAN acceptance procedure and retain honest pending labels until that live test is actually performed. Do not add public hosting, external messaging or multi-host authority.
+
+## Proposed prompt 22 — Bounded private LAN acceptance runner
+> Build an explicitly invoked, bounded acceptance harness for one configured private LAN endpoint using the existing trusted individual bundles. Collect sanitized observations for two actual clients, four channels, identity/generation consistency, reconnect and permission/refusal cases. Label local, in-process, synthetic and real-network results separately, and leave unexecuted checks pending. Never export credentials or private material, auto-discover targets, weaken TLS/allowlists, replay uncertain domain actions or create another authority. Keep offline play intact.
 
 ## Repair prompt
 > The previous build failed. Do not add new features. Read the failure log, reproduce the issue, fix only the root cause, run the relevant headless/import/runtime checks, and summarize proof. Preserve saved data and interfaces.

@@ -242,11 +242,13 @@ def test_launcher_dispatches_advertised_shared_team_and_lan_commands(tmp_path):
     routes = {"shared-setup": "setup", "backend-shared": "backend", "remote-shared": "researcher-sam",
               "test-team": "TeamTests.tscn", "test-team-scenes": "TeamSceneTests.tscn", "preview-team": "TeamPreview.tscn",
               "test-team-chat": "TeamChatTests.tscn", "test-team-chat-scenes": "TeamChatSceneTests.tscn", "preview-team-chat": "TeamChatPreview.tscn",
+              "test-session-readiness": "SessionReadinessTests.tscn", "test-session-readiness-scenes": "SessionReadinessSceneTests.tscn",
+              "preview-session-readiness": "SessionReadinessPreview.tscn", "lan-client-check": "client-check",
               "test-researchers": "ResearcherTests.tscn", "test-researcher-scenes": "ResearcherSceneTests.tscn", "preview-researchers": "ResearcherPreview.tscn",
               "lan-setup": "setup", "lan-check": "check", "backend-lan": "host", "remote-lan": "client", "test-lan": "LanTests.tscn", "preview-lan": "LanPreview.tscn"}
     for name, expected in routes.items():
         arguments = ["bash", str(ROOT / "scripts/launch.sh"), name]
-        if name == "remote-lan": arguments.append("individual.json")
+        if name in {"remote-lan", "lan-client-check"}: arguments.append("individual.json")
         result = subprocess.run(arguments, env=environment, capture_output=True, text=True)
         assert result.returncode == 0 and expected in result.stdout, (name, result.stderr)
     assert "!config/team_multiplayer.json" in (ROOT / ".dockerignore").read_text()

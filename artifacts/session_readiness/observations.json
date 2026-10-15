@@ -1,0 +1,315 @@
+{
+  "cached": {
+    "authority_id": "8a62d9c3-c064-48cf-b38d-4c0941451e1f",
+    "can_operate_remote": false,
+    "channels": [
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": true,
+        "cursor": 0,
+        "hint": "Connection was not established or was lost. Check the host, address, trusted certificate and individual bundle; the exact cause is unknown.",
+        "id": "world",
+        "issue": "",
+        "label": "World authority",
+        "state": "cached"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": true,
+        "cursor": 0,
+        "hint": "Waiting for the world connection. Any retained data is a cache.",
+        "id": "regions",
+        "issue": "",
+        "label": "Selected regions",
+        "state": "waiting_world"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 2,
+        "can_retry": false,
+        "cursor": 2,
+        "hint": "Waiting for the world connection. Any retained data is a cache.",
+        "id": "presence",
+        "issue": "",
+        "label": "Team presence",
+        "state": "waiting_world"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 1,
+        "hint": "Waiting for the world connection. Any retained data is a cache.",
+        "id": "chat",
+        "issue": "",
+        "label": "Private chat",
+        "state": "waiting_world"
+      }
+    ],
+    "endpoint": "ws://127.0.0.1:8765/v1/worlds/district-zero/stream",
+    "generation": 0,
+    "identity": {
+      "researcher_id": "researcher-sam",
+      "role": "viewer"
+    },
+    "kind": "session_readiness",
+    "live_lan_acceptance": "unverified",
+    "mode": "shared",
+    "schema_version": "1.0",
+    "state": "cached",
+    "transport": "loopback",
+    "verification": "local_observation_only"
+  },
+  "invalid_configuration": {
+    "authority_id": "8a62d9c3-c064-48cf-b38d-4c0941451e1f",
+    "can_operate_remote": false,
+    "channels": [
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Use the existing shared launcher or a canonical private LAN bundle.",
+        "id": "world",
+        "issue": "address",
+        "label": "World authority",
+        "state": "configuration_error"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Connect through the shared launcher or your private LAN bundle.",
+        "id": "regions",
+        "issue": "",
+        "label": "Selected regions",
+        "state": "unconfigured"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 0,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Connect through the shared launcher or your private LAN bundle.",
+        "id": "presence",
+        "issue": "",
+        "label": "Team presence",
+        "state": "unconfigured"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 0,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Connect through the shared launcher or your private LAN bundle.",
+        "id": "chat",
+        "issue": "",
+        "label": "Private chat",
+        "state": "unconfigured"
+      }
+    ],
+    "endpoint": "",
+    "generation": 0,
+    "identity": {
+      "researcher_id": "researcher-sam",
+      "role": "viewer"
+    },
+    "kind": "session_readiness",
+    "live_lan_acceptance": "unverified",
+    "mode": "shared",
+    "schema_version": "1.0",
+    "state": "cached",
+    "transport": "unconfigured",
+    "verification": "local_observation_only"
+  },
+  "offline": {
+    "authority_id": "",
+    "can_operate_remote": false,
+    "channels": [
+      {
+        "attempts": 0,
+        "cache_count": 0,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Offline play uses one local authority.",
+        "id": "world",
+        "issue": "",
+        "label": "World authority",
+        "state": "offline"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 0,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Offline play uses one local authority.",
+        "id": "regions",
+        "issue": "",
+        "label": "Selected regions",
+        "state": "offline"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 0,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Offline play uses one local authority.",
+        "id": "presence",
+        "issue": "",
+        "label": "Team presence",
+        "state": "offline"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 0,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Offline play uses one local authority.",
+        "id": "chat",
+        "issue": "",
+        "label": "Private chat",
+        "state": "offline"
+      }
+    ],
+    "endpoint": "",
+    "generation": -1,
+    "identity": {},
+    "kind": "session_readiness",
+    "live_lan_acceptance": "unverified",
+    "mode": "offline",
+    "schema_version": "1.0",
+    "state": "offline",
+    "transport": "offline",
+    "verification": "local_observation_only"
+  },
+  "synthetic_blocked": {
+    "authority_id": "8a62d9c3-c064-48cf-b38d-4c0941451e1f",
+    "can_operate_remote": false,
+    "channels": [
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Current validated data on an open connection.",
+        "id": "world",
+        "issue": "",
+        "label": "World authority",
+        "state": "ready"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Current validated data on an open connection.",
+        "id": "regions",
+        "issue": "",
+        "label": "Selected regions",
+        "state": "ready"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 2,
+        "can_retry": false,
+        "cursor": 2,
+        "hint": "Current validated data on an open connection.",
+        "id": "presence",
+        "issue": "",
+        "label": "Team presence",
+        "state": "ready"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": true,
+        "cursor": 1,
+        "hint": "Another client took this identity. Rejoin only if you intend to take it back.",
+        "id": "chat",
+        "issue": "replaced",
+        "label": "Private chat",
+        "state": "blocked"
+      }
+    ],
+    "endpoint": "ws://127.0.0.1:8765/v1/worlds/district-zero/stream",
+    "generation": 0,
+    "identity": {
+      "researcher_id": "researcher-sam",
+      "role": "viewer"
+    },
+    "kind": "session_readiness",
+    "live_lan_acceptance": "unverified",
+    "mode": "shared",
+    "schema_version": "1.0",
+    "state": "partial",
+    "transport": "loopback",
+    "verification": "local_observation_only"
+  },
+  "synthetic_ready": {
+    "authority_id": "8a62d9c3-c064-48cf-b38d-4c0941451e1f",
+    "can_operate_remote": false,
+    "channels": [
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Current validated data on an open connection.",
+        "id": "world",
+        "issue": "",
+        "label": "World authority",
+        "state": "ready"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 0,
+        "hint": "Current validated data on an open connection.",
+        "id": "regions",
+        "issue": "",
+        "label": "Selected regions",
+        "state": "ready"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 2,
+        "can_retry": false,
+        "cursor": 2,
+        "hint": "Current validated data on an open connection.",
+        "id": "presence",
+        "issue": "",
+        "label": "Team presence",
+        "state": "ready"
+      },
+      {
+        "attempts": 0,
+        "cache_count": 1,
+        "can_retry": false,
+        "cursor": 1,
+        "hint": "Current validated data on an open connection.",
+        "id": "chat",
+        "issue": "",
+        "label": "Private chat",
+        "state": "ready"
+      }
+    ],
+    "endpoint": "ws://127.0.0.1:8765/v1/worlds/district-zero/stream",
+    "generation": 0,
+    "identity": {
+      "researcher_id": "researcher-sam",
+      "role": "viewer"
+    },
+    "kind": "session_readiness",
+    "live_lan_acceptance": "unverified",
+    "mode": "shared",
+    "schema_version": "1.0",
+    "state": "ready",
+    "transport": "loopback",
+    "verification": "local_observation_only"
+  },
+  "transport_note": "Open states are synthetic model inputs; real captured sockets were ASGI in-process"
+}

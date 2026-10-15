@@ -6,6 +6,7 @@ signal changed
 const Model = preload("res://scripts/regions/regional_model.gd")
 const MAX_PACKET := 1048576
 var socket := WebSocketPeer.new()
+var health := ConnectionHealth.new()
 var synchronized := false
 var status := "Regional stream offline"
 var execution := ""
@@ -66,7 +67,7 @@ func _connect() -> void:
 	socket.outbound_buffer_size = MAX_PACKET
 	socket.max_queued_packets = 16
 	socket.handshake_headers = _headers
-	socket.connect_to_url(_url, _tls_options)
+	health.start(socket.connect_to_url(_url, _tls_options))
 	_last_packet = 0.0
 	_retry = _backoff
 	_need_subscribe = true
@@ -81,9 +82,17 @@ func close() -> void:
 	socket.close()
 	synchronized = false
 	status = "Regional stream offline"
+	health.reset()
 	changed.emit()
 
+func rejoin() -> void:
+	if _url.is_empty(): return
+	_disconnect("Regional manual retry")
+	_backoff = 1.0
+	_retry = 0.0
+
 func _disconnect(reason: String) -> void:
+	health.stop(reason)
 	socket.close()
 	synchronized = false
 	status = reason + " / cached view"
@@ -93,6 +102,7 @@ func _disconnect(reason: String) -> void:
 func poll(delta: float) -> void:
 	if _url.is_empty(): return
 	socket.poll()
+	health.observe(socket)
 	_last_packet += delta
 	var state: int = socket.get_ready_state()
 	if state == WebSocketPeer.STATE_OPEN:
@@ -214,6 +224,7 @@ func _handle(packet: Dictionary) -> void:
 	sim_time = int(packet.sim_time)
 	sequence = int(packet.sequence)
 	synchronized = true
+	health.confirm()
 	_backoff = 1.0
 	if baseline: baseline_count += 1
 	else: delta_count += 1

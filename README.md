@@ -39,7 +39,9 @@ The visual upgrade adds stepped tower rooflines, glass and masonry facades, roof
 
 **Milestone 19** adds independent operator travel bookings, shared fleet capacity and owner-specific arrival/reconnect behavior. Open **F → Travel**. See [travel controls and migration](docs/35_INDEPENDENT_RESEARCHER_TRAVEL.md).
 
-**Milestone 20** adds private team chat for authenticated viewers and operators, confirmed delivery, bounded history and reconnect handling. Open **Menu → Team multiplayer / researchers → Private team chat**. Chat is ephemeral display text and is excluded from simulation evidence, saves and reports. See [chat controls and retention](docs/36_BOUNDED_TEAM_COMMUNICATION.md). Proposed next: Milestone 21, shared session readiness and connection diagnostics.
+**Milestone 20** adds private team chat for authenticated viewers and operators, confirmed delivery, bounded history and reconnect handling. Open **Menu → Team multiplayer / researchers → Private team chat**. Chat is ephemeral display text and is excluded from simulation evidence, saves and reports. See [chat controls and retention](docs/36_BOUNDED_TEAM_COMMUNICATION.md).
+
+**Milestone 21** adds a four-channel session status view, independent recovery controls, a public status copy, local LAN bundle preflight and a guided two-machine check procedure. See [session readiness](docs/37_SHARED_SESSION_READINESS.md). Proposed next: Milestone 22, a bounded private LAN acceptance runner.
 
 ## Independent companies and international travel
 

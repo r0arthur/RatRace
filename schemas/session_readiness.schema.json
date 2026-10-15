@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RatRace public local session observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "kind",
+    "mode",
+    "endpoint",
+    "transport",
+    "identity",
+    "authority_id",
+    "generation",
+    "state",
+    "can_operate_remote",
+    "verification",
+    "live_lan_acceptance",
+    "channels"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "kind": {
+      "const": "session_readiness"
+    },
+    "mode": {
+      "enum": [
+        "offline",
+        "shared",
+        "backend_local",
+        "backend_pending"
+      ]
+    },
+    "endpoint": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "transport": {
+      "enum": [
+        "offline",
+        "unconfigured",
+        "loopback",
+        "lan_tls"
+      ]
+    },
+    "identity": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "maxProperties": 0
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "researcher_id",
+            "role"
+          ],
+          "properties": {
+            "researcher_id": {
+              "type": "string",
+              "pattern": "^(human-local|researcher-[a-z0-9-]{1,40})$"
+            },
+            "role": {
+              "enum": [
+                "operator",
+                "viewer"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "authority_id": {
+      "type": "string",
+      "pattern": "^(|unknown|[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12})$"
+    },
+    "generation": {
+      "type": "integer",
+      "minimum": -1,
+      "maximum": 2147483647
+    },
+    "state": {
+      "enum": [
+        "offline",
+        "ready",
+        "partial",
+        "cached",
+        "not_connected"
+      ]
+    },
+    "can_operate_remote": {
+      "type": "boolean"
+    },
+    "verification": {
+      "const": "local_observation_only"
+    },
+    "live_lan_acceptance": {
+      "const": "unverified"
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "state",
+          "cache_count",
+          "cursor",
+          "attempts",
+          "issue",
+          "hint",
+          "can_retry"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "world",
+              "regions",
+              "presence",
+              "chat"
+            ]
+          },
+          "label": {
+            "enum": [
+              "World authority",
+              "Selected regions",
+              "Team presence",
+              "Private chat"
+            ]
+          },
+          "state": {
+            "enum": [
+              "offline",
+              "configuration_error",
+              "unconfigured",
+              "waiting_world",
+              "not_shared",
+              "blocked",
+              "ready",
+              "connecting",
+              "synchronizing",
+              "cached",
+              "disconnected"
+            ]
+          },
+          "cache_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2147483647
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2147483647
+          },
+          "attempts": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 999
+          },
+          "issue": {
+            "enum": [
+              "",
+              "address",
+              "trust",
+              "credential",
+              "replaced",
+              "expired",
+              "protocol",
+              "resync",
+              "timeout",
+              "send",
+              "session_policy",
+              "connect_failed",
+              "disconnected",
+              "manual_retry"
+            ]
+          },
+          "hint": {
+            "type": "string",
+            "maxLength": 512
+          },
+          "can_retry": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

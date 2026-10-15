@@ -1,0 +1,39 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS authenticated viewer can prepare chat while world mutation stays denied
+PASS outgoing chat claims no sender or role and binds the current session
+PASS one pending message is bounded and never appears before confirmation
+PASS actual host receipt confirms the matching viewer request
+PASS markup and command-like text stay literal with authenticated attribution
+PASS two authenticated messages cannot alter snapshots or evidence
+PASS local cooldown remains active after a fast confirmation
+PASS rejection clears the pending slot without adding unconfirmed text
+PASS older history cannot roll back confirmed messages
+PASS identical history heartbeat is safe
+PASS conflicting same-sequence text preserves the confirmed cache
+PASS advancing history cannot rewrite overlapping confirmed messages
+PASS invalid extra chat packet fails without changing confirmed data
+PASS invalid digest chat packet fails without changing confirmed data
+PASS invalid scope chat packet fails without changing confirmed data
+PASS invalid role chat packet fails without changing confirmed data
+PASS invalid sender chat packet fails without changing confirmed data
+PASS invalid sequence chat packet fails without changing confirmed data
+PASS invalid gap chat packet fails without changing confirmed data
+PASS invalid text chat packet fails without changing confirmed data
+PASS invalid length chat packet fails without changing confirmed data
+PASS invalid control chat packet fails without changing confirmed data
+PASS invalid receipt chat packet fails without changing confirmed data
+PASS invalid duplicate chat packet fails without changing confirmed data
+PASS invalid session chat packet fails without changing confirmed data
+PASS foreign authority_id cannot cross the active chat scope
+PASS foreign generation cannot cross the active chat scope
+PASS foreign self cannot cross the active chat scope
+PASS disconnected history is readable but outgoing messages are not queued
+PASS reconnect receives retained history with a fresh session
+PASS replacement stops automatic chat takeover and keeps labelled cached history
+PASS explicit rejoin never replays a pending message
+PASS new generation clears history and fences delayed packets
+PASS full maximum-length Unicode history fits the validated bounded client cache
+PASS Unicode blank and line controls are rejected while plain Unicode text remains available
+PASS chat reuses the endpoint boundary and clears cached identity on close
+TEAM_CHAT_TESTS 36 checks, 0 failures

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "kind": "lan_client_preflight",
+  "scope": "local_files_only",
+  "endpoint": "wss://192.168.50.10:8765/v1/worlds/district-zero/stream",
+  "researcher": {
+    "mode": "shared",
+    "researcher_id": "researcher-sam",
+    "display_name": "Sam",
+    "role": "viewer",
+    "can_mutate": false
+  },
+  "certificate_sha256": "b069b26b77a8786c491730bbe779a927f1b0886999902bbff79e0cffeadf3a39",
+  "configuration_valid": true,
+  "live_lan_acceptance": "unverified"
+}

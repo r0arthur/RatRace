@@ -94,6 +94,15 @@ def client_bundle(path):
     return data
 
 
+def client_preflight(path):
+    """Validate local files only. Return a closed public projection, never credentials."""
+    data = client_bundle(path)
+    return {"schema_version": "1.0", "kind": "lan_client_preflight", "scope": "local_files_only",
+            "endpoint": data["endpoint"], "researcher": data["researcher"],
+            "certificate_sha256": data["certificate_sha256"], "configuration_valid": True,
+            "live_lan_acceptance": "unverified"}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -102,7 +111,7 @@ def main():
     prepare.add_argument("--allow", action="append", required=True)
     prepare.add_argument("--port", type=int, default=8765)
     prepare.add_argument("--directory", type=Path, default=ROOT / "server/.state/lan")
-    for command in ("host", "check", "client"):
+    for command in ("host", "check", "client", "client-check"):
         child = sub.add_parser(command)
         child.add_argument("path", type=Path)
     args = parser.parse_args()
@@ -115,12 +124,16 @@ def main():
         policy = LanPolicy(args.path)
         print("LAN TLS endpoint: " + policy.url + "\nCertificate SHA256 (PEM): " + policy.fingerprint, flush=True)
         if args.command == "check":
+            print("Local host files validated. Live two-machine LAN acceptance remains unverified.")
             return
         environment = dict(os.environ, AI_CIV_DEPLOYMENT="lan", AI_CIV_LAN_CONFIG=str(args.path.resolve()),
                            AI_CIV_RESEARCHERS_FILE=str(policy.researchers_file))
         os.chdir(ROOT)
         python = str(ROOT / "server/.venv/bin/python")
         os.execve(python, [python, "-m", "server.lan_entrypoint"], environment)
+    if args.command == "client-check":
+        print(json.dumps(client_preflight(args.path), indent=2))
+        return
     data = client_bundle(args.path)
     # Public certificate is stored beside the private bundle, never in game assets.
     cert = args.path.resolve().parent / ("trusted-" + data["certificate_sha256"] + ".crt")

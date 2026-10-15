@@ -1,0 +1,27 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS B opens the research lab from the walkable scene
+PASS modal lab shows explicit document source and scope
+PASS approval defense starts enabled and scope consent starts unconfirmed
+PASS UI shows rejected unconfirmed scope without provisioning
+PASS confirmed scope provisions and selects a private target
+PASS controls reflect provisioned state and unavailable report
+PASS UI displays attempted and denied effects before validation
+PASS UI replaces candidate status after effect validation
+PASS private flawed result cites the actual tool effect
+PASS comparison presents three verified variants
+PASS exported report contains a replayable trace
+PASS disposal disables execution and retains report export
+PASS scene save/load restores the selected active range
+PASS overhead view uses the same private session
+PASS pending remote creation cannot fabricate a local session
+PASS backend confirmation selects the committed session
+PASS pending remote run preserves the confirmed private target
+PASS confirmed remote effect appears in the lab
+PASS remote validated finding replaces pending feedback
+PASS disconnection freezes mutation while preserving cached export
+PASS remote lab never changes the live plant or community ledger
+RESEARCH_SCENE_TESTS 21 checks, 0 failures

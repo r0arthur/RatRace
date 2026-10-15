@@ -13,6 +13,7 @@ var rejoin: Button
 var objectives: TeamObjectiveControls
 var reports: TeamReportControls
 var chat: TeamChatControls
+var readiness: SessionReadinessControls
 var content_scroll: ScrollContainer
 var _dirty := true
 
@@ -44,6 +45,9 @@ func _ready() -> void:
 	content.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	content.add_theme_constant_override("separation", 18)
 	scroll.add_child(content)
+	readiness = SessionReadinessControls.new()
+	readiness.hud = hud
+	content.add_child(readiness)
 	team = _label(content)
 	var team_actions := HBoxContainer.new()
 	content.add_child(team_actions)
@@ -132,6 +136,7 @@ func refresh() -> void:
 	objectives.refresh()
 	reports.refresh()
 	chat.refresh()
+	readiness.refresh()
 
 func _locate() -> void:
 	if teammate.selected < 0 or not WorldService.adapter is RemoteWorldAdapter: return
