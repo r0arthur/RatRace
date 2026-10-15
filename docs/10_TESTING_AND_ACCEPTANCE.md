@@ -156,3 +156,13 @@ Next recommended task:
 - Bound issue/attempt observations and public status output. Exclude credentials, headers, raw errors/close reasons, private paths, chat text and full state. Use actionable local configuration hints and honest unknown-cause transport failures.
 - Refresh visible status without requiring simulation clock events. Test real panel controls, keyboard/selectable status, offline switching and pending-request cancellation.
 - Provide read-only LAN client-file preflight and a guided two-machine acceptance procedure. Never derive verified LAN acceptance from local files, synthetic open-socket inputs or a single client's readiness.
+
+## Milestone 22 — Bounded private LAN acceptance runner
+
+- Use one explicitly supplied private WSS bundle per participant. Preserve certificate/name verification, fixed routes and narrow host scope; reject public/ambiguous endpoints, redirects and environment proxies. Do not discover targets or create another authority.
+- Run two concurrent authenticated participants through world, region, presence and chat baselines, fresh peer markers and one explicit reconnect cycle. Bind paired observations to run/report nonces, identity and authority/generation.
+- Verify viewer refusal with an operationally invalid payload; never send a valid world mutation or replay an uncertain command. Preserve domain state/storage in paused in-process tests while live autonomous time remains possible.
+- Record actual HTTP/WS refusal outcomes. Network errors and timeouts are not refusals. Test strict trusted/untrusted TLS separately from ASGI recordings.
+- Bound duration, operations, frames, queues, body sizes and report sizes. Close/cancel pending work, preserve unexecuted checks, and refuse existing output files.
+- Validate closed unsigned report shapes, checksum, counters, scope/receipt metadata and result inventories. Omit credentials/private paths/raw errors/payloads. Local, ASGI, synthetic and real-network records must retain distinct provenance.
+- Compare two reports without certifying physical machines or unlisted-peer refusal from allowed-client observations. Leave those checks pending and keep actual live LAN/Docker limits explicit.

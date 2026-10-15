@@ -1,0 +1,570 @@
+{
+  "$defs": {
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 40,
+          "title": "Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "not_run"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "maxLength": 32,
+          "title": "Reason",
+          "type": "string",
+          "enum": [
+            "",
+            "not_attempted",
+            "local_only",
+            "asgi_only",
+            "synthetic_only",
+            "requires_external_peer",
+            "manual_verification",
+            "operator_not_probed",
+            "peer_not_observed",
+            "deadline",
+            "invalid_packet",
+            "scope_changed",
+            "refusal_not_observed",
+            "unknown_failure",
+            "packet_limit",
+            "frame_limit",
+            "unexpected_identity",
+            "unexpected_session",
+            "digest_conflict",
+            "redirect_refused",
+            "network_unavailable",
+            "tls_verification",
+            "http_status",
+            "auth_refused",
+            "peer_address",
+            "run_mismatch",
+            "role_mismatch",
+            "reciprocal_missing",
+            "revision_mismatch",
+            "same_source",
+            "client_failed",
+            "marker_rejected",
+            "delivery_unconfirmed"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "reason"
+      ],
+      "title": "Check",
+      "type": "object",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "passed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "const": ""
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reason": {
+                "enum": [
+                  "not_attempted",
+                  "local_only",
+                  "asgi_only",
+                  "synthetic_only",
+                  "requires_external_peer",
+                  "manual_verification",
+                  "operator_not_probed",
+                  "peer_not_observed",
+                  "deadline",
+                  "invalid_packet",
+                  "scope_changed",
+                  "refusal_not_observed",
+                  "unknown_failure",
+                  "packet_limit",
+                  "frame_limit",
+                  "unexpected_identity",
+                  "unexpected_session",
+                  "digest_conflict",
+                  "redirect_refused",
+                  "network_unavailable",
+                  "tls_verification",
+                  "http_status",
+                  "auth_refused",
+                  "peer_address",
+                  "run_mismatch",
+                  "role_mismatch",
+                  "reciprocal_missing",
+                  "revision_mismatch",
+                  "same_source",
+                  "client_failed",
+                  "marker_rejected",
+                  "delivery_unconfirmed"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Profile": {
+      "additionalProperties": false,
+      "properties": {
+        "researcher_id": {
+          "pattern": "^researcher-[a-z0-9-]{1,40}$",
+          "title": "Researcher Id",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "operator",
+            "viewer"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "researcher_id",
+        "role"
+      ],
+      "title": "Profile",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "channel": {
+          "enum": [
+            "world",
+            "regions",
+            "presence",
+            "chat"
+          ],
+          "title": "Channel",
+          "type": "string"
+        },
+        "authority_id": {
+          "pattern": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$",
+          "title": "Authority Id",
+          "type": "string"
+        },
+        "generation": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Generation",
+          "type": "integer"
+        },
+        "cursor": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Cursor",
+          "type": "integer"
+        },
+        "snapshot_digest": {
+          "default": "",
+          "maxLength": 64,
+          "title": "Snapshot Digest",
+          "type": "string"
+        }
+      },
+      "required": [
+        "channel",
+        "authority_id",
+        "generation",
+        "cursor"
+      ],
+      "title": "Scope",
+      "type": "object",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "channel": {
+                "const": "world"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "snapshot_digest": {
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "snapshot_digest": {
+                "const": ""
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "kind": {
+      "const": "lan_acceptance_client",
+      "title": "Kind",
+      "type": "string"
+    },
+    "report_id": {
+      "pattern": "^[a-f0-9]{32}$",
+      "title": "Report Id",
+      "type": "string"
+    },
+    "run_id": {
+      "pattern": "^[a-f0-9]{32}$",
+      "title": "Run Id",
+      "type": "string"
+    },
+    "node_label": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$",
+      "title": "Node Label",
+      "type": "string"
+    },
+    "transport": {
+      "enum": [
+        "local_files_only",
+        "in_process_asgi",
+        "synthetic",
+        "real_network"
+      ],
+      "title": "Transport",
+      "type": "string"
+    },
+    "endpoint": {
+      "maxLength": 200,
+      "title": "Endpoint",
+      "type": "string"
+    },
+    "certificate_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Certificate Sha256",
+      "type": "string"
+    },
+    "researcher": {
+      "$ref": "#/$defs/Profile"
+    },
+    "peer_id": {
+      "pattern": "^researcher-[a-z0-9-]{1,40}$",
+      "title": "Peer Id",
+      "type": "string"
+    },
+    "peer_report_id": {
+      "pattern": "^([a-f0-9]{32})?$",
+      "title": "Peer Report Id",
+      "type": "string"
+    },
+    "source_ip": {
+      "maxLength": 15,
+      "title": "Source Ip",
+      "type": "string"
+    },
+    "tls_version": {
+      "enum": [
+        "",
+        "TLSv1.2",
+        "TLSv1.3"
+      ],
+      "title": "Tls Version",
+      "type": "string"
+    },
+    "scopes": {
+      "items": {
+        "$ref": "#/$defs/Scope"
+      },
+      "maxItems": 4,
+      "title": "Scopes",
+      "type": "array"
+    },
+    "reconnect_scopes": {
+      "items": {
+        "$ref": "#/$defs/Scope"
+      },
+      "maxItems": 4,
+      "title": "Reconnect Scopes",
+      "type": "array"
+    },
+    "checks": {
+      "items": {
+        "$ref": "#/$defs/Check"
+      },
+      "maxItems": 28,
+      "minItems": 28,
+      "title": "Checks",
+      "type": "array",
+      "prefixItems": [
+        {
+          "properties": {
+            "id": {
+              "const": "bundle_valid"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "run_budget"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "trusted_tls"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "world"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "regions"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "presence"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "chat"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "scope_consistency"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "peer_presence"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "own_chat_marker"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "peer_chat_marker"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "viewer_mutation_refused"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "reconnect_world"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "reconnect_regions"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "reconnect_presence"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "reconnect_chat"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "http_missing_credential"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "http_bad_credential"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "http_wrong_host"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "http_wrong_origin"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "ws_missing_world"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "ws_missing_regions"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "ws_missing_presence"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "ws_missing_chat"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "ws_wrong_origin"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "untrusted_certificate"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "unlisted_peer"
+            },
+            "status": {
+              "const": "not_run"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "physical_two_machines"
+            },
+            "status": {
+              "const": "not_run"
+            }
+          }
+        }
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "passed",
+        "failed",
+        "incomplete"
+      ],
+      "title": "Outcome",
+      "type": "string"
+    },
+    "authenticity": {
+      "const": "unsigned_observation",
+      "title": "Authenticity",
+      "type": "string"
+    },
+    "checksum": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Checksum",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "kind",
+    "report_id",
+    "run_id",
+    "node_label",
+    "transport",
+    "endpoint",
+    "certificate_sha256",
+    "researcher",
+    "peer_id",
+    "peer_report_id",
+    "source_ip",
+    "tls_version",
+    "scopes",
+    "reconnect_scopes",
+    "checks",
+    "outcome",
+    "authenticity",
+    "checksum"
+  ],
+  "title": "ClientReport",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

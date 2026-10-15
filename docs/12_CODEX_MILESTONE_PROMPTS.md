@@ -66,8 +66,11 @@ See full, paste-ready `CODEX_START_HERE.md`. Key: create Godot 4.7.2 runnable pr
 ## Prompt 21 — Shared session readiness and connection diagnostics (implemented)
 > Add a bounded shared-session status view for world authority, region subscriptions, team presence and private chat. Show actual channel readiness, identity/role and cached versus connected state. Provide actionable local connection failures without exposing credentials. Preserve independent channel recovery, trusted LAN boundaries, viewer permissions and offline play. Add a guided two-machine LAN acceptance procedure and retain honest pending labels until that live test is actually performed. Do not add public hosting, external messaging or multi-host authority.
 
-## Proposed prompt 22 — Bounded private LAN acceptance runner
+## Prompt 22 — Bounded private LAN acceptance runner (implemented)
 > Build an explicitly invoked, bounded acceptance harness for one configured private LAN endpoint using the existing trusted individual bundles. Collect sanitized observations for two actual clients, four channels, identity/generation consistency, reconnect and permission/refusal cases. Label local, in-process, synthetic and real-network results separately, and leave unexecuted checks pending. Never export credentials or private material, auto-discover targets, weaken TLS/allowlists, replay uncertain domain actions or create another authority. Keep offline play intact.
+
+## Proposed prompt 23 — Read-only acceptance report review in the game
+> Add bounded read-only import and review of the Milestone 22 client and paired acceptance reports in the existing team panel. Validate closed shapes, sizes, checksums, result inventories and scope joins before replacing the displayed record. Keep local/ASGI/synthetic/real-network provenance and manual pending checks explicit; unsigned imports cannot certify deployment, grant roles, reconnect channels, restore state or replay operations. Preserve offline play and existing report/clipboard controls. Demonstrate real UI behavior for valid, failed, incomplete and corrupt imports.
 
 ## Repair prompt
 > The previous build failed. Do not add new features. Read the failure log, reproduce the issue, fix only the root cause, run the relevant headless/import/runtime checks, and summarize proof. Preserve saved data and interfaces.

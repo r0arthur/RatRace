@@ -5,6 +5,15 @@ project_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../game" && pwd)"
 if [[ "${1:-play}" == docker ]]; then
     exec bash "$project_dir/../scripts/docker.sh" connect
 fi
+if [[ "${1:-play}" == lan-acceptance ]]; then
+    shift
+    acceptance_python="$project_dir/../server/.venv/bin/python"
+    if [[ ! -x "$acceptance_python" ]]; then
+        echo "Acceptance runner needs backend dependencies. Run bash scripts/backend.sh setup." >&2
+        exit 1
+    fi
+    exec "$acceptance_python" "$project_dir/../scripts/lan_acceptance.py" "$@"
+fi
 godot_bin=""
 for candidate in "${GODOT_BIN:-}" godot godot4 "$HOME/.local/bin/godot"; do
     if command -v "$candidate" >/dev/null 2>&1; then
@@ -104,5 +113,5 @@ case "${1:-play}" in
     test)
         exec "$godot_bin" --headless --path "$project_dir" -- --integration-test
         ;;
-    *) echo "Usage: $0 [play|docker|test-session-readiness|test-session-readiness-scenes|preview-session-readiness|lan-client-check bundle.json|test-team-chat|test-team-chat-scenes|preview-team-chat|test-researcher-travel|test-researcher-travel-scenes|preview-researcher-travel|test-team-reports|test-team-report-scenes|preview-team-reports|test-coordination|test-coordination-scenes|preview-coordination|lan-setup --host IP --allow PEER|lan-check [host.json]|backend-lan [host.json]|remote-lan bundle.json|test-lan|preview-lan|test-team|test-team-scenes|preview-team|shared-setup|backend-shared|remote-shared [researcher-ID]|test-researchers|test-researcher-scenes|preview-researchers|remote|test-capacity|test-capacity-scenes|preview-capacity|test-population|test-population-scenes|preview-population|backend|backend-workers|preview-region-workers|test-region-workers-scenes|editor|test|test-backend|test-remote|test-backend-scenes|test-backend-connection|test-companies|test-company-scenes|test-aquacore|test-aquacore-scenes|test-research|test-research-scenes|test-builder|test-builder-scenes|test-sectors|test-sector-scenes|benchmark-sectors|test-regions|test-region-scenes|test-region-stream|test-region-stream-scenes|test-city-streaming|benchmark-city-streaming|review-city-streaming|preview-region-stream|benchmark-regions|review-regions|preview-regions|demo-regions|review|review-cctv|review-automation|review-development|review-design|review-society|review-interiors|review-companies|review-aquacore|review-research|review-builder|review-sectors]" >&2; exit 2 ;;
+    *) echo "Usage: $0 [play|docker|lan-acceptance [preflight|run|show|compare]|test-session-readiness|test-session-readiness-scenes|preview-session-readiness|lan-client-check bundle.json|test-team-chat|test-team-chat-scenes|preview-team-chat|test-researcher-travel|test-researcher-travel-scenes|preview-researcher-travel|test-team-reports|test-team-report-scenes|preview-team-reports|test-coordination|test-coordination-scenes|preview-coordination|lan-setup --host IP --allow PEER|lan-check [host.json]|backend-lan [host.json]|remote-lan bundle.json|test-lan|preview-lan|test-team|test-team-scenes|preview-team|shared-setup|backend-shared|remote-shared [researcher-ID]|test-researchers|test-researcher-scenes|preview-researchers|remote|test-capacity|test-capacity-scenes|preview-capacity|test-population|test-population-scenes|preview-population|backend|backend-workers|preview-region-workers|test-region-workers-scenes|editor|test|test-backend|test-remote|test-backend-scenes|test-backend-connection|test-companies|test-company-scenes|test-aquacore|test-aquacore-scenes|test-research|test-research-scenes|test-builder|test-builder-scenes|test-sectors|test-sector-scenes|benchmark-sectors|test-regions|test-region-scenes|test-region-stream|test-region-stream-scenes|test-city-streaming|benchmark-city-streaming|review-city-streaming|preview-region-stream|benchmark-regions|review-regions|preview-regions|demo-regions|review|review-cctv|review-automation|review-development|review-design|review-society|review-interiors|review-companies|review-aquacore|review-research|review-builder|review-sectors]" >&2; exit 2 ;;
 esac

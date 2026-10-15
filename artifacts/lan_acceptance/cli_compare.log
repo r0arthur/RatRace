@@ -1,0 +1,12 @@
+RatRace LAN acceptance / INCOMPLETE
+Unsigned observations; physical-machine verification is manual.
+same_run_scope: passed
+distinct_roles: passed
+reciprocal_observations: passed
+reconnect_scopes: passed
+client_results: not_run / not_attempted
+same_revision_snapshot: passed
+real_network_both: not_run / asgi_only
+distinct_network_sources: not_run / local_only
+unlisted_peer: not_run / requires_external_peer
+physical_two_machines: not_run / manual_verification

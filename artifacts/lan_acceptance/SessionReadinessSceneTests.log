@@ -1,0 +1,18 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS real team panel labels recorded status as cached and read-only
+PASS all four channel states are visible together
+PASS selectable public status excludes message text and never claims LAN acceptance
+PASS status text and retry controls support keyboard focus and selection
+PASS world-disconnected recovery gates dependent team controls
+PASS regional retry button leaves world evidence and chat cache intact
+PASS world retry button discards pending requests without resubmitting domain actions
+PASS visible status refreshes local failures without clock events or raw error disclosure
+PASS headless status copy reports its actual clipboard limitation
+PASS offline switch removes cached shared identity and disables retries
+PASS offline status does not mislabel local controls as read-only
+PASS status controls preserve one offline world authority
+SESSION_READINESS_SCENE_TESTS 12 checks, 0 failures

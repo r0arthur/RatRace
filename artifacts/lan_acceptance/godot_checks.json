@@ -1,0 +1,42 @@
+{
+  "checks": 145,
+  "all_passed": true,
+  "selection": "Existing LAN, readiness and chat suites; Godot source is unchanged",
+  "scenes": [
+    {
+      "scene": "LanTests",
+      "checks": 36,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "SessionReadinessTests",
+      "checks": 51,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "SessionReadinessSceneTests",
+      "checks": 12,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "TeamChatTests",
+      "checks": 36,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "TeamChatSceneTests",
+      "checks": 10,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    }
+  ]
+}

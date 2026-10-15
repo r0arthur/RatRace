@@ -1,0 +1,270 @@
+{
+  "$defs": {
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 40,
+          "title": "Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "not_run"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "maxLength": 32,
+          "title": "Reason",
+          "type": "string",
+          "enum": [
+            "",
+            "not_attempted",
+            "local_only",
+            "asgi_only",
+            "synthetic_only",
+            "requires_external_peer",
+            "manual_verification",
+            "operator_not_probed",
+            "peer_not_observed",
+            "deadline",
+            "invalid_packet",
+            "scope_changed",
+            "refusal_not_observed",
+            "unknown_failure",
+            "packet_limit",
+            "frame_limit",
+            "unexpected_identity",
+            "unexpected_session",
+            "digest_conflict",
+            "redirect_refused",
+            "network_unavailable",
+            "tls_verification",
+            "http_status",
+            "auth_refused",
+            "peer_address",
+            "run_mismatch",
+            "role_mismatch",
+            "reciprocal_missing",
+            "revision_mismatch",
+            "same_source",
+            "client_failed",
+            "marker_rejected",
+            "delivery_unconfirmed"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "reason"
+      ],
+      "title": "Check",
+      "type": "object",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "passed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "const": ""
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reason": {
+                "enum": [
+                  "not_attempted",
+                  "local_only",
+                  "asgi_only",
+                  "synthetic_only",
+                  "requires_external_peer",
+                  "manual_verification",
+                  "operator_not_probed",
+                  "peer_not_observed",
+                  "deadline",
+                  "invalid_packet",
+                  "scope_changed",
+                  "refusal_not_observed",
+                  "unknown_failure",
+                  "packet_limit",
+                  "frame_limit",
+                  "unexpected_identity",
+                  "unexpected_session",
+                  "digest_conflict",
+                  "redirect_refused",
+                  "network_unavailable",
+                  "tls_verification",
+                  "http_status",
+                  "auth_refused",
+                  "peer_address",
+                  "run_mismatch",
+                  "role_mismatch",
+                  "reciprocal_missing",
+                  "revision_mismatch",
+                  "same_source",
+                  "client_failed",
+                  "marker_rejected",
+                  "delivery_unconfirmed"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "kind": {
+      "const": "lan_acceptance_pair",
+      "title": "Kind",
+      "type": "string"
+    },
+    "left_report_id": {
+      "pattern": "^[a-f0-9]{32}$",
+      "title": "Left Report Id",
+      "type": "string"
+    },
+    "right_report_id": {
+      "pattern": "^[a-f0-9]{32}$",
+      "title": "Right Report Id",
+      "type": "string"
+    },
+    "checks": {
+      "items": {
+        "$ref": "#/$defs/Check"
+      },
+      "maxItems": 10,
+      "minItems": 10,
+      "title": "Checks",
+      "type": "array",
+      "prefixItems": [
+        {
+          "properties": {
+            "id": {
+              "const": "same_run_scope"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "distinct_roles"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "reciprocal_observations"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "reconnect_scopes"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "client_results"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "same_revision_snapshot"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "real_network_both"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "distinct_network_sources"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "unlisted_peer"
+            },
+            "status": {
+              "const": "not_run"
+            }
+          }
+        },
+        {
+          "properties": {
+            "id": {
+              "const": "physical_two_machines"
+            },
+            "status": {
+              "const": "not_run"
+            }
+          }
+        }
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "passed",
+        "failed",
+        "incomplete"
+      ],
+      "title": "Outcome",
+      "type": "string"
+    },
+    "authenticity": {
+      "const": "unsigned_observation",
+      "title": "Authenticity",
+      "type": "string"
+    },
+    "checksum": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Checksum",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "kind",
+    "left_report_id",
+    "right_report_id",
+    "checks",
+    "outcome",
+    "authenticity",
+    "checksum"
+  ],
+  "title": "PairReport",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

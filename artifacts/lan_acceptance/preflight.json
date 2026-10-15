@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "kind": "lan_acceptance_client",
+  "report_id": "dcf7210893814f8f964a01f834f8a475",
+  "run_id": "a22ca22ca22ca22ca22ca22ca22ca22c",
+  "node_label": "machine-b",
+  "transport": "local_files_only",
+  "endpoint": "wss://192.168.50.10:8765/v1/worlds/district-zero/stream",
+  "certificate_sha256": "0824c7018df7ead29a8c5bec056803de3c74d005f7b6884310f293987804d6d0",
+  "researcher": {
+    "researcher_id": "researcher-sam",
+    "role": "viewer"
+  },
+  "peer_id": "researcher-lee",
+  "peer_report_id": "",
+  "source_ip": "",
+  "tls_version": "",
+  "scopes": [],
+  "reconnect_scopes": [],
+  "checks": [
+    {
+      "id": "bundle_valid",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "run_budget",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "trusted_tls",
+      "status": "not_run",
+      "reason": "local_only"
+    },
+    {
+      "id": "world",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "regions",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "presence",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "chat",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "scope_consistency",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "peer_presence",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "own_chat_marker",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "peer_chat_marker",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "viewer_mutation_refused",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "reconnect_world",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "reconnect_regions",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "reconnect_presence",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "reconnect_chat",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "http_missing_credential",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "http_bad_credential",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "http_wrong_host",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "http_wrong_origin",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "ws_missing_world",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "ws_missing_regions",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "ws_missing_presence",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "ws_missing_chat",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "ws_wrong_origin",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "untrusted_certificate",
+      "status": "not_run",
+      "reason": "local_only"
+    },
+    {
+      "id": "unlisted_peer",
+      "status": "not_run",
+      "reason": "requires_external_peer"
+    },
+    {
+      "id": "physical_two_machines",
+      "status": "not_run",
+      "reason": "manual_verification"
+    }
+  ],
+  "outcome": "incomplete",
+  "authenticity": "unsigned_observation",
+  "checksum": "448e28a1e555d88340f9449a3867ea716ff276bf7e7da6c699a1e581457cf4fe"
+}

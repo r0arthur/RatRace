@@ -1,0 +1,9 @@
+{
+  "transport": "in_process_asgi",
+  "world_digest_before": "39c10bb95ad1f0e18734b41adaa86dbef7e51a0022640a90aeb36964f0d7e1d3",
+  "world_digest_after": "39c10bb95ad1f0e18734b41adaa86dbef7e51a0022640a90aeb36964f0d7e1d3",
+  "commit_before": 1,
+  "commit_after": 1,
+  "receipt_count": 0,
+  "live_tcp_tested": false
+}
