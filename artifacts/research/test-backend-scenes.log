@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 240 walkable rooms, 385 regional people
+VISUAL_BATCHES 18208 static sources into 1244 batches
+PASS dialogue opens while awaiting backend
+PASS pending conversation has no fabricated evidence
+PASS pending dialogue does not commit locally
+PASS confirmed conversation keeps server provenance
+PASS confirmed reply appears
+PASS pending report does not create local ticket
+PASS backend-confirmed ticket reaches community
+PASS dialogue displays confirmed ticket status
+PASS closing pending dialogue queues provenance-preserving cleanup
+PASS late conversation confirmation does not strand resident
+PASS pending continuity exercise does not change plant
+PASS confirmed continuity exercise reaches HMI
+PASS operations panel replaces pending result
+PASS company conversation shows pending confirmation
+PASS company reply appears after commitment
+PASS load waits for backend restore confirmation
+PASS pending load preserves current player pose
+PASS confirmed load restores saved player presentation
+PASS pending boarding keeps researcher on ground
+PASS confirmed boarding starts shared journey
+PASS rendered backend world does not tick a second authority
+PASS disconnect visibly freezes simulation
+PASS disconnected HMI mutation is rejected
+PASS fresh offline world restores player control
+BACKEND_SCENE_TESTS 24 checks, 0 failures

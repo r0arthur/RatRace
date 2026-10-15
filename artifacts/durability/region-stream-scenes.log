@@ -1,0 +1,18 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1244 batches
+PASS actual six-city subscription packets exist
+PASS K panel identifies scoped incremental connection
+PASS country table uses its confirmed regional baseline
+PASS confirmed delta updates K country table
+PASS city audit follows the same incremental projection
+PASS delivery updates services and audit together
+PASS panel reports observed incremental updates
+PASS regional UI updates cannot mutate full authoritative cache
+PASS country selector changes regional stream interest
+PASS new country baseline replaces old rows
+PASS lost stream displays its stale-cache status
+PASS world disconnect still disables physical mutation controls
+REGIONAL_STREAM_SCENE_TESTS 12 checks, 0 failures

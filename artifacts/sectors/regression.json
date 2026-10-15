@@ -1,0 +1,126 @@
+[
+  {
+    "name": "integration",
+    "exit_code": 0,
+    "seconds": 143.288,
+    "errors": [],
+    "summary": [
+      "INTEGRATION: 331 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "companies",
+    "exit_code": 0,
+    "seconds": 1.161,
+    "errors": [],
+    "summary": [
+      "COMPANY_TESTS 159 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "company-scenes",
+    "exit_code": 0,
+    "seconds": 111.746,
+    "errors": [],
+    "summary": [
+      "COMPANY_SCENE_TESTS 49 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "aquacore",
+    "exit_code": 0,
+    "seconds": 1.71,
+    "errors": [],
+    "summary": [
+      "FACILITY_TESTS 60 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "aquacore-scenes",
+    "exit_code": 0,
+    "seconds": 5.469,
+    "errors": [],
+    "summary": [
+      "FACILITY_SCENE_TESTS 20 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "remote",
+    "exit_code": 0,
+    "seconds": 0.694,
+    "errors": [],
+    "summary": [
+      "REMOTE_ADAPTER_TESTS 23 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "backend-scenes",
+    "exit_code": 0,
+    "seconds": 3.429,
+    "errors": [],
+    "summary": [
+      "BACKEND_SCENE_TESTS 24 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "research",
+    "exit_code": 0,
+    "seconds": 1.221,
+    "errors": [],
+    "summary": [
+      "RESEARCH_TESTS 64 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "research-scenes",
+    "exit_code": 0,
+    "seconds": 3.992,
+    "errors": [],
+    "summary": [
+      "RESEARCH_SCENE_TESTS 21 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "builder",
+    "exit_code": 0,
+    "seconds": 0.89,
+    "errors": [],
+    "summary": [
+      "BUILDER_TESTS 69 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "builder-scenes",
+    "exit_code": 0,
+    "seconds": 4.438,
+    "errors": [],
+    "summary": [
+      "BUILDER_SCENE_TESTS 30 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "sectors",
+    "exit_code": 0,
+    "seconds": 1.415,
+    "errors": [],
+    "summary": [
+      "SECTOR_TESTS 57 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "sector-scenes",
+    "exit_code": 0,
+    "seconds": 4.897,
+    "errors": [],
+    "summary": [
+      "SECTOR_SCENE_TESTS 31 checks, 0 failures"
+    ]
+  },
+  {
+    "name": "benchmark",
+    "exit_code": 0,
+    "seconds": 3.373,
+    "errors": [],
+    "summary": []
+  }
+]

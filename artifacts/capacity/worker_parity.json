@@ -1,0 +1,49 @@
+{
+  "matched_full_snapshots": 18,
+  "matched_event_sequences": 18,
+  "countries": 4,
+  "status": {
+    "schema_version": "1.0",
+    "authority_id": "d62ed4b0-5611-456f-a374-5feb5613de9a",
+    "generation": 0,
+    "world_revision": 324,
+    "sim_time": 558,
+    "available": true,
+    "mode": "country_processes",
+    "transport": "private_stdio",
+    "failed": false,
+    "committed_ticks": 18,
+    "aborted_ticks": 0,
+    "last_tick_ms": 158.68,
+    "workers": [
+      {
+        "country_id": "country-coastal",
+        "region_count": 5,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 15
+      },
+      {
+        "country_id": "country-us",
+        "region_count": 4,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 8
+      },
+      {
+        "country_id": "country-china",
+        "region_count": 1,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 15
+      },
+      {
+        "country_id": "country-france",
+        "region_count": 1,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 8
+      }
+    ]
+  }
+}

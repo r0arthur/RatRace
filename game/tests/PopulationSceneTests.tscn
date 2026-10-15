@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://tests/population_scene_test.gd" id="test"]
+[ext_resource type="PackedScene" path="res://scenes/core/Main.tscn" id="main"]
+[node name="PopulationSceneTests" type="Node"]
+script = ExtResource("test")
+[node name="Main" parent="." instance=ExtResource("main")]

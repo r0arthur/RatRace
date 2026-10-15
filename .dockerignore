@@ -1,0 +1,24 @@
+# Include only the backend, synthetic project and prepared engine.
+**
+!server/
+!server/**
+!config/
+!config/model_registry.json
+!config/team_multiplayer.json
+!game/
+!game/**
+!docker/
+!docker/Dockerfile
+!docker/.runtime/
+!docker/.runtime/godot
+!docker/.runtime/godot.sha256
+
+server/.venv/
+server/.state/
+server/tests/
+game/.godot/
+game/tests/
+**/__pycache__/
+**/.env
+**/.env.*
+**/.pytest_cache/

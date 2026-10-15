@@ -1,0 +1,5 @@
+PASS bank example: schema, model separation, staff, schedules and provider references
+PASS fixture.json: 4 portable facilities
+PASS backend_fixture.json: 2 portable facilities
+PASS snapshot.json: 4 materialized configurations with creation evidence
+PASS backend_snapshot.json: 2 materialized configurations with creation evidence

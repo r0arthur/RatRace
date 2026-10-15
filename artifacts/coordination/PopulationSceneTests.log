@@ -1,0 +1,45 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS existing body, office and clear capsule path bind to Mira Vale
+PASS existing body, office and clear capsule path bind to Jonah Reed
+PASS existing body, office and clear capsule path bind to Nia Moss
+PASS existing body, office and clear capsule path bind to Theo Lane
+PASS existing body, office and clear capsule path bind to Iris Bell
+PASS existing body, office and clear capsule path bind to Amir Stone
+PASS existing body, office and clear capsule path bind to Leah Brook
+PASS existing body, office and clear capsule path bind to Owen Ash
+PASS existing body, office and clear capsule path bind to Ada Wells
+PASS existing body, office and clear capsule path bind to Noah Finch
+PASS existing body, office and clear capsule path bind to Sana Lake
+PASS existing body, office and clear capsule path bind to Eli Rowe
+PASS existing body, office and clear capsule path bind to Maya Chen
+PASS existing body, office and clear capsule path bind to Leo Park
+PASS existing body, office and clear capsule path bind to Zara Cole
+PASS existing body, office and clear capsule path bind to Hugo Vale
+PASS existing body, office and clear capsule path bind to Asha Green
+PASS existing body, office and clear capsule path bind to Finn Ross
+PASS existing body, office and clear capsule path bind to Lina West
+PASS existing body, office and clear capsule path bind to Arun Hill
+PASS existing body, office and clear capsule path bind to Mei Rowan
+PASS existing body, office and clear capsule path bind to Kai Spring
+PASS existing body, office and clear capsule path bind to Camille Dawn
+PASS existing body, office and clear capsule path bind to Luc Martin
+PASS existing body exposes authoritative name and personal record
+PASS population panel shows the selected individual's plan and needs
+PASS individual panel fits its fixed operations layout
+PASS offline dialogue creates visible scoped memory
+PASS personal decision changes the existing body's presentation goal
+PASS rest uses an existing physical chair and clear return path
+PASS authoritative break deadline restores a clear desk goal
+PASS suspending the body's updates cannot mutate personal state
+PASS colleague messages complete while the body is suspended
+PASS resumed body follows the confirmed personal goal
+PASS physical goals and conversations preserve facility authority
+PASS nearby E opens the same individual's panel
+PASS city view opens its own two configured people
+PASS remote request waits for confirmation without personal prediction
+PASS backend disconnect leaves personal plans read-only
+POPULATION_SCENE_TESTS 39 checks, 0 failures

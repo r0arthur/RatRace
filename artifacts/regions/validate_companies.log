@@ -1,0 +1,2 @@
+PASS company schema, data copies, 8 buildings, 56 identities, model profiles, schedules and relationship scopes
+PASS 1092 causal business events, bounded independent memories, all company workflows and unchanged original facilities

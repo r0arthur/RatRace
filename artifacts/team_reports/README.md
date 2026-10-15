@@ -1,0 +1,14 @@
+# Milestone 18 evidence
+
+Executed **1,442 Godot checks**, the complete **327-case backend regression suite**, the final **31-case report suite**, and **eighteen independent validators**, all passing. The final report suite adds one missing-field case after the full run, so **328 distinct backend cases** were exercised; its other 30 cases overlap the full suite. The focused engine suites contribute 23 report/cache checks and 12 real control/file checks.
+
+- `open.json`, `completed.json`, `archived.json`: real public exports from the in-process backend, including an OPEN objective and byte-equivalent completed evidence retained after reset. Payloads are canonical strings protected by SHA256 and explicitly labeled unsigned synthetic recordings.
+- `client_packets.json`: actual viewer WebSocket request/result evidence. The returned world and collaboration metadata match the pre-export cache; the backend test also verifies unchanged SQLite writes, commit count and audit records. The full world is kept only in this test fixture, never in portable report files.
+- `backend_final.log`: all 327 backend cases passed. `backend_reports_final.log`: final 31 cases, including corruption despite recomputed checksums, missing fields, useful read-only error responses, viewer permission isolation, epoch reuse, cancelled reports, archive corruption and bounded history refusal.
+- `godot_checks.json`, suite logs and `godot_run.log`: all 32 suites passed with no script/parse failures. Checks include canonical encoding across Python/Godot, malformed evidence, pending viewer export, report role isolation, oversized files and read-only offline import.
+- `report_scenes_final.log`: the twelve actual scene/file checks passed again after final save and request-lifecycle handling changes.
+- `validators.log`: all eighteen independent validators. The report validator checks ownership/receipt/event joins against actual backend packets and supports checking a standalone exported file without backend dependencies.
+- `import_final.log`, `smoke.log`, `preview_headless.log`: editor import, 120-frame smoke and recorded preview execution. Managed editor socket failures are distinguished from script/parse errors.
+- `team_session_report.png`, `preview.log`: genuine native graphical report viewer on the Compatibility renderer, labeled as recorded, read-only and unsigned. No live connection or new performance measurement is claimed.
+
+Published contracts are `schemas/team_report_file.schema.json` and `schemas/team_report_payload.schema.json`. The wrapper uses a checksum for consistency, not a signature or issuer authentication. Coherent edits can be rehashed; importing them can never grant permissions or change world state. Domain save version 9 is unchanged. Actual TCP/LAN graphical clients and Docker execution remain unverified. See [workflow, privacy and limits](../../docs/34_PORTABLE_TEAM_SESSION_REPORTS.md).

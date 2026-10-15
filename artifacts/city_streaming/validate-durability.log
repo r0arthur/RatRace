@@ -1,0 +1,2 @@
+PASS durable archive: 4 atomic checkpoints, 8 scoped archived events
+PASS incremental reconstruction: 4 packets, 6 selected cities match authoritative state

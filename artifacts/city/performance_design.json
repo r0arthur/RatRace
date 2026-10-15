@@ -1,0 +1,245 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-37.0,
+			9.0,
+			45.0
+		],
+		"draw_calls": 680,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 8.5,
+		"process_ms": 17.7,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "design_architecture",
+		"visible_objects": 1184
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-19.5499496459961,
+			1.70081186294556,
+			18.5
+		],
+		"draw_calls": 770,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 6.5,
+		"process_ms": 16.9,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": true,
+		"simulation_tick": 3,
+		"view": "design_people",
+		"visible_objects": 1280
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-320.5,
+			2.40000009536743,
+			-154.0
+		],
+		"draw_calls": 252,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 7.4,
+		"process_ms": 23.4,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"simulation_paused": false,
+		"simulation_tick": 6,
+		"view": "design_control_equipment",
+		"visible_objects": 756
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-45.0,
+			12.0,
+			14.0
+		],
+		"draw_calls": 992,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 9.0,
+		"process_ms": 20.4,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.98,
+		"simulation_paused": false,
+		"simulation_tick": 9,
+		"view": "design_water_plant",
+		"visible_objects": 1496
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-627.0,
+			4.0,
+			-283.0
+		],
+		"draw_calls": 885,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 7.1,
+		"process_ms": 21.5,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 12,
+		"view": "design_car_plant",
+		"visible_objects": 1389
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.7,
+		"camera_position": [
+			-372.0,
+			70.0,
+			-238.0
+		],
+		"draw_calls": 370,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 10.0,
+		"process_ms": 17.1,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 15,
+		"view": "design_stadium",
+		"visible_objects": 988
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			383.0,
+			65.0,
+			-312.0
+		],
+		"draw_calls": 431,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 7.2,
+		"process_ms": 19.1,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.98,
+		"simulation_paused": false,
+		"simulation_tick": 18,
+		"view": "design_community",
+		"visible_objects": 1125
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.2,
+		"camera_position": [
+			-68.0,
+			4.0,
+			-393.0
+		],
+		"draw_calls": 778,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"physics_ms": 10.2,
+		"process_ms": 19.7,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 21,
+		"view": "design_construction",
+		"visible_objects": 1331
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 719,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"physics_ms": 6.3,
+		"process_ms": 21.6,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 24,
+		"view": "design_region",
+		"visible_objects": 1136
+	}
+]

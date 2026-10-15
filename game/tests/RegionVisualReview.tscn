@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://tests/region_visual_review.gd" id="review"]
+[ext_resource type="PackedScene" path="res://scenes/core/Main.tscn" id="main"]
+[node name="RegionVisualReview" type="Node"]
+script = ExtResource("review")
+phase = "optimized"
+streaming_mode = 1
+[node name="Main" parent="." instance=ExtResource("main")]

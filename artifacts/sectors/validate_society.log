@@ -1,0 +1,2 @@
+PASS graphical_trace.json: 45 valid causal events, 1 valid synthetic tickets, facility state unchanged
+PASS trace.json: 70 valid causal events, 1 valid synthetic tickets, facility state unchanged

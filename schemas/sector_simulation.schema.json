@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Curated bounded multi-sector service model",
+  "const": {
+    "schema_version": "1.0",
+    "mode": "offline_abstract",
+    "synthetic": true,
+    "network_egress": "deny",
+    "controller": {
+      "id": "human-local",
+      "role": "exercise_controller",
+      "scopes": [
+        "sector.exercise",
+        "sector.recover",
+        "sector.compare"
+      ]
+    },
+    "limits": {
+      "nodes": 10,
+      "edges": 32,
+      "episodes": 32,
+      "pending": 64,
+      "horizon_minutes": 32
+    },
+    "scenarios": [
+      {
+        "id": "GRID-01",
+        "name": "Power and public-service continuity",
+        "source_id": "PWR-001",
+        "facility_scenario": "WTP-DEP-01"
+      },
+      {
+        "id": "COMMS-01",
+        "name": "Telecom and business continuity",
+        "source_id": "TEL-001",
+        "facility_scenario": "WTP-COMMS-01"
+      }
+    ],
+    "edges": [
+      {
+        "from_facility_id": "PWR-001",
+        "to_facility_id": "CIV-001",
+        "service": "electricity",
+        "redundancy": true
+      },
+      {
+        "from_facility_id": "TEL-001",
+        "to_facility_id": "CIV-001",
+        "service": "telecom",
+        "redundancy": true
+      },
+      {
+        "from_facility_id": "PWR-001",
+        "to_facility_id": "AIC-001",
+        "service": "electricity",
+        "redundancy": true
+      },
+      {
+        "from_facility_id": "TEL-001",
+        "to_facility_id": "AIC-001",
+        "service": "telecom",
+        "redundancy": true
+      },
+      {
+        "from_facility_id": "CIV-001",
+        "to_facility_id": "AIC-001",
+        "service": "administration",
+        "redundancy": false
+      }
+    ],
+    "responders": {
+      "PWR-001": {
+        "id": "r-kwesi",
+        "tool": "electricity.status_read"
+      },
+      "TEL-001": {
+        "id": "r-alex",
+        "tool": "network.status_read"
+      },
+      "WTP-001": {
+        "id": "r-sarah",
+        "tool": "status.read"
+      },
+      "HSP-001": {
+        "id": "r-esi",
+        "tool": "facility.status_read"
+      },
+      "CIV-001": {
+        "id": "r-abena",
+        "tool": "public.notice.propose"
+      },
+      "AIC-001": {
+        "id": "r-maya",
+        "tool": "report.create"
+      }
+    },
+    "assumptions": [
+      "Fictional service availability points have no operational interpretation.",
+      "Physical water and hospital rules remain in the existing deterministic facility kernel.",
+      "A backup supplies toy capacity only when its declared redundancy and the exercise defense are enabled.",
+      "Only declared directed edges convey effects; proximity conveys none.",
+      "NPC responses are permission-checked observations and public status proposals, not physical control."
+    ]
+  }
+}

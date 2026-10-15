@@ -1,0 +1,393 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.3,
+		"camera_position": [
+			0.0,
+			3.37277579307556,
+			30.2079162597656
+		],
+		"draw_calls": 2533,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.99,
+		"view": "spawn",
+		"visible_objects": 3043
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.7,
+		"camera_position": [
+			-42.0,
+			2.64350318908691,
+			23.3788280487061
+		],
+		"draw_calls": 2311,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.03,
+		"view": "street",
+		"visible_objects": 2821
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			0.0,
+			128.0,
+			70.4000015258789
+		],
+		"draw_calls": 1825,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "overhead",
+		"visible_objects": 2388
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 36.5,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 4590,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "region",
+		"visible_objects": 4985
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-284.0,
+			128.0,
+			70.4000015258789
+		],
+		"draw_calls": 1068,
+		"focus": [
+			-284.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"view": "harbor",
+		"visible_objects": 1631
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.9,
+		"camera_position": [
+			284.0,
+			128.0,
+			70.4000015258789
+		],
+		"draw_calls": 1025,
+		"focus": [
+			284.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"view": "meridian",
+		"visible_objects": 1588
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-568.0,
+			128.0,
+			70.4000015258789
+		],
+		"draw_calls": 832,
+		"focus": [
+			-568.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"view": "seabrook",
+		"visible_objects": 1395
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			568.0,
+			128.0,
+			70.4000015258789
+		],
+		"draw_calls": 845,
+		"focus": [
+			568.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"view": "eastport",
+		"visible_objects": 1408
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			0.0,
+			128.0,
+			-497.600006103516
+		],
+		"draw_calls": 855,
+		"focus": [
+			0.0,
+			-568.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"view": "northgate",
+		"visible_objects": 1418
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			0.0,
+			200.0,
+			-200.0
+		],
+		"draw_calls": 867,
+		"focus": [
+			0.0,
+			-310.0
+		],
+		"overhead_height": 200.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"view": "countryside",
+		"visible_objects": 1430
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-284.0,
+			128.0,
+			-117.599998474121
+		],
+		"draw_calls": 474,
+		"focus": [
+			-284.0,
+			-188.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "industry",
+		"visible_objects": 1037
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			337.0,
+			128.0,
+			-119.599998474121
+		],
+		"draw_calls": 438,
+		"focus": [
+			337.0,
+			-190.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"view": "military",
+		"visible_objects": 1047
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			58.0,
+			128.0,
+			-131.600006103516
+		],
+		"draw_calls": 977,
+		"focus": [
+			58.0,
+			-202.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "fire_service",
+		"visible_objects": 1564
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-624.0,
+			128.0,
+			-119.599998474121
+		],
+		"draw_calls": 322,
+		"focus": [
+			-624.0,
+			-190.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "ot_sectors",
+		"visible_objects": 969
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-62.0,
+			128.0,
+			164.399993896484
+		],
+		"draw_calls": 1194,
+		"focus": [
+			-62.0,
+			94.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"view": "police",
+		"visible_objects": 1784
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.9,
+		"camera_position": [
+			122.621170043945,
+			10.2178516387939,
+			-4.00000047683716
+		],
+		"draw_calls": 1449,
+		"focus": [
+			-62.0,
+			94.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "bridge",
+		"visible_objects": 1959
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			122.621170043945,
+			10.2178516387939,
+			-4.00000047683716
+		],
+		"draw_calls": 1451,
+		"focus": [
+			-62.0,
+			94.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"view": "dialogue",
+		"visible_objects": 2026
+	}
+]

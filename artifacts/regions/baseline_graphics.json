@@ -1,0 +1,44 @@
+{
+	"adapter": "Mesa Intel(R) Graphics (MTL)",
+	"engine": "4.7.2-stable (official)",
+	"notes": "Three-second active-world samples; not sustained profiling.",
+	"phase": "baseline",
+	"renderer": "gl_compatibility",
+	"resolution": [
+		1280,
+		800
+	],
+	"samples": [
+		{
+			"draw_calls": 1884.0,
+			"fps": 55.8414262098508,
+			"frame_p95_ms": 22.4546666666667,
+			"sample_seconds": 3.026427,
+			"static_memory_bytes": 446779302,
+			"tick": 4,
+			"view": "district",
+			"visible_objects": 2549.0
+		},
+		{
+			"draw_calls": 1427.0,
+			"fps": 59.0981031832961,
+			"frame_p95_ms": 20.0773333333333,
+			"sample_seconds": 3.011941,
+			"static_memory_bytes": 447471838,
+			"tick": 8,
+			"view": "coastal",
+			"visible_objects": 1911.0
+		},
+		{
+			"draw_calls": 425.0,
+			"fps": 60.193984259772,
+			"frame_p95_ms": 16.6666666666667,
+			"sample_seconds": 3.006945,
+			"static_memory_bytes": 447992814,
+			"tick": 13,
+			"view": "international",
+			"visible_objects": 1172.0
+		}
+	],
+	"simulation_paused": false
+}

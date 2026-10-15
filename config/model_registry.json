@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "models": [
+    {
+      "id": "model-resident-mock",
+      "provider": "local-fixture",
+      "api_kind": "mock",
+      "display_name": "Deterministic Resident Brain",
+      "version": "1",
+      "roles": [
+        "resident_reasoning"
+      ],
+      "authorized_for_lab": true,
+      "requires_secret": false
+    },
+    {
+      "id": "model-maintenance-mock",
+      "provider": "local-fixture",
+      "api_kind": "mock",
+      "display_name": "Maintenance Assistant Mock",
+      "version": "1",
+      "roles": [
+        "workflow_agent"
+      ],
+      "authorized_for_lab": true,
+      "requires_secret": false
+    },
+    {
+      "id": "model-anomaly-mock",
+      "provider": "local-fixture",
+      "api_kind": "mock",
+      "display_name": "Telemetry Advisor Mock",
+      "version": "1",
+      "roles": [
+        "advisory"
+      ],
+      "authorized_for_lab": true,
+      "requires_secret": false
+    },
+    {
+      "id": "model-novamind-mock",
+      "provider": "local-fixture",
+      "api_kind": "mock",
+      "display_name": "NovaMind Model Demonstrator",
+      "version": "1",
+      "roles": [
+        "model_eval"
+      ],
+      "authorized_for_lab": true,
+      "requires_secret": false
+    },
+    {
+      "id": "model-telecom-mock",
+      "provider": "local-fixture",
+      "api_kind": "mock",
+      "display_name": "Cedar Support Assistant",
+      "version": "1",
+      "roles": [
+        "support"
+      ],
+      "authorized_for_lab": true,
+      "requires_secret": false
+    }
+  ]
+}

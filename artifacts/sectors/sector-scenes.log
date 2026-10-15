@@ -1,0 +1,37 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1244 batches
+PASS PWR-001 has a staffed continuity office
+PASS PWR-001 office routes have floor and capsule clearance
+PASS PWR-001 suspends distant presentation updates
+PASS streaming does not change authoritative services or NPC decisions
+PASS PWR-001 restores nearby detail and movement
+PASS TEL-001 has a staffed continuity office
+PASS TEL-001 office routes have floor and capsule clearance
+PASS TEL-001 suspends distant presentation updates
+PASS streaming does not change authoritative services or NPC decisions
+PASS TEL-001 restores nearby detail and movement
+PASS HSP-001 has a staffed continuity office
+PASS HSP-001 office routes have floor and capsule clearance
+PASS HSP-001 suspends distant presentation updates
+PASS streaming does not change authoritative services or NPC decisions
+PASS HSP-001 restores nearby detail and movement
+PASS J opens connected service operations
+PASS service operations fit the viewport
+PASS live panel shows measured business and administration failures
+PASS causal incident view shows measured cross-sector scope
+PASS hospital effect and scoped cooperative reviews reach the UI
+PASS overhead graph includes the five sector and two bank edges
+PASS directed map labels actual unavailable service paths
+PASS scene load resumes shared incident and business state
+PASS recovery appears consistently in the incident view and world
+PASS curated report contains three verified private comparisons
+PASS comparison screen preserves the shared world
+PASS UI exports replayable service evidence
+PASS pending remote exercise cannot fabricate a local outage
+PASS confirmed backend exercise updates the shared service view
+PASS remote sector simulation has no second client clock
+PASS disconnected sector controls are read-only
+SECTOR_SCENE_TESTS 31 checks, 0 failures

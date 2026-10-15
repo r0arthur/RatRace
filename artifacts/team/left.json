@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "kind": "team_state",
+  "authority_id": "893ffe41-a400-4151-a253-dea4e4eb3267",
+  "generation": 0,
+  "sequence": 4,
+  "configuration_digest": "9904e536a491914c798833fa20640358c70a5ebd947009354a9f68b3d96d7c21",
+  "team_id": "team-district-zero",
+  "team_name": "RatRace Research Team",
+  "self_id": "researcher-lee",
+  "session_id": "2ff43c2be26b4d7da4910fe09c74e8cf",
+  "members": [
+    {
+      "profile": {
+        "mode": "shared",
+        "researcher_id": "researcher-lee",
+        "display_name": "Lee",
+        "role": "operator",
+        "can_mutate": true
+      },
+      "session_id": "2ff43c2be26b4d7da4910fe09c74e8cf",
+      "slot": 0,
+      "position": [
+        0,
+        0.2,
+        23
+      ],
+      "yaw": 0.0,
+      "view": "immersive",
+      "moving": false,
+      "sequence": 0
+    }
+  ]
+}

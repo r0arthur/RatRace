@@ -1,0 +1,138 @@
+{
+	"adapter": "Mesa Intel(R) Graphics (MTL)",
+	"engine": "4.7.2-stable (official)",
+	"geometry_enabled": true,
+	"notes": "Four-second active-world samples after two-second warmup. Engine allocation, process RSS and renderer-reported memory are separate measures; no sustained throughput claim.",
+	"phase": "streamed",
+	"renderer": "gl_compatibility",
+	"resolution": [
+		1280,
+		800
+	],
+	"samples": [
+		{
+			"draw_calls": 1704.0,
+			"fps": 59.9772683664208,
+			"frame_p95_ms": 16.6666666666667,
+			"geometry": {
+				"cache_bytes": 4279686,
+				"enabled": true,
+				"failed_regions": [],
+				"last_load_ms": 0.0,
+				"loaded_regions": [
+					"region-harbor-reach",
+					"region-district-zero",
+					"region-meridian-bay"
+				],
+				"loads": 0,
+				"max_load_ms": 0.0,
+				"pending_loads": 0,
+				"prepare_ms": 2136.56,
+				"prepared": true,
+				"preparing": false,
+				"released_source_meshes": 18199,
+				"resident_detail_nodes": 845,
+				"total_detail_nodes": 2120,
+				"unloads": 9,
+				"wanted_regions": [
+					"region-district-zero",
+					"region-harbor-reach",
+					"region-meridian-bay"
+				]
+			},
+			"objects": 55668.0,
+			"render_memory_bytes": 81251036.0,
+			"resources": 243.0,
+			"rss_bytes": -1,
+			"sample_seconds": 4.018189,
+			"static_memory_bytes": 354813272,
+			"tick": 7,
+			"view": "district"
+		},
+		{
+			"draw_calls": 793.0,
+			"fps": 59.9245050695883,
+			"frame_p95_ms": 16.6666666666667,
+			"geometry": {
+				"cache_bytes": 4279686,
+				"enabled": true,
+				"failed_regions": [],
+				"last_load_ms": 0.0,
+				"loaded_regions": [
+					"region-harbor-reach",
+					"region-district-zero",
+					"region-meridian-bay"
+				],
+				"loads": 0,
+				"max_load_ms": 0.0,
+				"pending_loads": 0,
+				"prepare_ms": 2136.56,
+				"prepared": true,
+				"preparing": false,
+				"released_source_meshes": 18199,
+				"resident_detail_nodes": 845,
+				"total_detail_nodes": 2120,
+				"unloads": 9,
+				"wanted_regions": [
+					"region-district-zero",
+					"region-harbor-reach",
+					"region-meridian-bay"
+				]
+			},
+			"objects": 55565.0,
+			"render_memory_bytes": 81256588.0,
+			"resources": 243.0,
+			"rss_bytes": -1,
+			"sample_seconds": 4.021727,
+			"static_memory_bytes": 355453312,
+			"tick": 14,
+			"view": "coastal"
+		},
+		{
+			"draw_calls": 435.0,
+			"fps": 60.0039089683436,
+			"frame_p95_ms": 16.6666666666667,
+			"geometry": {
+				"cache_bytes": 4279686,
+				"enabled": true,
+				"failed_regions": [],
+				"last_load_ms": 35.344,
+				"loaded_regions": [
+					"region-harbor-reach",
+					"region-district-zero",
+					"region-san-francisco",
+					"region-mountain-view",
+					"region-menlo-park",
+					"region-memphis"
+				],
+				"loads": 4,
+				"max_load_ms": 43.7,
+				"pending_loads": 0,
+				"prepare_ms": 2136.56,
+				"prepared": true,
+				"preparing": false,
+				"released_source_meshes": 18199,
+				"resident_detail_nodes": 946,
+				"total_detail_nodes": 2120,
+				"unloads": 10,
+				"wanted_regions": [
+					"region-district-zero",
+					"region-mountain-view",
+					"region-menlo-park",
+					"region-san-francisco",
+					"region-memphis",
+					"region-harbor-reach"
+				]
+			},
+			"objects": 55835.0,
+			"render_memory_bytes": 83225408.0,
+			"resources": 243.0,
+			"rss_bytes": -1,
+			"sample_seconds": 4.016405,
+			"static_memory_bytes": 357851425,
+			"tick": 21,
+			"view": "international"
+		}
+	],
+	"simulation_paused": false
+}

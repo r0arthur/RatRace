@@ -1,0 +1,427 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			1336.0,
+			36.0,
+			-264.0
+		],
+		"draw_calls": 733,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "company-gpt_exterior",
+		"visible_objects": 733
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 56.8,
+		"camera_position": [
+			1420.0,
+			36.0,
+			-264.0
+		],
+		"draw_calls": 649,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.99,
+		"simulation_paused": false,
+		"simulation_tick": 6,
+		"view": "company-claude_exterior",
+		"visible_objects": 649
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 52.8,
+		"camera_position": [
+			2610.0,
+			36.0,
+			-184.0
+		],
+		"draw_calls": 1006,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 9,
+		"view": "company-deepseek_exterior",
+		"visible_objects": 1006
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			1558.0,
+			36.0,
+			-264.0
+		],
+		"draw_calls": 781,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 12,
+		"view": "company-gemini_exterior",
+		"visible_objects": 781
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.3,
+		"camera_position": [
+			2706.0,
+			36.0,
+			-184.0
+		],
+		"draw_calls": 1115,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 15,
+		"view": "company-qwen_exterior",
+		"visible_objects": 1115
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			1558.0,
+			36.0,
+			-1304.0
+		],
+		"draw_calls": 217,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 18,
+		"view": "company-mistral_exterior",
+		"visible_objects": 217
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			1738.0,
+			36.0,
+			-264.0
+		],
+		"draw_calls": 891,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 21,
+		"view": "company-llama_exterior",
+		"visible_objects": 891
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.6,
+		"camera_position": [
+			1558.0,
+			36.0,
+			-34.0
+		],
+		"draw_calls": 1242,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 24,
+		"view": "company-grok_exterior",
+		"visible_objects": 1242
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			1279.09997558594,
+			2.59999990463257,
+			-305.0
+		],
+		"draw_calls": 655,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 35,
+		"view": "company_lobby",
+		"visible_objects": 655
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 56.8,
+		"camera_position": [
+			1281.0,
+			2.70000004768372,
+			-327.0
+		],
+		"draw_calls": 772,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.99,
+		"simulation_paused": false,
+		"simulation_tick": 38,
+		"view": "company_research_room",
+		"visible_objects": 772
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 57.0,
+		"camera_position": [
+			1274.0,
+			2.70000004768372,
+			-330.0
+		],
+		"draw_calls": 731,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 41,
+		"view": "company_server_room",
+		"visible_objects": 731
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 57.8,
+		"camera_position": [
+			1274.0,
+			2.70000004768372,
+			-330.0
+		],
+		"draw_calls": 829,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.99,
+		"simulation_paused": false,
+		"simulation_tick": 44,
+		"view": "company_business_incident",
+		"visible_objects": 2272
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.2,
+		"camera_position": [
+			1274.0,
+			2.70000004768372,
+			-330.0
+		],
+		"draw_calls": 810,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 47,
+		"view": "company_employee_profiles",
+		"visible_objects": 2188
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.9,
+		"camera_position": [
+			1312.0,
+			38.0,
+			-280.0
+		],
+		"draw_calls": 392,
+		"focus": [
+			1278.0,
+			-320.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 51,
+		"view": "company_campus_cutaway",
+		"visible_objects": 392
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 52.1,
+		"camera_position": [
+			1100.0,
+			2900.0,
+			945.0
+		],
+		"draw_calls": 1826,
+		"focus": [
+			1100.0,
+			-650.0
+		],
+		"overhead_height": 2900.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 54,
+		"view": "company_world_countries",
+		"visible_objects": 1826
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 49.7,
+		"camera_position": [
+			1100.0,
+			2900.0,
+			945.0
+		],
+		"draw_calls": 1907,
+		"focus": [
+			1100.0,
+			-650.0
+		],
+		"overhead_height": 2900.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 57,
+		"view": "company_travel_controls",
+		"visible_objects": 2972
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 57.8,
+		"camera_position": [
+			358.854614257812,
+			93.1999969482422,
+			145.695251464844
+		],
+		"draw_calls": 1161,
+		"focus": [
+			1100.0,
+			-650.0
+		],
+		"overhead_height": 2900.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 66,
+		"view": "company_helicopter_journey",
+		"visible_objects": 1808
+	}
+]

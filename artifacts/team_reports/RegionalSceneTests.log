@@ -1,0 +1,34 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS legacy headless collision checks opt out of presentation streaming
+PASS distant crowd body and animation updates suspend together
+PASS distant furniture updates suspend while skyline roofs remain
+PASS streaming has a bounded complete actor inventory
+PASS detail suspension cannot change authoritative decisions or services
+PASS player proximity preserves physical interaction even while the map looks elsewhere
+PASS camera proximity restores room visibility updates
+PASS disabling streaming restores the original presentation processors
+PASS each configured city has an inspectable regional map marker
+PASS K opens the national country/city operations view
+PASS regional operations fit the viewport
+PASS the shared clock and menu remain inside the viewport
+PASS country table labels the existing core separately from regional rehearsals
+PASS country table reads the committed regional outage
+PASS aggregate workforce reflects the measured business interruption
+PASS regional care reserve and workforce effect reach the UI
+PASS city focus changes the camera without moving the researcher
+PASS overhead marker shows the same measured regional service state
+PASS regional controls cannot invent a second District Zero process
+PASS save/load resumes the shared regional reserve incident
+PASS country table and exercise history agree on recovery
+PASS operations compare three private replay-verified scenarios
+PASS regional comparison preserves the shared scene authority
+PASS regional UI exports structured comparison evidence
+PASS pending backend rehearsal has no predicted local service effect
+PASS confirmed backend snapshot updates the shared country table
+PASS regional remote mode has no independent client clock
+PASS disconnected regional mutation controls remain read-only
+REGIONAL_SCENE_TESTS 28 checks, 0 failures

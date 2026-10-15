@@ -1,0 +1,48 @@
+name: ai-security-civilization
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    platform: linux/amd64
+    user: "${AI_CIV_DOCKER_UID:-1000}:${AI_CIV_DOCKER_GID:-1000}"
+    init: true
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      AI_CIV_DEPLOYMENT: docker
+      AI_CIV_BACKEND_TOKEN: "${AI_CIV_BACKEND_TOKEN:?Run bash scripts/docker.sh prepare first, then use the wrapper}"
+      MODEL_PROVIDER: mock
+      AI_CIV_REGION_WORKERS: "${AI_CIV_REGION_WORKERS:-local}"
+      GODOT_BIN: /usr/local/bin/godot
+    volumes:
+      - type: bind
+        source: ./server/.state
+        target: /app/server/.state
+        bind:
+          create_host_path: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=268435456,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 2g
+    cpus: 2
+    stop_grace_period: 20s
+    healthcheck:
+      test: ["CMD", "python", "-m", "server.docker_healthcheck"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    networks:
+      - simulation
+
+networks:
+  simulation:
+    driver: bridge
+    internal: true

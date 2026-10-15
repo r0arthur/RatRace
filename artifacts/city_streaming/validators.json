@@ -1,0 +1,42 @@
+[
+  {
+    "validator": "config",
+    "exit_code": 0
+  },
+  {
+    "validator": "society",
+    "exit_code": 0
+  },
+  {
+    "validator": "companies",
+    "exit_code": 0
+  },
+  {
+    "validator": "aquacore",
+    "exit_code": 0
+  },
+  {
+    "validator": "research",
+    "exit_code": 0
+  },
+  {
+    "validator": "builder",
+    "exit_code": 0
+  },
+  {
+    "validator": "sectors",
+    "exit_code": 0
+  },
+  {
+    "validator": "regions",
+    "exit_code": 0
+  },
+  {
+    "validator": "durability",
+    "exit_code": 0
+  },
+  {
+    "validator": "city_streaming",
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS portable backend report passes Godot checksum, canonical and evidence checks
+PASS ownership history records creation, handover and current owner
+PASS completion joins actual closure evidence
+PASS report viewer states consistency and authority limits
+PASS unfinished reports remain open
+PASS archived report preserves its original epoch and evidence
+PASS invalid checksum report is refused even when rehashed
+PASS invalid owner report is refused even when rehashed
+PASS invalid closure report is refused even when rehashed
+PASS invalid root report is refused even when rehashed
+PASS invalid role report is refused even when rehashed
+PASS invalid epoch report is refused even when rehashed
+PASS invalid history report is refused even when rehashed
+PASS invalid future report is refused even when rehashed
+PASS invalid extra report is refused even when rehashed
+PASS invalid canonical report is refused even when rehashed
+PASS invalid budget report is refused even when rehashed
+PASS invalid provenance report is refused even when rehashed
+PASS payload size bound applies before JSON validation
+PASS viewer can enqueue only the read-only report command
+PASS report permission does not grant objective mutation
+PASS report reply preserves confirmed world and viewer permissions
+PASS disconnected client cannot manufacture a live export
+TEAM_REPORT: 23 checks, 0 failures

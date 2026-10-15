@@ -1,0 +1,84 @@
+{
+  "origin": "Original project-generated geometry",
+  "generator": "scripts/asset_pipeline/build_people.py",
+  "author": "RatRace asset pipeline",
+  "rights": "Project-owned generated assets; no third-party content",
+  "external_assets": false,
+  "units": "metres",
+  "models": [
+    "civilian_01.glb",
+    "civilian_01_lod.glb",
+    "civilian_02.glb",
+    "civilian_02_lod.glb",
+    "civilian_03.glb",
+    "civilian_03_lod.glb",
+    "researcher.glb",
+    "researcher_lod.glb",
+    "security.glb",
+    "security_lod.glb",
+    "worker.glb",
+    "worker_lod.glb"
+  ],
+  "metrics": {
+    "civilian_01.glb": {
+      "triangles": 6120,
+      "bytes": 229708,
+      "textures": 0
+    },
+    "civilian_01_lod.glb": {
+      "triangles": 1712,
+      "bytes": 71464,
+      "textures": 0
+    },
+    "civilian_02.glb": {
+      "triangles": 6120,
+      "bytes": 229716,
+      "textures": 0
+    },
+    "civilian_02_lod.glb": {
+      "triangles": 1712,
+      "bytes": 71668,
+      "textures": 0
+    },
+    "civilian_03.glb": {
+      "triangles": 6120,
+      "bytes": 229712,
+      "textures": 0
+    },
+    "civilian_03_lod.glb": {
+      "triangles": 1712,
+      "bytes": 71468,
+      "textures": 0
+    },
+    "researcher.glb": {
+      "triangles": 6120,
+      "bytes": 229712,
+      "textures": 0
+    },
+    "researcher_lod.glb": {
+      "triangles": 1712,
+      "bytes": 71468,
+      "textures": 0
+    },
+    "security.glb": {
+      "triangles": 6912,
+      "bytes": 265752,
+      "textures": 0
+    },
+    "security_lod.glb": {
+      "triangles": 1934,
+      "bytes": 82240,
+      "textures": 0
+    },
+    "worker.glb": {
+      "triangles": 7020,
+      "bytes": 274240,
+      "textures": 0
+    },
+    "worker_lod.glb": {
+      "triangles": 1964,
+      "bytes": 86220,
+      "textures": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.6 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Intel - Mesa Intel(R) Graphics (MTL)
+
+WARNING: Values of the ternary operator are not mutually compatible.
+   at: GDScript::reload (res://scripts/research/research_kernel.gd:43)
+WARNING: The parameter "action" is never used in the function "_deny()". If this is intended, prefix it with an underscore: "_action".
+   at: GDScript::reload (res://scripts/research/research_kernel.gd:52)
+WARNING: The variable "run" is declared below in the parent block.
+   at: GDScript::reload (res://scripts/regions/regional_kernel.gd:42)
+WARNING: The variable "run" is declared below in the parent block.
+   at: GDScript::reload (res://scripts/regions/regional_kernel.gd:51)
+WARNING: The local function parameter "size" is shadowing an already-declared property in the base class "Control".
+   at: GDScript::reload (res://scripts/ui/research_panel.gd:105)
+WARNING: The local variable "record" is declared but never used in the block. If this is intended, prefix it with an underscore: "_record".
+   at: GDScript::reload (res://scripts/regions/regional_replay.gd:32)
+WARNING: The local "for" iterator variable "run" is shadowing an already-declared function at line 8 in the current class.
+   at: GDScript::reload (res://scripts/regions/regional_replay.gd:70)
+WARNING: The variable "sign" has the same name as a built-in function.
+   at: GDScript::reload (res://scripts/world/landmark_site.gd:19)
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches

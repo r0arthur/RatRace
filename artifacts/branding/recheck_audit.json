@@ -1,0 +1,11 @@
+{
+  "visible_old_name_matches": [],
+  "scene": "res://scenes/world/RatRace.tscn",
+  "node": "Main/RatRace",
+  "preserved_compatibility": [
+    "world/API IDs",
+    "local save filename and storage directory",
+    "deployment identifiers",
+    "historical evidence"
+  ]
+}

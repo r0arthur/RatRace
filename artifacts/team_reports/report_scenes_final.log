@@ -1,0 +1,18 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS viewer has an enabled export control without mutation permission
+PASS real export button sends a read-only scoped report request
+PASS pending export changes neither the world nor the local report
+PASS confirmed report opens in the read-only viewer and clears its pending request
+PASS export provides a portable epoch-scoped save filename
+PASS report display cannot grant its recorded owner identity to the viewer
+PASS actual file save and import round trip preserves a valid report
+PASS malformed import preserves the previously open report and authoritative cache
+PASS oversized file import is rejected before loading its contents
+PASS disconnect disables live export while preserving offline report viewing/copying
+PASS offline import cannot restore a world or create shared ownership
+PASS direct offline export callback remains behind the backend boundary
+TEAM_REPORT_SCENES: 12 checks, 0 failures

@@ -1,0 +1,27 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 30.4,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 4590,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "region_active",
+		"visible_objects": 4979
+	}
+]

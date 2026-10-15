@@ -1,0 +1,110 @@
+[
+  {
+    "check": "smoke",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": []
+  },
+  {
+    "check": "test",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "INTEGRATION: 328 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-companies",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "COMPANY_TESTS 159 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-company-scenes",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "COMPANY_SCENE_TESTS 49 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-aquacore",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "FACILITY_TESTS 60 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-aquacore-scenes",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "FACILITY_SCENE_TESTS 20 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-remote",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "REMOTE_ADAPTER_TESTS 23 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-backend-scenes",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "BACKEND_SCENE_TESTS 24 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-research",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "RESEARCH_TESTS 64 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "test-research-scenes",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": [
+      "RESEARCH_SCENE_TESTS 21 checks, 0 failures"
+    ]
+  },
+  {
+    "check": "validate_config",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": []
+  },
+  {
+    "check": "validate_society",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": []
+  },
+  {
+    "check": "validate_companies",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": []
+  },
+  {
+    "check": "validate_aquacore",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": []
+  },
+  {
+    "check": "validate_research",
+    "exit_code": 0,
+    "script_errors": false,
+    "summary": []
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "ticks": 12,
+  "action_with_commit_ms": 16.452930009108968,
+  "tick_with_commit_median_ms": 24.644007498864084,
+  "tick_with_commit_max_ms": 31.534540001302958,
+  "worker_start_and_restore_ms": 853.5924769967096,
+  "database_bytes_after_close": 417792,
+  "snapshot_json_bytes": 165316,
+  "exact_restart_match": true,
+  "storage": {
+    "schema_version": "1.0",
+    "authority_id": "5d7e8f04-e819-4da1-8224-152607aa0674",
+    "generation": 0,
+    "world_revision": 135,
+    "recovered": false,
+    "durable": true,
+    "storage_version": 1,
+    "epoch": 0,
+    "commit_id": 14,
+    "current_events": 135,
+    "archived_events": 135
+  },
+  "limits": "12 ticks, one regional rehearsal, actual Godot and SQLite on this machine; no render FPS or sustained throughput measurement."
+}

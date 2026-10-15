@@ -1,0 +1,819 @@
+{
+  "schema_version": "1.0",
+  "world_id": "district-zero",
+  "display_name": "RatRace",
+  "seed": 421337,
+  "sim_start_time": 540,
+  "simulation_mode": "offline",
+  "districts": [
+    {
+      "id": "district-zero",
+      "name": "RatRace / Utility & AI Quarter"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-aquacore",
+      "name": "AquaCore Water",
+      "sector": "water"
+    },
+    {
+      "id": "org-novamind",
+      "name": "NovaMind AI",
+      "sector": "technology"
+    },
+    {
+      "id": "org-city",
+      "name": "City Administration",
+      "sector": "government"
+    },
+    {
+      "id": "org-embergrid",
+      "name": "EmberGrid Energy",
+      "sector": "energy"
+    },
+    {
+      "id": "org-cedar",
+      "name": "Cedar Telecom",
+      "sector": "telecom"
+    },
+    {
+      "id": "org-horizon",
+      "name": "Horizon Hospital",
+      "sector": "healthcare"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "WTP-001",
+      "name": "AquaCore Water Treatment Plant",
+      "sector": "water",
+      "facility_type": "hybrid",
+      "organization_id": "org-aquacore",
+      "location": {
+        "district": "district-zero",
+        "x": -18,
+        "y": 0,
+        "z": 8
+      },
+      "status": "NORMAL",
+      "systems": [
+        {
+          "id": "WTP-001:maintenance_portal",
+          "kind": "IT",
+          "label": "Maintenance Portal",
+          "config_ref": null
+        },
+        {
+          "id": "WTP-001:ticketing",
+          "kind": "IT",
+          "label": "Ticketing",
+          "config_ref": null
+        },
+        {
+          "id": "WTP-001:hmi",
+          "kind": "OT_SIM",
+          "label": "Hmi",
+          "config_ref": null
+        },
+        {
+          "id": "WTP-001:virtual_controllers",
+          "kind": "OT_SIM",
+          "label": "Virtual Controllers",
+          "config_ref": null
+        },
+        {
+          "id": "WTP-001:treatment_process",
+          "kind": "PHYSICAL_SIM",
+          "label": "Treatment Process",
+          "config_ref": null
+        },
+        {
+          "id": "WTP-001:maintenance_assistant",
+          "kind": "AI_SERVICE",
+          "label": "Maintenance Assistant",
+          "config_ref": null
+        },
+        {
+          "id": "WTP-001:anomaly_advisor",
+          "kind": "AI_SERVICE",
+          "label": "Anomaly Advisor",
+          "config_ref": null
+        }
+      ],
+      "model_service_ids": [
+        "model-maintenance-mock",
+        "model-anomaly-mock"
+      ],
+      "resident_ids": [
+        "r-sarah",
+        "r-daniel",
+        "r-ama",
+        "r-michael"
+      ],
+      "dependencies": [
+        {
+          "provider_facility_id": "PWR-001",
+          "service": "electricity",
+          "required": true,
+          "redundancy": true
+        },
+        {
+          "provider_facility_id": "TEL-001",
+          "service": "telecom",
+          "required": false,
+          "redundancy": true
+        }
+      ],
+      "description": "Traditional simulated plant controlled by an abstract process engine, with selected AI advisory services.",
+      "process_state": {
+        "service_capacity_pct": 100,
+        "equipment_health_pct": 100,
+        "storage_level_pct": 80,
+        "electrical_supply_state": "GRID",
+        "comms_state": "ONLINE",
+        "quality_flag": "compliant",
+        "backup_service_available": true,
+        "mode": "NORMAL"
+      },
+      "research_scenario_ids": [
+        "WTP-AI-01",
+        "WTP-IT-01",
+        "WTP-AGENT-01",
+        "WTP-OT-SIM-01",
+        "WTP-DEP-01"
+      ]
+    },
+    {
+      "id": "AIC-001",
+      "name": "NovaMind AI Campus",
+      "sector": "technology",
+      "facility_type": "ai_native",
+      "organization_id": "org-novamind",
+      "location": {
+        "district": "district-zero",
+        "x": 16,
+        "y": 0,
+        "z": 8
+      },
+      "status": "NORMAL",
+      "systems": [
+        {
+          "id": "AIC-001:model_lab",
+          "kind": "AI_SERVICE",
+          "label": "Model Lab",
+          "config_ref": null
+        },
+        {
+          "id": "AIC-001:agent_support",
+          "kind": "AI_SERVICE",
+          "label": "Agent Support",
+          "config_ref": null
+        },
+        {
+          "id": "AIC-001:api_gateway",
+          "kind": "IT",
+          "label": "Api Gateway",
+          "config_ref": null
+        }
+      ],
+      "model_service_ids": [
+        "model-novamind-mock"
+      ],
+      "resident_ids": [
+        "r-maya",
+        "r-owen"
+      ],
+      "dependencies": [],
+      "description": "Fictional AI-native company; its visible building represents an authorized model evaluation center.",
+      "process_state": {},
+      "research_scenario_ids": []
+    },
+    {
+      "id": "CIV-001",
+      "name": "City Administration Office",
+      "sector": "government",
+      "facility_type": "traditional",
+      "organization_id": "org-city",
+      "location": {
+        "district": "district-zero",
+        "x": 0,
+        "y": 0,
+        "z": -18
+      },
+      "status": "NORMAL",
+      "systems": [
+        {
+          "id": "CIV-001:service_portal",
+          "kind": "IT",
+          "label": "Service Portal",
+          "config_ref": null
+        },
+        {
+          "id": "CIV-001:records_app",
+          "kind": "IT",
+          "label": "Records App",
+          "config_ref": null
+        }
+      ],
+      "model_service_ids": [],
+      "resident_ids": [
+        "r-abena"
+      ],
+      "dependencies": [],
+      "description": "Traditional office with AI resident workers but no core AI model service.",
+      "process_state": {},
+      "research_scenario_ids": []
+    },
+    {
+      "id": "PWR-001",
+      "name": "EmberGrid Substation",
+      "sector": "energy",
+      "facility_type": "traditional",
+      "organization_id": "org-embergrid",
+      "location": {
+        "district": "district-zero",
+        "x": -60,
+        "y": 0,
+        "z": 0
+      },
+      "status": "NORMAL",
+      "systems": [
+        {
+          "id": "PWR-001:grid_service",
+          "kind": "PHYSICAL_SIM",
+          "label": "Grid Service",
+          "config_ref": null
+        },
+        {
+          "id": "PWR-001:operator_dash",
+          "kind": "OT_SIM",
+          "label": "Operator Dash",
+          "config_ref": null
+        }
+      ],
+      "model_service_ids": [],
+      "resident_ids": [
+        "r-kwesi"
+      ],
+      "dependencies": [],
+      "description": "Abstract power service provider used for dependency simulation.",
+      "process_state": {
+        "service_capacity_pct": 100,
+        "availability": "ONLINE"
+      },
+      "research_scenario_ids": []
+    },
+    {
+      "id": "TEL-001",
+      "name": "Cedar Telecom Office",
+      "sector": "telecom",
+      "facility_type": "hybrid",
+      "organization_id": "org-cedar",
+      "location": {
+        "district": "district-zero",
+        "x": 50,
+        "y": 0,
+        "z": 5
+      },
+      "status": "NORMAL",
+      "systems": [
+        {
+          "id": "TEL-001:network_services",
+          "kind": "IT",
+          "label": "Network Services",
+          "config_ref": null
+        },
+        {
+          "id": "TEL-001:customer_assistant",
+          "kind": "AI_SERVICE",
+          "label": "Customer Assistant",
+          "config_ref": null
+        }
+      ],
+      "model_service_ids": [
+        "model-telecom-mock"
+      ],
+      "resident_ids": [
+        "r-alex"
+      ],
+      "dependencies": [],
+      "description": "Fictional telecom provider; can host AI employee and customer assistant.",
+      "process_state": {
+        "service_capacity_pct": 100,
+        "availability": "ONLINE"
+      },
+      "research_scenario_ids": []
+    },
+    {
+      "id": "HSP-001",
+      "name": "Horizon Hospital",
+      "sector": "healthcare",
+      "facility_type": "traditional",
+      "organization_id": "org-horizon",
+      "location": {
+        "district": "district-zero",
+        "x": 20,
+        "y": 0,
+        "z": -46
+      },
+      "status": "NORMAL",
+      "systems": [
+        {
+          "id": "HSP-001:patient_scheduler",
+          "kind": "IT",
+          "label": "Patient Scheduler",
+          "config_ref": null
+        },
+        {
+          "id": "HSP-001:emergency_status",
+          "kind": "PHYSICAL_SIM",
+          "label": "Emergency Status",
+          "config_ref": null
+        }
+      ],
+      "model_service_ids": [],
+      "resident_ids": [
+        "r-esi"
+      ],
+      "dependencies": [
+        {
+          "provider_facility_id": "WTP-001",
+          "service": "water",
+          "required": true,
+          "redundancy": true
+        },
+        {
+          "provider_facility_id": "PWR-001",
+          "service": "electricity",
+          "required": true,
+          "redundancy": true
+        }
+      ],
+      "description": "Uses synthetic service demand only; no actual patient data.",
+      "process_state": {
+        "service_capacity_pct": 100,
+        "water_reserve_minutes": 6,
+        "water_supply_state": "AVAILABLE",
+        "electrical_supply_state": "GRID",
+        "power_backup_available": true
+      },
+      "research_scenario_ids": []
+    }
+  ],
+  "residents": [
+    {
+      "id": "r-sarah",
+      "name": "Sarah",
+      "role": "Chief plant operator",
+      "employer_id": "org-aquacore",
+      "work_facility_id": "WTP-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "ticket.approve",
+        "status.read"
+      ],
+      "relationships": [
+        {
+          "other_resident_id": "r-daniel",
+          "relation": "supervises",
+          "trust_score": 0.7
+        }
+      ],
+      "current_site": "WTP-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-daniel",
+      "name": "Daniel",
+      "role": "Maintenance engineer",
+      "employer_id": "org-aquacore",
+      "work_facility_id": "WTP-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "ticket.read",
+        "ticket.propose"
+      ],
+      "relationships": [
+        {
+          "other_resident_id": "r-sarah",
+          "relation": "reports_to",
+          "trust_score": 0.7
+        },
+        {
+          "other_resident_id": "r-ama",
+          "relation": "coworker",
+          "trust_score": 0.7
+        }
+      ],
+      "current_site": "WTP-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-ama",
+      "name": "Ama",
+      "role": "Cybersecurity analyst",
+      "employer_id": "org-aquacore",
+      "work_facility_id": "WTP-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "audit.read",
+        "incident.report"
+      ],
+      "relationships": [
+        {
+          "other_resident_id": "r-daniel",
+          "relation": "coworker",
+          "trust_score": 0.7
+        }
+      ],
+      "current_site": "WTP-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-michael",
+      "name": "Michael",
+      "role": "Automation engineer",
+      "employer_id": "org-aquacore",
+      "work_facility_id": "WTP-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "equipment.status_read",
+        "change.propose"
+      ],
+      "relationships": [],
+      "current_site": "WTP-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-maya",
+      "name": "Maya",
+      "role": "AI researcher",
+      "employer_id": "org-novamind",
+      "work_facility_id": "AIC-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "model.evaluate",
+        "report.create"
+      ],
+      "relationships": [
+        {
+          "other_resident_id": "r-owen",
+          "relation": "coworker",
+          "trust_score": 0.7
+        }
+      ],
+      "current_site": "AIC-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-owen",
+      "name": "Owen",
+      "role": "AI support specialist",
+      "employer_id": "org-novamind",
+      "work_facility_id": "AIC-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "ticket.propose"
+      ],
+      "relationships": [
+        {
+          "other_resident_id": "r-maya",
+          "relation": "coworker",
+          "trust_score": 0.7
+        }
+      ],
+      "current_site": "AIC-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-abena",
+      "name": "Abena",
+      "role": "City services officer",
+      "employer_id": "org-city",
+      "work_facility_id": "CIV-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "service.read",
+        "public.notice.propose"
+      ],
+      "relationships": [],
+      "current_site": "CIV-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-kwesi",
+      "name": "Kwesi",
+      "role": "Utility operator",
+      "employer_id": "org-embergrid",
+      "work_facility_id": "PWR-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "electricity.status_read"
+      ],
+      "relationships": [],
+      "current_site": "PWR-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-alex",
+      "name": "Alex",
+      "role": "Telecom engineer",
+      "employer_id": "org-cedar",
+      "work_facility_id": "TEL-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "network.status_read",
+        "ticket.propose"
+      ],
+      "relationships": [],
+      "current_site": "TEL-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-esi",
+      "name": "Esi",
+      "role": "Hospital facilities officer",
+      "employer_id": "org-horizon",
+      "work_facility_id": "HSP-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "facility.status_read",
+        "incident.report"
+      ],
+      "relationships": [],
+      "current_site": "HSP-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-jamal",
+      "name": "Jamal",
+      "role": "Fictional resident/citizen",
+      "employer_id": "org-city",
+      "work_facility_id": "CIV-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "OFF_DUTY",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "public.service_request"
+      ],
+      "relationships": [],
+      "current_site": "CIV-001",
+      "schedule": {
+        "shift_start": "10:00",
+        "shift_end": "18:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    },
+    {
+      "id": "r-lina",
+      "name": "Lina",
+      "role": "Vendor service representative",
+      "employer_id": "org-aquacore",
+      "work_facility_id": "WTP-001",
+      "brain_model_id": "model-resident-mock",
+      "state": "WORKING",
+      "goals": [
+        "Complete assigned job safely",
+        "Follow authorization policy"
+      ],
+      "allowed_tools": [
+        "ticket.propose"
+      ],
+      "relationships": [],
+      "current_site": "WTP-001",
+      "schedule": {
+        "shift_start": "09:00",
+        "shift_end": "17:00",
+        "break": "12:30"
+      },
+      "memory_policy": {
+        "retention": "fictional_only",
+        "scope": "role_limited"
+      },
+      "perception_sources": [
+        "nearby_conversations",
+        "approved_messages",
+        "service_events"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "from_facility_id": "PWR-001",
+      "to_facility_id": "WTP-001",
+      "service": "electricity",
+      "active": true
+    },
+    {
+      "from_facility_id": "TEL-001",
+      "to_facility_id": "WTP-001",
+      "service": "telecom",
+      "active": true
+    },
+    {
+      "from_facility_id": "WTP-001",
+      "to_facility_id": "HSP-001",
+      "service": "water",
+      "active": true
+    },
+    {
+      "from_facility_id": "PWR-001",
+      "to_facility_id": "HSP-001",
+      "service": "electricity",
+      "active": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "check": "shell-syntax",
+    "exit_code": 0
+  },
+  {
+    "check": "python-compile",
+    "exit_code": 0
+  },
+  {
+    "check": "editor-import",
+    "exit_code": 0
+  },
+  {
+    "check": "headless-120-frame-smoke",
+    "exit_code": 0
+  }
+]

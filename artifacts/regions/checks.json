@@ -1,0 +1,52 @@
+[
+  {
+    "name": "import",
+    "exit_code": 0,
+    "seconds": 8.25
+  },
+  {
+    "name": "smoke",
+    "exit_code": 0,
+    "seconds": 29.955
+  },
+  {
+    "name": "validate_aquacore",
+    "exit_code": 0,
+    "seconds": 0.059
+  },
+  {
+    "name": "validate_builder",
+    "exit_code": 0,
+    "seconds": 0.24
+  },
+  {
+    "name": "validate_companies",
+    "exit_code": 0,
+    "seconds": 0.425
+  },
+  {
+    "name": "validate_config",
+    "exit_code": 0,
+    "seconds": 0.345
+  },
+  {
+    "name": "validate_regions",
+    "exit_code": 0,
+    "seconds": 0.584
+  },
+  {
+    "name": "validate_research",
+    "exit_code": 0,
+    "seconds": 0.211
+  },
+  {
+    "name": "validate_sectors",
+    "exit_code": 0,
+    "seconds": 0.886
+  },
+  {
+    "name": "validate_society",
+    "exit_code": 0,
+    "seconds": 0.23
+  }
+]

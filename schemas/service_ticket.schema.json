@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic service review ticket",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "creator_id", "facility_id", "summary", "status", "created_at", "source_event_id", "created_event_id", "reviewer_id", "review_event_id", "verification"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^TKT-[0-9]{4}$"},
+    "creator_id": {"type": "string"},
+    "facility_id": {"type": "string"},
+    "summary": {"type": "string", "maxLength": 256},
+    "status": {"enum": ["OPEN", "ACKNOWLEDGED"]},
+    "created_at": {"type": "integer", "minimum": 0},
+    "source_event_id": {"type": "string"},
+    "created_event_id": {"type": "string"},
+    "reviewer_id": {"type": "string"},
+    "review_event_id": {"type": "string"},
+    "verification": {"const": "unverified_report"}
+  }
+}

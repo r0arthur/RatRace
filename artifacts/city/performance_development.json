@@ -1,0 +1,152 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 25.3,
+		"camera_position": [
+			-372.0,
+			70.0,
+			-238.0
+		],
+		"draw_calls": 1264,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "stadium",
+		"visible_objects": 1882
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 38.9,
+		"camera_position": [
+			-284.0,
+			4.5,
+			-270.0
+		],
+		"draw_calls": 705,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.03,
+		"simulation_paused": false,
+		"simulation_tick": 6,
+		"view": "stadium_concourse",
+		"visible_objects": 1323
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 22.4,
+		"camera_position": [
+			400.0,
+			62.0,
+			-224.0
+		],
+		"draw_calls": 1560,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 9,
+		"view": "tower_construction",
+		"visible_objects": 2273
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 25.0,
+		"camera_position": [
+			383.0,
+			65.0,
+			-312.0
+		],
+		"draw_calls": 1337,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.04,
+		"simulation_paused": false,
+		"simulation_tick": 12,
+		"view": "community_construction",
+		"visible_objects": 2031
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 26.0,
+		"camera_position": [
+			-68.0,
+			5.0,
+			-393.0
+		],
+		"draw_calls": 1604,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.04,
+		"simulation_paused": false,
+		"simulation_tick": 15,
+		"view": "construction_machinery",
+		"visible_objects": 2157
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 15.2,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 4099,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.04,
+		"simulation_paused": false,
+		"simulation_tick": 19,
+		"view": "region_active",
+		"visible_objects": 4516
+	}
+]

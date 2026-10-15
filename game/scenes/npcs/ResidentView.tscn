@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/npcs/resident_view.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/ResearchPlayer.tscn" id="2"]
+[node name="ResidentView" instance=ExtResource("2")]
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1")

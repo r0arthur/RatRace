@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reserved builder plots and capabilities",
+  "const": {
+    "schema_version": "1.0",
+    "author": {
+      "id": "human-local",
+      "role": "world_builder",
+      "scopes": [
+        "scenario.author",
+        "builder.apply",
+        "builder.export"
+      ]
+    },
+    "limits": {
+      "facilities": 4,
+      "staff_per_facility": 4,
+      "fixture_bytes": 65536
+    },
+    "plots": [
+      {
+        "id": "district-west",
+        "name": "RatRace / North far west",
+        "x": -62,
+        "z": -120
+      },
+      {
+        "id": "district-north-west",
+        "name": "RatRace / North west",
+        "x": -22,
+        "z": -120
+      },
+      {
+        "id": "district-north-east",
+        "name": "RatRace / North east",
+        "x": 22,
+        "z": -120
+      },
+      {
+        "id": "district-north-outer",
+        "name": "RatRace / North outer",
+        "x": 62,
+        "z": -120
+      }
+    ],
+    "providers": [
+      {
+        "id": "PWR-001",
+        "service": "electricity",
+        "name": "EmberGrid electricity"
+      },
+      {
+        "id": "TEL-001",
+        "service": "telecom",
+        "name": "Cedar telecommunications"
+      },
+      {
+        "id": "WTP-001",
+        "service": "water",
+        "name": "AquaCore water"
+      }
+    ]
+  }
+}

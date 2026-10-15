@@ -1,0 +1,42 @@
+{
+	"all_resolved": true,
+	"concurrent_exercises": 4,
+	"concurrent_steps_ms": 23.734,
+	"engine": "4.7.2-stable (official)",
+	"environment": "headless",
+	"horizon_minutes": 24,
+	"new_event_count": 404,
+	"notes": "Timings include the existing society/company workload; engine static memory is not process RSS or rendered FPS.",
+	"private_compare_and_replay_ms": 520.163,
+	"region_count": 12,
+	"static_memory_bytes": 52876221,
+	"variants": [
+		{
+			"benchmark": {
+				"logical_steps": 24,
+				"new_event_count": 344,
+				"simulation_ms": 80.622
+			},
+			"replay_matches": true,
+			"variant": "baseline"
+		},
+		{
+			"benchmark": {
+				"logical_steps": 24,
+				"new_event_count": 359,
+				"simulation_ms": 78.318
+			},
+			"replay_matches": true,
+			"variant": "defense_enabled"
+		},
+		{
+			"benchmark": {
+				"logical_steps": 24,
+				"new_event_count": 357,
+				"simulation_ms": 76.455
+			},
+			"replay_matches": true,
+			"variant": "defense_disabled"
+		}
+	]
+}

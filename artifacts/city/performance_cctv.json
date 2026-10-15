@@ -1,0 +1,96 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 52.7,
+		"camera_position": [
+			-38.0,
+			5.90000009536743,
+			21.0
+		],
+		"draw_calls": 3201,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"view": "cctv_street",
+		"visible_objects": 3782
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 50.1,
+		"camera_position": [
+			-58.5999984741211,
+			7.0,
+			108.199996948242
+		],
+		"draw_calls": 3590,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "cctv_building",
+		"visible_objects": 4179
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-575.200012207031,
+			10.0120153427124,
+			-112.529663085938
+		],
+		"draw_calls": 854,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"view": "cctv_train",
+		"visible_objects": 1434
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 35.3,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 4612,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "region_active",
+		"visible_objects": 5001
+	}
+]

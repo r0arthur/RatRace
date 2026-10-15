@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS menu opens the accessible shared researchers panel
+PASS panel clearly labels authenticated identity and permissions
+PASS panel shows configured roles without inventing online presence
+PASS actual committed commands retain researcher provenance
+PASS HUD labels the shared viewer session
+PASS regional mutation controls are disabled for a connected viewer
+PASS direct UI callbacks still cannot bypass the role gate
+PASS viewing individual records cannot alter shared state
+PASS confirmed operator packet enables an authorized recovery request
+PASS disconnected panel keeps confirmed history and labels its recording
+PASS shared researcher panel fits the existing viewport
+PASS Escape/menu closure restores the standard interaction context
+PASS offline mode retains its local researcher and independent authority
+RESEARCHER_SCENE_TESTS 13 checks, 0 failures

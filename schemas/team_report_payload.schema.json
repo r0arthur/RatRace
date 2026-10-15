@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "commit_id": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Commit Id",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^evt-[0-9]{6,10}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "event_type": {
+          "enum": [
+            "regional.exercise_started",
+            "regional.exercise_closed"
+          ],
+          "title": "Event Type",
+          "type": "string"
+        },
+        "sim_time": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Sim Time",
+          "type": "integer"
+        },
+        "actor_id": {
+          "enum": [
+            "human-local",
+            "regional-engine"
+          ],
+          "title": "Actor Id",
+          "type": "string"
+        },
+        "target_id": {
+          "pattern": "^region-[a-z0-9-]{1,60}$",
+          "title": "Target Id",
+          "type": "string"
+        },
+        "run_id": {
+          "pattern": "^REG-[0-9]{4}$",
+          "title": "Run Id",
+          "type": "string"
+        },
+        "source_action_id": {
+          "anyOf": [
+            {
+              "pattern": "^researcher-[a-z0-9-]{1,40}:[a-f0-9]{40}$",
+              "type": "string"
+            },
+            {
+              "const": "",
+              "type": "string"
+            }
+          ],
+          "title": "Source Action Id"
+        },
+        "scenario_id": {
+          "anyOf": [
+            {
+              "enum": [
+                "REGION-GRID-01",
+                "REGION-COMMS-01",
+                "REGION-CAPACITY-01"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Scenario Id"
+        }
+      },
+      "required": [
+        "commit_id",
+        "event_id",
+        "event_type",
+        "sim_time",
+        "actor_id",
+        "target_id",
+        "run_id",
+        "source_action_id",
+        "scenario_id"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "History": {
+      "additionalProperties": false,
+      "properties": {
+        "board_revision": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Board Revision",
+          "type": "integer"
+        },
+        "objective": {
+          "$ref": "#/$defs/ReportObjective"
+        },
+        "receipt": {
+          "$ref": "#/$defs/Receipt"
+        }
+      },
+      "required": [
+        "board_revision",
+        "objective",
+        "receipt"
+      ],
+      "title": "History",
+      "type": "object"
+    },
+    "Receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "commit_id": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Commit Id",
+          "type": "integer"
+        },
+        "epoch": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Epoch",
+          "type": "integer"
+        },
+        "generation": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Generation",
+          "type": "integer"
+        },
+        "world_revision": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "World Revision",
+          "type": "integer"
+        },
+        "sim_time": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Sim Time",
+          "type": "integer"
+        },
+        "researcher_id": {
+          "pattern": "^researcher-[a-z0-9-]{1,40}$",
+          "title": "Researcher Id",
+          "type": "string"
+        },
+        "role": {
+          "const": "operator",
+          "title": "Role",
+          "type": "string"
+        },
+        "execution_id": {
+          "pattern": "^researcher-[a-z0-9-]{1,40}:[a-f0-9]{40}$",
+          "title": "Execution Id",
+          "type": "string"
+        },
+        "operation": {
+          "enum": [
+            "regional.start",
+            "coordination.create",
+            "coordination.transfer",
+            "coordination.claim",
+            "coordination.cancel",
+            "coordination.complete"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "target_id": {
+          "pattern": "^(objective-[0-9]{4}|region-[a-z0-9-]{1,60})$",
+          "title": "Target Id",
+          "type": "string"
+        },
+        "committed_event_ids": {
+          "items": {
+            "pattern": "^evt-[0-9]{6,10}$",
+            "type": "string"
+          },
+          "maxItems": 32,
+          "title": "Committed Event Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "commit_id",
+        "epoch",
+        "generation",
+        "world_revision",
+        "sim_time",
+        "researcher_id",
+        "role",
+        "execution_id",
+        "operation",
+        "target_id",
+        "committed_event_ids"
+      ],
+      "title": "Receipt",
+      "type": "object"
+    },
+    "ReportObjective": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^objective-[0-9]{4}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "run_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "region_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Region Id",
+          "type": "string"
+        },
+        "root_event_id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Root Event Id",
+          "type": "string"
+        },
+        "created_by": {
+          "pattern": "^researcher-[a-z0-9-]{1,40}$",
+          "title": "Created By",
+          "type": "string"
+        },
+        "owner_id": {
+          "pattern": "^researcher-[a-z0-9-]{1,40}$",
+          "title": "Owner Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "OPEN",
+            "COMPLETED",
+            "CANCELLED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "completed_event_id": {
+          "maxLength": 100,
+          "title": "Completed Event Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "run_id",
+        "region_id",
+        "root_event_id",
+        "created_by",
+        "owner_id",
+        "status",
+        "completed_event_id"
+      ],
+      "title": "ReportObjective",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "kind": {
+      "const": "team_session_report",
+      "title": "Kind",
+      "type": "string"
+    },
+    "world_id": {
+      "const": "district-zero",
+      "title": "World Id",
+      "type": "string"
+    },
+    "provenance": {
+      "const": "synthetic_backend_recording",
+      "title": "Provenance",
+      "type": "string"
+    },
+    "verification": {
+      "const": "consistency_only_unsigned",
+      "title": "Verification",
+      "type": "string"
+    },
+    "epoch": {
+      "maximum": 2147483647,
+      "minimum": 0,
+      "title": "Epoch",
+      "type": "integer"
+    },
+    "generation": {
+      "maximum": 2147483647,
+      "minimum": 0,
+      "title": "Generation",
+      "type": "integer"
+    },
+    "through_commit": {
+      "maximum": 2147483647,
+      "minimum": 0,
+      "title": "Through Commit",
+      "type": "integer"
+    },
+    "objective": {
+      "$ref": "#/$defs/ReportObjective"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/History"
+      },
+      "maxItems": 128,
+      "minItems": 1,
+      "title": "History",
+      "type": "array"
+    },
+    "start_receipt": {
+      "$ref": "#/$defs/Receipt"
+    },
+    "root_event": {
+      "$ref": "#/$defs/Evidence"
+    },
+    "closure_event": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Evidence"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scenario_id": {
+      "enum": [
+        "REGION-GRID-01",
+        "REGION-COMMS-01",
+        "REGION-CAPACITY-01"
+      ],
+      "title": "Scenario Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "kind",
+    "world_id",
+    "provenance",
+    "verification",
+    "epoch",
+    "generation",
+    "through_commit",
+    "objective",
+    "history",
+    "start_receipt",
+    "root_event",
+    "closure_event",
+    "scenario_id"
+  ],
+  "title": "ReportPayload",
+  "type": "object"
+}

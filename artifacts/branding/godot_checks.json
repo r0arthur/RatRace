@@ -1,0 +1,83 @@
+{
+  "checks": 659,
+  "all_passed": true,
+  "scenes": [
+    {
+      "scene": "Integration",
+      "checks": 331,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "CompanySceneTests",
+      "checks": 49,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "BuilderTests",
+      "checks": 69,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "RegionalTests",
+      "checks": 49,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "RegionalSceneTests",
+      "checks": 28,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "CityStreamingTests",
+      "checks": 39,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "TeamTests",
+      "checks": 24,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "TeamSceneTests",
+      "checks": 16,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "LanTests",
+      "checks": 36,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "ResearcherTravelSceneTests",
+      "checks": 18,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "scene": "BrandingPreview",
+      "checks": 0,
+      "failures": 0,
+      "exit_code": 0,
+      "passed": true
+    }
+  ]
+}

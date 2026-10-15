@@ -1,0 +1,86 @@
+{
+  "scope": "Actual local Godot subprocesses and SQLite commits; four concurrent countries, 16 ticks, exact full snapshot/event parity at every tick. Timings include central verification and SQLite only in the country-process case; not a scaling benchmark.",
+  "status": {
+    "schema_version": "1.0",
+    "authority_id": "e4c7c974-82ad-4ac7-898e-9e972c6770db",
+    "generation": 0,
+    "world_revision": 319,
+    "sim_time": 556,
+    "available": true,
+    "mode": "country_processes",
+    "transport": "private_stdio",
+    "failed": false,
+    "committed_ticks": 16,
+    "aborted_ticks": 0,
+    "last_tick_ms": 108.81,
+    "workers": [
+      {
+        "country_id": "country-coastal",
+        "region_count": 5,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 12
+      },
+      {
+        "country_id": "country-us",
+        "region_count": 4,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 12
+      },
+      {
+        "country_id": "country-china",
+        "region_count": 1,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 16
+      },
+      {
+        "country_id": "country-france",
+        "region_count": 1,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 12
+      }
+    ]
+  },
+  "exact_snapshots_matched": 16,
+  "timings": {
+    "local_ms": [
+      22.23,
+      23.38,
+      21.9,
+      39.04,
+      27.68,
+      27.76,
+      27.53,
+      31.37,
+      32.79,
+      41.87,
+      35.71,
+      37.81,
+      43.24,
+      44.67,
+      40.78,
+      51.68
+    ],
+    "country_processes_ms": [
+      69.07,
+      69.64,
+      79.57,
+      94.05,
+      90.96,
+      92.02,
+      95.51,
+      90.77,
+      117.16,
+      123.42,
+      109.41,
+      112.24,
+      132.24,
+      124.17,
+      121.9,
+      126.68
+    ]
+  }
+}

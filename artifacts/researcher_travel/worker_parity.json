@@ -1,0 +1,8 @@
+{
+  "matched_ticks": 24,
+  "researchers": [
+    "researcher-lee",
+    "researcher-morgan"
+  ],
+  "scope": "Actual local Godot country subprocesses; exact full snapshot/event parity at every tick, including two owned arrivals. No performance claim."
+}

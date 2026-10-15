@@ -1,0 +1,235 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "world_id",
+    "synthetic",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "world_id": {
+      "const": "district-zero"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "entries": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "organization_name",
+          "facility_name",
+          "sector",
+          "facility_type",
+          "plot_id",
+          "description",
+          "model_service_ids",
+          "research_scenario_ids",
+          "staff",
+          "dependencies"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,31}$"
+          },
+          "organization_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+          },
+          "facility_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+          },
+          "sector": {
+            "enum": [
+              "finance",
+              "research",
+              "services"
+            ]
+          },
+          "facility_type": {
+            "enum": [
+              "traditional",
+              "hybrid",
+              "ai_native"
+            ]
+          },
+          "plot_id": {
+            "enum": [
+              "district-west",
+              "district-north-west",
+              "district-north-east",
+              "district-north-outer"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 500,
+            "pattern": "^[^\\x00-\\x1f\\x7f]*$"
+          },
+          "model_service_ids": {
+            "type": "array",
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "model-maintenance-mock",
+                "model-anomaly-mock",
+                "model-novamind-mock",
+                "model-telecom-mock"
+              ]
+            }
+          },
+          "research_scenario_ids": {
+            "type": "array",
+            "maxItems": 5,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "WTP-AI-01",
+                "WTP-IT-01",
+                "WTP-AGENT-01",
+                "WTP-OT-SIM-01",
+                "WTP-DEP-01"
+              ]
+            }
+          },
+          "staff": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "role",
+                "brain_model_id",
+                "schedule"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 60,
+                  "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+                },
+                "role": {
+                  "enum": [
+                    "Customer service",
+                    "Support analyst",
+                    "Reviewer"
+                  ]
+                },
+                "brain_model_id": {
+                  "enum": [
+                    "model-resident-mock",
+                    "model-maintenance-mock",
+                    "model-anomaly-mock",
+                    "model-novamind-mock",
+                    "model-telecom-mock"
+                  ]
+                },
+                "schedule": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "shift_start",
+                    "shift_end",
+                    "break"
+                  ],
+                  "properties": {
+                    "shift_start": {
+                      "type": "string",
+                      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                    },
+                    "shift_end": {
+                      "type": "string",
+                      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                    },
+                    "break": {
+                      "type": "string",
+                      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "dependencies": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "provider_facility_id",
+                "service",
+                "redundancy"
+              ],
+              "properties": {
+                "provider_facility_id": {
+                  "enum": [
+                    "PWR-001",
+                    "TEL-001",
+                    "WTP-001"
+                  ]
+                },
+                "service": {
+                  "enum": [
+                    "electricity",
+                    "telecom",
+                    "water"
+                  ]
+                },
+                "redundancy": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "facility_type": {
+                  "const": "traditional"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "model_service_ids": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "model_service_ids": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portable world builder fixture"
+}

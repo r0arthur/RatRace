@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "mode": "offline_abstract",
+  "plant_id": "WTP-001",
+  "rules": {
+    "power_outage_minutes": 12,
+    "telecom_outage_minutes": 8,
+    "capacity_recovery_per_minute": 25,
+    "storage_target_pct": 80,
+    "storage_loss_per_minute": 4,
+    "storage_recovery_per_minute": 8,
+    "hospital_reserve_minutes": 6,
+    "hospital_degraded_capacity_pct": 60,
+    "water_availability_threshold_pct": 75,
+    "equipment_fault_health_pct": 55,
+    "maintenance_minutes": 4,
+    "equipment_recovery_per_minute": 15,
+    "maximum_incidents": 32
+  },
+  "scenarios": [
+    {"id": "WTP-DEP-01", "name": "Power dependency exercise", "source_id": "PWR-001", "variants": ["backup_available", "backup_unavailable"], "classification": "seeded_known"},
+    {"id": "WTP-COMMS-01", "name": "Telecom continuity exercise", "source_id": "TEL-001", "variants": ["local_fallback"], "classification": "seeded_known"},
+    {"id": "WTP-MAINT-01", "name": "Verified equipment maintenance", "source_id": "WTP-001", "variants": ["equipment_fault"], "classification": "seeded_known"}
+  ],
+  "safety": {
+    "synthetic": true,
+    "network_enabled": false,
+    "parameter_units": "fictional_normalized_points",
+    "review_owner": "human-local",
+    "scope": ["WTP-001", "PWR-001", "TEL-001", "HSP-001"],
+    "assumptions": [
+      "One logical minute is one toy process step; values have no operational interpretation.",
+      "Only active, declared dependency edges convey service effects.",
+      "Backup requires both configured redundancy and an available backup service.",
+      "The hospital uses a finite fictional water reserve before service degradation.",
+      "Advisory AI can be disabled independently of conventional treatment control."
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "payload_json": {
+      "maxLength": 262144,
+      "minLength": 1,
+      "title": "Payload Json",
+      "type": "string"
+    },
+    "sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Sha256",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "payload_json",
+    "sha256"
+  ],
+  "title": "ReportFile",
+  "type": "object"
+}

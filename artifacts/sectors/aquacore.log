@@ -1,0 +1,63 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Conventional AquaCore treatment runs unchanged with both advisory AI services disabled
+PASS Disabling advisory AI does not invent a physical incident
+PASS Unknown operational writes are denied without mutating protected process state
+PASS An unverified visitor report cannot authorize an equipment repair or open an incident
+PASS A resident cannot impersonate the exercise controller
+PASS Unknown scenario variants have no facility effect
+PASS Scenario inputs are authorized and idempotent
+PASS Configured available backup preserves treatment service during the upstream power outage
+PASS Protected consumers remain available and the incident identifies only the failed source
+PASS Confirmed incidents progress from detection into triage
+PASS The operator observes measured incident evidence, retains its provenance and responds
+PASS Facility observations stay within subscribed staff and employer scopes
+PASS The incident records its containment phase
+PASS Scheduled source recovery closes a backed incident only after recovery verification
+PASS The backup-failure variant starts from the same recovered baseline
+PASS Without available backup the independent safe interlock removes treatment availability
+PASS Hospital reserve prevents an immediate downstream service failure
+PASS JSON snapshots preserve active outages, incident phases, staff observations and reserve countdowns
+PASS Reserve exhaustion creates a measured hospital service effect and cross-sector severity
+PASS The incident adds the hospital only after its service precondition is confirmed
+PASS Unconnected NovaMind and City Office services remain unchanged
+PASS Every incident and dependency effect has earlier verified causal evidence
+PASS Source restoration begins bounded process recovery rather than instantly clearing the incident
+PASS Recovering incidents track each source's current verified availability
+PASS A saved mid-outage world reproduces the complete event and process trace
+PASS Recovery restores treatment, storage, backup configuration and hospital reserve
+PASS Incidents resolve only when service and reserve recovery checks pass
+PASS Out-of-range saved service_capacity_pct fails atomically
+PASS Out-of-range saved equipment_health_pct fails atomically
+PASS Out-of-range saved storage_level_pct fails atomically
+PASS A plausible forged process value still fails its transition-evidence check
+PASS A forged outage recovery deadline is rejected
+PASS Saved incidents cannot claim unrelated facilities as affected
+PASS Forged incident severity fails its measured-scope check
+PASS Pending staff observations cannot replace measured evidence with invented narration
+PASS A malformed saved evidence pointer is rejected atomically
+PASS Incomplete saved incident records fail validation cleanly
+PASS An inactive electricity edge cannot propagate an outage into AquaCore
+PASS A disconnected hospital receives no water-outage effect
+PASS A backup flag cannot invent redundancy absent from the declared dependency
+PASS The telecom continuity exercise is available
+PASS Communications loss uses local fallback and does not disable conventional treatment
+PASS Telecom service recovery is deterministic and recorded
+PASS Cross-employer maintenance proposals are denied
+PASS Daniel can propose a verified repair without changing equipment health
+PASS A pending repair cannot execute or improve health without independent approval
+PASS Maintenance engineers cannot approve their own repair
+PASS The general recovery control cannot bypass maintenance approval
+PASS Sarah's supervisor permission schedules the bounded repair
+PASS Scheduled maintenance and its two-person approval survive save/load
+PASS Scheduled repairs respect their logical completion time
+PASS Approved maintenance restores equipment and resolves its verified incident
+PASS Maintenance completion and recovery replay deterministically from the saved approval
+PASS The comparison uses three isolated copies of one baseline snapshot
+PASS Baseline, working backup and failed backup demonstrate different confirmed outcomes
+PASS baseline input replay matches complete state and trace digests
+PASS backup_available input replay matches complete state and trace digests
+PASS backup_unavailable input replay matches complete state and trace digests
+PASS Comparisons leave their source snapshot unchanged
+PASS Replay verification detects changed scenario inputs
+FACILITY_TESTS 60 checks, 0 failures

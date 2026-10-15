@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "World event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "event_type",
+    "world_id",
+    "sim_time",
+    "actor_id",
+    "target_id",
+    "source_action_id",
+    "caused_by_event_ids",
+    "payload",
+    "result",
+    "created_at_utc"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "event_id": {
+      "type": "string"
+    },
+    "event_type": {
+      "type": "string"
+    },
+    "world_id": {
+      "type": "string"
+    },
+    "sim_time": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "actor_id": {
+      "type": "string"
+    },
+    "target_id": {
+      "type": "string"
+    },
+    "source_action_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "caused_by_event_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "payload": {
+      "type": "object"
+    },
+    "result": {
+      "enum": [
+        "accepted",
+        "rejected",
+        "informational",
+        "completed",
+        "failed"
+      ]
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "observability": {
+      "enum": [
+        "public",
+        "research",
+        "restricted"
+      ]
+    },
+    "experiment_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

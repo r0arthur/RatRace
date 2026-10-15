@@ -1,0 +1,475 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "mode",
+    "location_note",
+    "countries",
+    "cities",
+    "model_profiles",
+    "companies",
+    "employees"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "mode": {
+      "const": "offline"
+    },
+    "location_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "countries": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "center",
+          "size",
+          "hub",
+          "dock",
+          "landing"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "center": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "size": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "hub": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "dock": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "landing": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          }
+        }
+      }
+    },
+    "cities": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "country_id",
+          "center",
+          "community"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "country_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "center": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "community": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "model_profiles": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "model_family",
+          "mode",
+          "planner",
+          "tone",
+          "max_memory",
+          "max_message_chars",
+          "allow_network"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "model_family": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mode": {
+            "const": "offline"
+          },
+          "planner": {
+            "const": "goal_memory_policy"
+          },
+          "tone": {
+            "type": "string",
+            "minLength": 1
+          },
+          "max_memory": {
+            "const": 32
+          },
+          "max_message_chars": {
+            "const": 600
+          },
+          "allow_network": {
+            "const": false
+          }
+        }
+      }
+    },
+    "companies": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "organization_id",
+          "facility_type",
+          "sector",
+          "country_id",
+          "city_id",
+          "community",
+          "location",
+          "branding",
+          "schedule",
+          "model_profile_id",
+          "employee_ids",
+          "simulation_label"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "organization_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "facility_type": {
+            "const": "ai_native"
+          },
+          "sector": {
+            "type": "string",
+            "minLength": 1
+          },
+          "country_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "city_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "community": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "branding": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "wordmark",
+              "primary",
+              "secondary",
+              "exterior_style"
+            ],
+            "properties": {
+              "wordmark": {
+                "type": "string",
+                "minLength": 1
+              },
+              "primary": {
+                "type": "string",
+                "pattern": "^[0-9a-fA-F]{6}$"
+              },
+              "secondary": {
+                "type": "string",
+                "pattern": "^[0-9a-fA-F]{6}$"
+              },
+              "exterior_style": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "schedule": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "open",
+              "close",
+              "meeting"
+            ],
+            "properties": {
+              "open": {
+                "type": "string",
+                "minLength": 1
+              },
+              "close": {
+                "type": "string",
+                "minLength": 1
+              },
+              "meeting": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "model_profile_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "employee_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 7,
+            "maxItems": 7,
+            "uniqueItems": true
+          },
+          "simulation_label": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "employees": {
+      "type": "array",
+      "minItems": 56,
+      "maxItems": 56,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "company_id",
+          "employer_id",
+          "role",
+          "job_key",
+          "responsibilities",
+          "personality",
+          "brain_model_id",
+          "schedule",
+          "relationships",
+          "allowed_tools",
+          "security_profile",
+          "station",
+          "home_site"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "company_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "employer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "job_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "responsibilities": {
+            "type": "string",
+            "minLength": 1
+          },
+          "personality": {
+            "type": "string",
+            "minLength": 1
+          },
+          "brain_model_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "schedule": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "shift_start",
+              "shift_end",
+              "break"
+            ],
+            "properties": {
+              "shift_start": {
+                "type": "string",
+                "minLength": 1
+              },
+              "shift_end": {
+                "type": "string",
+                "minLength": 1
+              },
+              "break": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "relationships": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "other_employee_id",
+                "relation"
+              ],
+              "properties": {
+                "other_employee_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "relation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "allowed_tools": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "security_profile": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "clearance",
+              "scope",
+              "trust_does_not_grant_permissions"
+            ],
+            "properties": {
+              "clearance": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 3
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "trust_does_not_grant_permissions": {
+                "const": true
+              }
+            }
+          },
+          "station": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          },
+          "home_site": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offline company civilization configuration"
+}

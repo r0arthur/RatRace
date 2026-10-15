@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bounded regional simulation configuration",
+  "const": {
+    "schema_version": "1.0",
+    "synthetic": true,
+    "mode": "offline_abstract",
+    "network_egress": "deny",
+    "controller": {
+      "id": "human-local",
+      "role": "exercise_controller",
+      "scopes": [
+        "regional.exercise",
+        "regional.recover",
+        "regional.compare"
+      ]
+    },
+    "limits": {
+      "regions": 12,
+      "concurrent": 4,
+      "episodes": 24,
+      "horizon_minutes": 24
+    },
+    "streaming": {
+      "near_distance": 240,
+      "player_distance": 180,
+      "refresh_seconds": 0.5,
+      "headless_opt_in": true
+    },
+    "countries": [
+      {
+        "id": "country-coastal",
+        "name": "Coastal Republic",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "team_slots": 2
+      },
+      {
+        "id": "country-us",
+        "name": "United States",
+        "center": [
+          1500,
+          0,
+          -200
+        ],
+        "team_slots": 2
+      },
+      {
+        "id": "country-china",
+        "name": "China",
+        "center": [
+          2600,
+          0,
+          -200
+        ],
+        "team_slots": 1
+      },
+      {
+        "id": "country-france",
+        "name": "France",
+        "center": [
+          1500,
+          0,
+          -1350
+        ],
+        "team_slots": 1
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-harbor-reach",
+        "name": "Harbor Reach",
+        "country_id": "country-coastal",
+        "center": [
+          -284,
+          0,
+          0
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-district-zero",
+        "name": "RatRace",
+        "country_id": "country-coastal",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "mode": "linked_core"
+      },
+      {
+        "id": "region-meridian-bay",
+        "name": "Meridian Bay",
+        "country_id": "country-coastal",
+        "center": [
+          284,
+          0,
+          0
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-seabrook",
+        "name": "Seabrook",
+        "country_id": "country-coastal",
+        "center": [
+          -568,
+          0,
+          0
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-eastport",
+        "name": "Eastport",
+        "country_id": "country-coastal",
+        "center": [
+          568,
+          0,
+          0
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-northgate",
+        "name": "Northgate",
+        "country_id": "country-coastal",
+        "center": [
+          0,
+          0,
+          -568
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-san-francisco",
+        "name": "San Francisco",
+        "country_id": "country-us",
+        "center": [
+          1320,
+          0,
+          -310
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-mountain-view",
+        "name": "Mountain View",
+        "country_id": "country-us",
+        "center": [
+          1500,
+          0,
+          -310
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-menlo-park",
+        "name": "Menlo Park",
+        "country_id": "country-us",
+        "center": [
+          1680,
+          0,
+          -310
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-memphis",
+        "name": "Memphis",
+        "country_id": "country-us",
+        "center": [
+          1500,
+          0,
+          -80
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-hangzhou",
+        "name": "Hangzhou",
+        "country_id": "country-china",
+        "center": [
+          2600,
+          0,
+          -230
+        ],
+        "mode": "aggregate_rehearsal"
+      },
+      {
+        "id": "region-paris",
+        "name": "Paris",
+        "country_id": "country-france",
+        "center": [
+          1500,
+          0,
+          -1350
+        ],
+        "mode": "aggregate_rehearsal"
+      }
+    ],
+    "rules": {
+      "support_travel_minutes": 3,
+      "hospital_reserve_minutes": 4,
+      "hospital_degraded_capacity_pct": 60,
+      "hospital_recovery_pct_per_minute": 20
+    },
+    "scenarios": [
+      {
+        "id": "REGION-GRID-01",
+        "name": "Regional power continuity",
+        "source_service": "electricity",
+        "duration_minutes": 12
+      },
+      {
+        "id": "REGION-COMMS-01",
+        "name": "Regional telecom continuity",
+        "source_service": "telecom",
+        "duration_minutes": 8
+      },
+      {
+        "id": "REGION-CAPACITY-01",
+        "name": "Capacity pressure and backlog recovery",
+        "source_service": "electricity",
+        "duration_minutes": 8
+      }
+    ],
+    "edges": [
+      {
+        "from": "electricity",
+        "to": "water",
+        "redundancy": true
+      },
+      {
+        "from": "electricity",
+        "to": "administration",
+        "redundancy": true
+      },
+      {
+        "from": "telecom",
+        "to": "administration",
+        "redundancy": true
+      },
+      {
+        "from": "electricity",
+        "to": "business",
+        "redundancy": true
+      },
+      {
+        "from": "telecom",
+        "to": "business",
+        "redundancy": true
+      },
+      {
+        "from": "administration",
+        "to": "business",
+        "redundancy": false
+      },
+      {
+        "from": "water",
+        "to": "healthcare",
+        "redundancy": false
+      }
+    ],
+    "assumptions": [
+      "Regional rehearsals use aggregate service models, not the operational state of scenery buildings.",
+      "RatRace reports the existing live facility/sector state and is excluded from regional rehearsals.",
+      "Support teams belong to one country; delivery enables only declared fictional backup capacity.",
+      "Anonymous workforce cohorts are availability summaries, not individual autonomous citizen brains.",
+      "Distance affects presentation updates, never authoritative world time or service outcomes."
+    ]
+  }
+}

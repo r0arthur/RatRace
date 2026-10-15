@@ -1,0 +1,45 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS capacity scenario preserves the existing domain snapshot format
+PASS new scenario has a fixed bounded source window
+PASS linked-core District Zero retains its existing controls
+PASS arbitrary process parameters cannot enter a regional action
+PASS capacity exercise starts with defense false
+PASS partial supply starts with a finite full care buffer
+PASS finite buffer changes care only after measured depletion
+PASS buffer and queue progress restore from run evidence
+PASS every observed stock and work balance remains valid
+PASS consumer recovery respects its per-minute ramp
+PASS closure waits for full buffer and empty queues
+PASS resolved process metrics freeze at actual recovery
+PASS recorded care shortfall is quantitative and bounded
+PASS headroom drains the measured office backlog
+PASS aggregate process simulation leaves core facility state unchanged
+PASS capacity exercise starts with defense true
+PASS partial supply starts with a finite full care buffer
+PASS finite buffer changes care only after measured depletion
+PASS buffer and queue progress restore from run evidence
+PASS every observed stock and work balance remains valid
+PASS consumer recovery respects its per-minute ramp
+PASS closure waits for full buffer and empty queues
+PASS resolved process metrics freeze at actual recovery
+PASS recorded care shortfall is quantitative and bounded
+PASS headroom drains the measured office backlog
+PASS aggregate process simulation leaves core facility state unchanged
+PASS source restoration starts consumer recovery rather than erasing backlog
+PASS active recovery can be restored
+PASS altered capacity fails restore atomically
+PASS altered backlog_metric fails restore atomically
+PASS altered assumptions fails restore atomically
+PASS altered digest fails restore atomically
+PASS invalid buffer projection is rejected
+PASS invalid queue projection is rejected
+PASS invalid history projection is rejected
+PASS invalid flag projection is rejected
+PASS invalid clock projection is rejected
+PASS immediate controller recovery restores the source without skipping the ramp
+PASS early recovery settles without an overdue team delivery
+PASS private capacity variants replay exactly
+PASS comparison measures support benefit using the same source and horizon
+PASS private comparisons do not change shared process state
+CAPACITY_TESTS 42 checks, 0 failures

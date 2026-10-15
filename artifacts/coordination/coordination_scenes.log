@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS team panel displays confirmed ownership and exercise evidence
+PASS owner can restore/cancel while completion requires measured closure
+PASS handover lists the other configured operator
+PASS an already tracked exercise cannot be added twice
+PASS handover sends a fenced request through the active adapter
+PASS pending handover leaves ownership unchanged and waits for confirmation
+PASS confirmed handover removes the previous owner's controls
+PASS viewer has observation-only objective controls
+PASS direct viewer button callbacks remain denied by the adapter
+PASS disconnect preserves objective evidence with all mutations disabled
+PASS offline world remains playable without a shared objective authority
+COORDINATION_SCENES: 11 checks, 0 failures

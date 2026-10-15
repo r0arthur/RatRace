@@ -1,0 +1,55 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 240 walkable rooms, 385 regional people
+VISUAL_BATCHES 18033 static sources into 1244 batches
+PASS Eight campuses and all 56 named AI employee bodies load
+PASS Every company has an automatic door plus reception, research and security terminals
+PASS Six associated cities load on the three separated country islands
+PASS Every company uses a distinct exterior design and configured branding
+PASS Full employee capsules fit the entrances, lobby aisles and research-room openings
+PASS Researcher enters GPT Company through its sliding door
+PASS Researcher exits GPT Company through its sliding door
+PASS Researcher enters Claude Company through its sliding door
+PASS Researcher exits Claude Company through its sliding door
+PASS Researcher enters DeepSeek Company through its sliding door
+PASS Researcher exits DeepSeek Company through its sliding door
+PASS Researcher enters Gemini Company through its sliding door
+PASS Researcher exits Gemini Company through its sliding door
+PASS Researcher enters Qwen Company through its sliding door
+PASS Researcher exits Qwen Company through its sliding door
+PASS Researcher enters Mistral Company through its sliding door
+PASS Researcher exits Mistral Company through its sliding door
+PASS Researcher enters Llama Company through its sliding door
+PASS Researcher exits Llama Company through its sliding door
+PASS Researcher enters Grok Company through its sliding door
+PASS Researcher exits Grok Company through its sliding door
+PASS All 56 AI employees physically reach their indoor work areas
+PASS Automatic doors remain usable by the researcher while business time is paused
+PASS Nearby E opens a named employee's personality-based conversation
+PASS In-world employee dialogue retrieves that employee's personal memory
+PASS An active company conversation restores
+PASS Company conversation UI resumes without creating or ending its saved source
+PASS A restored conversation holds the employee's indoor pose
+PASS Returning to work resumes at the saved desk instead of walking through room walls
+PASS The research terminal opens the correct company's business controls
+PASS A research-terminal control creates a permission-checked employee task
+PASS The researcher boards an international ship
+PASS The researcher rides the moving ship rather than switching country instantly
+PASS Pause holds the ship journey
+PASS A paused ship journey restores authoritative progress
+PASS The saved ship places the researcher back aboard the same route
+PASS The ship arrives on walkable ground in its destination country
+PASS The researcher boards an international plane
+PASS The researcher rides the moving plane rather than switching country instantly
+PASS Pause holds the plane journey
+PASS A paused plane journey restores authoritative progress
+PASS The saved plane places the researcher back aboard the same route
+PASS The plane arrives on walkable ground in its destination country
+PASS The researcher boards an international helicopter
+PASS The researcher rides the moving helicopter rather than switching country instantly
+PASS Pause holds the helicopter journey
+PASS A paused helicopter journey restores authoritative progress
+PASS The saved helicopter places the researcher back aboard the same route
+PASS The helicopter arrives on walkable ground in its destination country
+COMPANY_SCENE_TESTS 49 checks, 0 failures

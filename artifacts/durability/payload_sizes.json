@@ -1,0 +1,7 @@
+{
+  "full_snapshot_bytes": 101329,
+  "one_city_baseline_bytes": 1315,
+  "one_city_delta_bytes": 2208,
+  "unrelated_delta_bytes": 370,
+  "scope": "Actual ASGI packets; full snapshot and unrelated delta measured at the same revision after two regional rehearsals. Initial baseline and outage delta are earlier packets."
+}

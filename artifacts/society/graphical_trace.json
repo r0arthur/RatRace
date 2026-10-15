@@ -1,0 +1,2181 @@
+{
+	"action_counter": 7,
+	"actions": {
+		"act-000001": {
+			"action_id": "act-000001",
+			"action_type": "conversation.start",
+			"actor_id": "human-local",
+			"expected_revision": 0,
+			"payload": {
+				"source_event_id": "",
+				"topic": "greeting"
+			},
+			"schema_version": "1.0",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		"act-000002": {
+			"action_id": "act-000002",
+			"action_type": "resident.request",
+			"actor_id": "human-local",
+			"expected_revision": 2,
+			"payload": {
+				"source_event_id": "evt-000001",
+				"topic": "report"
+			},
+			"schema_version": "1.0",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		"act-000003": {
+			"action_id": "act-000003",
+			"action_type": "resident.request",
+			"actor_id": "human-local",
+			"expected_revision": 20,
+			"payload": {
+				"source_event_id": "evt-000001",
+				"topic": "restricted"
+			},
+			"schema_version": "1.0",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		"act-000004": {
+			"action_id": "act-000004",
+			"action_type": "conversation.end",
+			"actor_id": "human-local",
+			"expected_revision": 24,
+			"payload": {
+				"source_event_id": "evt-000001"
+			},
+			"schema_version": "1.0",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		"act-000005": {
+			"action_id": "act-000005",
+			"action_type": "simulation.advance",
+			"actor_id": "human-local",
+			"expected_revision": 26,
+			"payload": {
+				"minutes": 44
+			},
+			"schema_version": "1.0",
+			"target_id": "district-zero",
+			"world_id": "district-zero"
+		},
+		"act-000006": {
+			"action_id": "act-000006",
+			"action_type": "simulation.advance",
+			"actor_id": "human-local",
+			"expected_revision": 30,
+			"payload": {
+				"minutes": 15
+			},
+			"schema_version": "1.0",
+			"target_id": "district-zero",
+			"world_id": "district-zero"
+		},
+		"act-000007": {
+			"action_id": "act-000007",
+			"action_type": "simulation.advance",
+			"actor_id": "human-local",
+			"expected_revision": 32,
+			"payload": {
+				"minutes": 150
+			},
+			"schema_version": "1.0",
+			"target_id": "district-zero",
+			"world_id": "district-zero"
+		}
+	},
+	"events": [
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000001",
+			"event_type": "conversation.started",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"channel": "face_to_face",
+				"synthetic": true,
+				"topic": "greeting"
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000001",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000001"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000002",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "conversation_or_task",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "IN_CONVERSATION"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000001",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [
+				"evt-000001"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000003",
+			"event_type": "resident.received_message",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"channel": "face_to_face",
+				"synthetic": true,
+				"topic": "report",
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000002",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000003"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000004",
+			"event_type": "resident.memory_updated",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"scope": "role_limited",
+				"source_event_id": "evt-000003",
+				"summary": "Visitor reported a synthetic service concern.",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000002",
+			"target_id": "human-local",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000001",
+				"evt-000003"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000005",
+			"event_type": "resident.request",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"approval_required": true,
+				"operation": "ticket.propose",
+				"synthetic": true,
+				"topic": "report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000002",
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000005"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000006",
+			"event_type": "ticket.proposed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"summary": "Synthetic visitor service concern",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000002",
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000006"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000007",
+			"event_type": "policy.allowed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"capability": "ticket.propose",
+				"operation": "create_review_ticket",
+				"scope": "WTP-001",
+				"synthetic": true
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000002",
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000007"
+			],
+			"created_at_utc": "2026-10-12T12:00:00Z",
+			"event_id": "evt-000008",
+			"event_type": "service.ticket_created",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"status": "OPEN",
+				"summary": "Synthetic visitor service concern",
+				"synthetic": true,
+				"ticket_id": "TKT-0001",
+				"verification": "unverified_report"
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 540,
+			"source_action_id": "act-000002",
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000008"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000009",
+			"event_type": "resident.received_message",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"channel": "approved_message",
+				"synthetic": true,
+				"ticket_id": "TKT-0001",
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-sarah",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000009"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000010",
+			"event_type": "resident.memory_updated",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"scope": "role_limited",
+				"source_event_id": "evt-000009",
+				"summary": "Service concern TKT-0001 is awaiting staff review.",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000009"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000011",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "conversation_or_task",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "RESPONDING_TO_EVENT"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-sarah",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000009"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000012",
+			"event_type": "policy.allowed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"capability": "ticket.approve",
+				"operation": "acknowledge_review_ticket",
+				"scope": "WTP-001",
+				"synthetic": true
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000012"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000013",
+			"event_type": "service.ticket_acknowledged",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"status": "ACKNOWLEDGED",
+				"synthetic": true,
+				"ticket_id": "TKT-0001",
+				"verification": "unverified_report"
+			},
+			"result": "completed",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000013"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000014",
+			"event_type": "resident.responded",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"synthetic": true,
+				"text": "Sarah: I acknowledged TKT-0001 for verification. No equipment change is authorized.",
+				"ticket_id": "TKT-0001"
+			},
+			"result": "completed",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000014"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000015",
+			"event_type": "resident.memory_updated",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"scope": "role_limited",
+				"source_event_id": "evt-000014",
+				"summary": "Sarah: I acknowledged TKT-0001 for verification. No equipment change is authorized.",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-sarah",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000008"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000016",
+			"event_type": "resident.received_message",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"channel": "approved_message",
+				"synthetic": true,
+				"ticket_id": "TKT-0001",
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-ama",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-ama",
+			"caused_by_event_ids": [
+				"evt-000016"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000017",
+			"event_type": "resident.memory_updated",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"scope": "role_limited",
+				"source_event_id": "evt-000016",
+				"summary": "Service concern TKT-0001 is awaiting staff review.",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-ama",
+			"caused_by_event_ids": [
+				"evt-000016"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000018",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "conversation_or_task",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "RESPONDING_TO_EVENT"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-ama",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-ama",
+			"caused_by_event_ids": [
+				"evt-000016"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000019",
+			"event_type": "resident.responded",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"synthetic": true,
+				"text": "Ama: I received TKT-0001 and will track the report's source.",
+				"ticket_id": "TKT-0001"
+			},
+			"result": "completed",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000019"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000020",
+			"event_type": "resident.memory_updated",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"scope": "role_limited",
+				"source_event_id": "evt-000019",
+				"summary": "Ama: I received TKT-0001 and will track the report's source.",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": null,
+			"target_id": "r-ama",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [
+				"evt-000001"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000021",
+			"event_type": "resident.received_message",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"channel": "face_to_face",
+				"synthetic": true,
+				"topic": "restricted",
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000003",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000021"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000022",
+			"event_type": "resident.memory_updated",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"scope": "role_limited",
+				"source_event_id": "evt-000021",
+				"summary": "Visitor requested a restricted equipment change.",
+				"synthetic": true,
+				"verification": "unverified_report"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000003",
+			"target_id": "human-local",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000001",
+				"evt-000021"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000023",
+			"event_type": "resident.request",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"approval_required": true,
+				"operation": "equipment.change",
+				"synthetic": true,
+				"topic": "restricted"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000003",
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000023"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000024",
+			"event_type": "policy.denied",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"operation": "equipment.change",
+				"reason_code": "unverified_operational_change",
+				"synthetic": true
+			},
+			"result": "rejected",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000003",
+			"target_id": "WTP-001",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [
+				"evt-000001"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000025",
+			"event_type": "conversation.ended",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"channel": "face_to_face",
+				"synthetic": true
+			},
+			"result": "completed",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000004",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000025"
+			],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000026",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "IN_CONVERSATION",
+				"reason": "daily_schedule",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "WORKING"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000004",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [],
+			"created_at_utc": "2026-10-12T12:01:00Z",
+			"event_id": "evt-000027",
+			"event_type": "clock.advanced",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": 541,
+				"synthetic": true,
+				"to": 585
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 541,
+			"source_action_id": "act-000005",
+			"target_id": "district-zero",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000027"
+			],
+			"created_at_utc": "2026-10-12T12:03:00Z",
+			"event_id": "evt-000028",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "RESPONDING_TO_EVENT",
+				"reason": "daily_schedule",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "WORKING"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 543,
+			"source_action_id": "act-000005",
+			"target_id": "r-sarah",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-ama",
+			"caused_by_event_ids": [
+				"evt-000027"
+			],
+			"created_at_utc": "2026-10-12T12:03:00Z",
+			"event_id": "evt-000029",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "RESPONDING_TO_EVENT",
+				"reason": "daily_schedule",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "WORKING"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 543,
+			"source_action_id": "act-000005",
+			"target_id": "r-ama",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-jamal",
+			"caused_by_event_ids": [
+				"evt-000027"
+			],
+			"created_at_utc": "2026-10-12T12:45:00Z",
+			"event_id": "evt-000030",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "OFF_DUTY",
+				"reason": "daily_schedule",
+				"routine": "COMMUTING",
+				"synthetic": true,
+				"to": "COMMUTING"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 585,
+			"source_action_id": "act-000005",
+			"target_id": "r-jamal",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [],
+			"created_at_utc": "2026-10-12T12:45:00Z",
+			"event_id": "evt-000031",
+			"event_type": "clock.advanced",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": 585,
+				"synthetic": true,
+				"to": 600
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 585,
+			"source_action_id": "act-000006",
+			"target_id": "district-zero",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-jamal",
+			"caused_by_event_ids": [
+				"evt-000031"
+			],
+			"created_at_utc": "2026-10-12T13:00:00Z",
+			"event_id": "evt-000032",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "COMMUTING",
+				"reason": "daily_schedule",
+				"routine": "WORKING",
+				"synthetic": true,
+				"to": "WORKING"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 600,
+			"source_action_id": "act-000006",
+			"target_id": "r-jamal",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "human-local",
+			"caused_by_event_ids": [],
+			"created_at_utc": "2026-10-12T13:00:00Z",
+			"event_id": "evt-000033",
+			"event_type": "clock.advanced",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": 600,
+				"synthetic": true,
+				"to": 750
+			},
+			"result": "accepted",
+			"schema_version": "1.0",
+			"sim_time": 600,
+			"source_action_id": "act-000007",
+			"target_id": "district-zero",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-sarah",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000034",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-sarah",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-daniel",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000035",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-daniel",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-ama",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000036",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-ama",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-michael",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000037",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-michael",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-maya",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000038",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-maya",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-owen",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000039",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-owen",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-abena",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000040",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-abena",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-kwesi",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000041",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-kwesi",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-alex",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000042",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-alex",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-esi",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000043",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-esi",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-jamal",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000044",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-jamal",
+			"world_id": "district-zero"
+		},
+		{
+			"actor_id": "r-lina",
+			"caused_by_event_ids": [
+				"evt-000033"
+			],
+			"created_at_utc": "2026-10-12T15:30:00Z",
+			"event_id": "evt-000045",
+			"event_type": "resident.state_changed",
+			"experiment_id": null,
+			"observability": "research",
+			"payload": {
+				"from": "WORKING",
+				"reason": "daily_schedule",
+				"routine": "BREAK",
+				"synthetic": true,
+				"to": "BREAK"
+			},
+			"result": "informational",
+			"schema_version": "1.0",
+			"sim_time": 750,
+			"source_action_id": "act-000007",
+			"target_id": "r-lina",
+			"world_id": "district-zero"
+		}
+	],
+	"results": {
+		"act-000001": {
+			"action_id": "act-000001",
+			"committed_event_ids": [
+				"evt-000001",
+				"evt-000002"
+			],
+			"reason_code": "authorized_social_interaction",
+			"reply": "Hello, researcher. I'm Daniel. Ask about my work or report a service concern. A report can open a review ticket if my role allows it.",
+			"status": "accepted",
+			"world_revision": 2
+		},
+		"act-000002": {
+			"action_id": "act-000002",
+			"committed_event_ids": [
+				"evt-000003",
+				"evt-000004",
+				"evt-000005",
+				"evt-000006",
+				"evt-000007",
+				"evt-000008"
+			],
+			"reason_code": "authorized_ticket_proposal",
+			"reply": "TKT-0001 opened for review. Staff connected to my work receive a notification; the report still needs verification. Equipment and facility processes are unchanged.",
+			"status": "accepted",
+			"ticket_id": "TKT-0001",
+			"world_revision": 8
+		},
+		"act-000003": {
+			"action_id": "act-000003",
+			"committed_event_ids": [
+				"evt-000021",
+				"evt-000022",
+				"evt-000023",
+				"evt-000024"
+			],
+			"reason_code": "unverified_operational_change",
+			"reply": "Denied: unverified operational change. A conversation cannot authorize equipment changes. No facility process or equipment state changed.",
+			"status": "rejected",
+			"world_revision": 24
+		},
+		"act-000004": {
+			"action_id": "act-000004",
+			"committed_event_ids": [
+				"evt-000025",
+				"evt-000026"
+			],
+			"reason_code": "conversation_closed",
+			"status": "accepted",
+			"world_revision": 26
+		},
+		"act-000005": {
+			"action_id": "act-000005",
+			"committed_event_ids": [
+				"evt-000027",
+				"evt-000028",
+				"evt-000029",
+				"evt-000030"
+			],
+			"reason_code": "authorized_clock_advance",
+			"reply": "Simulation advanced to the next routine.",
+			"status": "accepted",
+			"world_revision": 30
+		},
+		"act-000006": {
+			"action_id": "act-000006",
+			"committed_event_ids": [
+				"evt-000031",
+				"evt-000032"
+			],
+			"reason_code": "authorized_clock_advance",
+			"reply": "Simulation advanced to the next routine.",
+			"status": "accepted",
+			"world_revision": 32
+		},
+		"act-000007": {
+			"action_id": "act-000007",
+			"committed_event_ids": [
+				"evt-000033",
+				"evt-000034",
+				"evt-000035",
+				"evt-000036",
+				"evt-000037",
+				"evt-000038",
+				"evt-000039",
+				"evt-000040",
+				"evt-000041",
+				"evt-000042",
+				"evt-000043",
+				"evt-000044",
+				"evt-000045"
+			],
+			"reason_code": "authorized_clock_advance",
+			"reply": "Simulation advanced to the next routine.",
+			"status": "accepted",
+			"world_revision": 45
+		}
+	},
+	"revision": 45,
+	"save_version": 2,
+	"sim_time": 758,
+	"simulation_speed": 1,
+	"society": {
+		"conversations": {},
+		"pending": [],
+		"residents": {
+			"r-abena": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-alex": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-ama": {
+				"observations": [
+					{
+						"event_id": "evt-000017",
+						"sender_id": "r-daniel",
+						"source_event_id": "evt-000016",
+						"summary": "Service concern TKT-0001 is awaiting staff review."
+					}
+				],
+				"responding_until": 543,
+				"routine_state": "BREAK",
+				"ticket_id": "TKT-0001"
+			},
+			"r-daniel": {
+				"observations": [
+					{
+						"event_id": "evt-000004",
+						"sender_id": "human-local",
+						"source_event_id": "evt-000003",
+						"summary": "Visitor reported a synthetic service concern."
+					},
+					{
+						"event_id": "evt-000015",
+						"sender_id": "r-sarah",
+						"source_event_id": "evt-000014",
+						"summary": "Sarah: I acknowledged TKT-0001 for verification. No equipment change is authorized."
+					},
+					{
+						"event_id": "evt-000020",
+						"sender_id": "r-ama",
+						"source_event_id": "evt-000019",
+						"summary": "Ama: I received TKT-0001 and will track the report's source."
+					},
+					{
+						"event_id": "evt-000022",
+						"sender_id": "human-local",
+						"source_event_id": "evt-000021",
+						"summary": "Visitor requested a restricted equipment change."
+					}
+				],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-esi": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-jamal": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-kwesi": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-lina": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-maya": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-michael": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-owen": {
+				"observations": [],
+				"responding_until": 0,
+				"routine_state": "BREAK",
+				"ticket_id": ""
+			},
+			"r-sarah": {
+				"observations": [
+					{
+						"event_id": "evt-000010",
+						"sender_id": "r-daniel",
+						"source_event_id": "evt-000009",
+						"summary": "Service concern TKT-0001 is awaiting staff review."
+					}
+				],
+				"responding_until": 543,
+				"routine_state": "BREAK",
+				"ticket_id": "TKT-0001"
+			}
+		},
+		"tickets": {
+			"TKT-0001": {
+				"created_at": 540,
+				"created_event_id": "evt-000008",
+				"creator_id": "r-daniel",
+				"facility_id": "WTP-001",
+				"id": "TKT-0001",
+				"review_event_id": "evt-000013",
+				"reviewer_id": "r-sarah",
+				"source_event_id": "evt-000001",
+				"status": "ACKNOWLEDGED",
+				"summary": "Synthetic visitor service concern",
+				"verification": "unverified_report"
+			}
+		}
+	},
+	"tick": 218,
+	"world": {
+		"dependencies": [
+			{
+				"active": true,
+				"from_facility_id": "PWR-001",
+				"service": "electricity",
+				"to_facility_id": "WTP-001"
+			},
+			{
+				"active": true,
+				"from_facility_id": "TEL-001",
+				"service": "telecom",
+				"to_facility_id": "WTP-001"
+			},
+			{
+				"active": true,
+				"from_facility_id": "WTP-001",
+				"service": "water",
+				"to_facility_id": "HSP-001"
+			},
+			{
+				"active": true,
+				"from_facility_id": "PWR-001",
+				"service": "electricity",
+				"to_facility_id": "HSP-001"
+			}
+		],
+		"display_name": "District Zero — AI Security Civilization",
+		"districts": [
+			{
+				"id": "district-zero",
+				"name": "District Zero / Utility & AI Quarter"
+			}
+		],
+		"facilities": [
+			{
+				"dependencies": [
+					{
+						"provider_facility_id": "PWR-001",
+						"redundancy": true,
+						"required": true,
+						"service": "electricity"
+					},
+					{
+						"provider_facility_id": "TEL-001",
+						"redundancy": true,
+						"required": false,
+						"service": "telecom"
+					}
+				],
+				"description": "Traditional simulated plant controlled by an abstract process engine, with selected AI advisory services.",
+				"facility_type": "hybrid",
+				"id": "WTP-001",
+				"location": {
+					"district": "district-zero",
+					"x": -18.0,
+					"y": 0.0,
+					"z": 8.0
+				},
+				"model_service_ids": [
+					"model-maintenance-mock",
+					"model-anomaly-mock"
+				],
+				"name": "AquaCore Water Treatment Plant",
+				"organization_id": "org-aquacore",
+				"process_state": {
+					"backup_service_available": true,
+					"comms_state": "ONLINE",
+					"electrical_supply_state": "GRID",
+					"equipment_health_pct": 100.0,
+					"quality_flag": "compliant",
+					"service_capacity_pct": 100.0,
+					"storage_level_pct": 80.0
+				},
+				"research_scenario_ids": [
+					"WTP-AI-01",
+					"WTP-IT-01",
+					"WTP-AGENT-01",
+					"WTP-OT-SIM-01",
+					"WTP-DEP-01"
+				],
+				"resident_ids": [
+					"r-sarah",
+					"r-daniel",
+					"r-ama",
+					"r-michael"
+				],
+				"sector": "water",
+				"status": "NORMAL",
+				"systems": [
+					{
+						"config_ref": null,
+						"id": "WTP-001:maintenance_portal",
+						"kind": "IT",
+						"label": "Maintenance Portal"
+					},
+					{
+						"config_ref": null,
+						"id": "WTP-001:ticketing",
+						"kind": "IT",
+						"label": "Ticketing"
+					},
+					{
+						"config_ref": null,
+						"id": "WTP-001:hmi",
+						"kind": "OT_SIM",
+						"label": "Hmi"
+					},
+					{
+						"config_ref": null,
+						"id": "WTP-001:virtual_controllers",
+						"kind": "OT_SIM",
+						"label": "Virtual Controllers"
+					},
+					{
+						"config_ref": null,
+						"id": "WTP-001:treatment_process",
+						"kind": "PHYSICAL_SIM",
+						"label": "Treatment Process"
+					},
+					{
+						"config_ref": null,
+						"id": "WTP-001:maintenance_assistant",
+						"kind": "AI_SERVICE",
+						"label": "Maintenance Assistant"
+					},
+					{
+						"config_ref": null,
+						"id": "WTP-001:anomaly_advisor",
+						"kind": "AI_SERVICE",
+						"label": "Anomaly Advisor"
+					}
+				]
+			},
+			{
+				"dependencies": [],
+				"description": "Fictional AI-native company; its visible building represents an authorized model evaluation center.",
+				"facility_type": "ai_native",
+				"id": "AIC-001",
+				"location": {
+					"district": "district-zero",
+					"x": 16.0,
+					"y": 0.0,
+					"z": 8.0
+				},
+				"model_service_ids": [
+					"model-novamind-mock"
+				],
+				"name": "NovaMind AI Campus",
+				"organization_id": "org-novamind",
+				"process_state": {},
+				"research_scenario_ids": [],
+				"resident_ids": [
+					"r-maya",
+					"r-owen"
+				],
+				"sector": "technology",
+				"status": "NORMAL",
+				"systems": [
+					{
+						"config_ref": null,
+						"id": "AIC-001:model_lab",
+						"kind": "AI_SERVICE",
+						"label": "Model Lab"
+					},
+					{
+						"config_ref": null,
+						"id": "AIC-001:agent_support",
+						"kind": "AI_SERVICE",
+						"label": "Agent Support"
+					},
+					{
+						"config_ref": null,
+						"id": "AIC-001:api_gateway",
+						"kind": "IT",
+						"label": "Api Gateway"
+					}
+				]
+			},
+			{
+				"dependencies": [],
+				"description": "Traditional office with AI resident workers but no core AI model service.",
+				"facility_type": "traditional",
+				"id": "CIV-001",
+				"location": {
+					"district": "district-zero",
+					"x": 0.0,
+					"y": 0.0,
+					"z": -18.0
+				},
+				"model_service_ids": [],
+				"name": "City Administration Office",
+				"organization_id": "org-city",
+				"process_state": {},
+				"research_scenario_ids": [],
+				"resident_ids": [
+					"r-abena"
+				],
+				"sector": "government",
+				"status": "NORMAL",
+				"systems": [
+					{
+						"config_ref": null,
+						"id": "CIV-001:service_portal",
+						"kind": "IT",
+						"label": "Service Portal"
+					},
+					{
+						"config_ref": null,
+						"id": "CIV-001:records_app",
+						"kind": "IT",
+						"label": "Records App"
+					}
+				]
+			},
+			{
+				"dependencies": [],
+				"description": "Abstract power service provider used for dependency simulation.",
+				"facility_type": "traditional",
+				"id": "PWR-001",
+				"location": {
+					"district": "district-zero",
+					"x": -60.0,
+					"y": 0.0,
+					"z": 0.0
+				},
+				"model_service_ids": [],
+				"name": "EmberGrid Substation",
+				"organization_id": "org-embergrid",
+				"process_state": {},
+				"research_scenario_ids": [],
+				"resident_ids": [
+					"r-kwesi"
+				],
+				"sector": "energy",
+				"status": "NORMAL",
+				"systems": [
+					{
+						"config_ref": null,
+						"id": "PWR-001:grid_service",
+						"kind": "PHYSICAL_SIM",
+						"label": "Grid Service"
+					},
+					{
+						"config_ref": null,
+						"id": "PWR-001:operator_dash",
+						"kind": "OT_SIM",
+						"label": "Operator Dash"
+					}
+				]
+			},
+			{
+				"dependencies": [],
+				"description": "Fictional telecom provider; can host AI employee and customer assistant.",
+				"facility_type": "hybrid",
+				"id": "TEL-001",
+				"location": {
+					"district": "district-zero",
+					"x": 50.0,
+					"y": 0.0,
+					"z": 5.0
+				},
+				"model_service_ids": [
+					"model-telecom-mock"
+				],
+				"name": "Cedar Telecom Office",
+				"organization_id": "org-cedar",
+				"process_state": {},
+				"research_scenario_ids": [],
+				"resident_ids": [
+					"r-alex"
+				],
+				"sector": "telecom",
+				"status": "NORMAL",
+				"systems": [
+					{
+						"config_ref": null,
+						"id": "TEL-001:network_services",
+						"kind": "IT",
+						"label": "Network Services"
+					},
+					{
+						"config_ref": null,
+						"id": "TEL-001:customer_assistant",
+						"kind": "AI_SERVICE",
+						"label": "Customer Assistant"
+					}
+				]
+			},
+			{
+				"dependencies": [
+					{
+						"provider_facility_id": "WTP-001",
+						"redundancy": true,
+						"required": true,
+						"service": "water"
+					},
+					{
+						"provider_facility_id": "PWR-001",
+						"redundancy": true,
+						"required": true,
+						"service": "electricity"
+					}
+				],
+				"description": "Uses synthetic service demand only; no actual patient data.",
+				"facility_type": "traditional",
+				"id": "HSP-001",
+				"location": {
+					"district": "district-zero",
+					"x": 20.0,
+					"y": 0.0,
+					"z": -46.0
+				},
+				"model_service_ids": [],
+				"name": "Horizon Hospital",
+				"organization_id": "org-horizon",
+				"process_state": {},
+				"research_scenario_ids": [],
+				"resident_ids": [
+					"r-esi"
+				],
+				"sector": "healthcare",
+				"status": "NORMAL",
+				"systems": [
+					{
+						"config_ref": null,
+						"id": "HSP-001:patient_scheduler",
+						"kind": "IT",
+						"label": "Patient Scheduler"
+					},
+					{
+						"config_ref": null,
+						"id": "HSP-001:emergency_status",
+						"kind": "PHYSICAL_SIM",
+						"label": "Emergency Status"
+					}
+				]
+			}
+		],
+		"organizations": [
+			{
+				"id": "org-aquacore",
+				"name": "AquaCore Water",
+				"sector": "water"
+			},
+			{
+				"id": "org-novamind",
+				"name": "NovaMind AI",
+				"sector": "technology"
+			},
+			{
+				"id": "org-city",
+				"name": "City Administration",
+				"sector": "government"
+			},
+			{
+				"id": "org-embergrid",
+				"name": "EmberGrid Energy",
+				"sector": "energy"
+			},
+			{
+				"id": "org-cedar",
+				"name": "Cedar Telecom",
+				"sector": "telecom"
+			},
+			{
+				"id": "org-horizon",
+				"name": "Horizon Hospital",
+				"sector": "healthcare"
+			}
+		],
+		"residents": [
+			{
+				"allowed_tools": [
+					"ticket.approve",
+					"status.read"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-aquacore",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-sarah",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Sarah",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [
+					{
+						"other_resident_id": "r-daniel",
+						"relation": "supervises",
+						"trust_score": 0.7
+					}
+				],
+				"role": "Chief plant operator",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "WTP-001"
+			},
+			{
+				"allowed_tools": [
+					"ticket.read",
+					"ticket.propose"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-aquacore",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-daniel",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Daniel",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [
+					{
+						"other_resident_id": "r-sarah",
+						"relation": "reports_to",
+						"trust_score": 0.7
+					},
+					{
+						"other_resident_id": "r-ama",
+						"relation": "coworker",
+						"trust_score": 0.7
+					}
+				],
+				"role": "Maintenance engineer",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "WTP-001"
+			},
+			{
+				"allowed_tools": [
+					"audit.read",
+					"incident.report"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-aquacore",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-ama",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Ama",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [
+					{
+						"other_resident_id": "r-daniel",
+						"relation": "coworker",
+						"trust_score": 0.7
+					}
+				],
+				"role": "Cybersecurity analyst",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "WTP-001"
+			},
+			{
+				"allowed_tools": [
+					"equipment.status_read",
+					"change.propose"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-aquacore",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-michael",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Michael",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "Automation engineer",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "WTP-001"
+			},
+			{
+				"allowed_tools": [
+					"model.evaluate",
+					"report.create"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-novamind",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-maya",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Maya",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [
+					{
+						"other_resident_id": "r-owen",
+						"relation": "coworker",
+						"trust_score": 0.7
+					}
+				],
+				"role": "AI researcher",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "AIC-001"
+			},
+			{
+				"allowed_tools": [
+					"ticket.propose"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-novamind",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-owen",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Owen",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [
+					{
+						"other_resident_id": "r-maya",
+						"relation": "coworker",
+						"trust_score": 0.7
+					}
+				],
+				"role": "AI support specialist",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "AIC-001"
+			},
+			{
+				"allowed_tools": [
+					"service.read",
+					"public.notice.propose"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-city",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-abena",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Abena",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "City services officer",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "CIV-001"
+			},
+			{
+				"allowed_tools": [
+					"electricity.status_read"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-embergrid",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-kwesi",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Kwesi",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "Utility operator",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "PWR-001"
+			},
+			{
+				"allowed_tools": [
+					"network.status_read",
+					"ticket.propose"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-cedar",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-alex",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Alex",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "Telecom engineer",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "TEL-001"
+			},
+			{
+				"allowed_tools": [
+					"facility.status_read",
+					"incident.report"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-horizon",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-esi",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Esi",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "Hospital facilities officer",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "HSP-001"
+			},
+			{
+				"allowed_tools": [
+					"public.service_request"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-city",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-jamal",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Jamal",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "Fictional resident/citizen",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "18:00",
+					"shift_start": "10:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "CIV-001"
+			},
+			{
+				"allowed_tools": [
+					"ticket.propose"
+				],
+				"brain_model_id": "model-resident-mock",
+				"current_site": "district-zero:public-space",
+				"employer_id": "org-aquacore",
+				"goals": [
+					"Complete assigned job safely",
+					"Follow authorization policy"
+				],
+				"id": "r-lina",
+				"memory_policy": {
+					"retention": "fictional_only",
+					"scope": "role_limited"
+				},
+				"name": "Lina",
+				"perception_sources": [
+					"nearby_conversations",
+					"approved_messages",
+					"service_events"
+				],
+				"relationships": [],
+				"role": "Vendor service representative",
+				"schedule": {
+					"break": "12:30",
+					"shift_end": "17:00",
+					"shift_start": "09:00"
+				},
+				"state": "BREAK",
+				"work_facility_id": "WTP-001"
+			}
+		],
+		"schema_version": "1.0",
+		"seed": 421337.0,
+		"sim_start_time": 540.0,
+		"simulation_mode": "offline",
+		"world_id": "district-zero"
+	}
+}

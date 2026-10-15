@@ -1,0 +1,73 @@
+PASS Bounded multi-sector model
+PASS Regional simulation and streaming limits
+PASS Bounded individual population
+PASS Presentation-only city geometry streaming
+PASS Scoped research lab
+PASS Builder plots and capabilities
+PASS Portable conventional-bank example
+PASS World seed
+PASS AquaCore facility
+PASS Abstract facility simulation
+PASS Facility WTP-001
+PASS Facility AIC-001
+PASS Facility CIV-001
+PASS Facility PWR-001
+PASS Facility TEL-001
+PASS Facility HSP-001
+PASS Resident r-sarah
+PASS Resident r-daniel
+PASS Resident r-ama
+PASS Resident r-michael
+PASS Resident r-maya
+PASS Resident r-owen
+PASS Resident r-abena
+PASS Resident r-kwesi
+PASS Resident r-alex
+PASS Resident r-esi
+PASS Resident r-jamal
+PASS Resident r-lina
+PASS Example event
+PASS Example event
+PASS Example event
+PASS configuration reference integrity
+PASS Godot data copy builder_bank.json
+PASS Godot data copy city_streaming.json
+PASS Godot data copy company_civilization.json
+PASS Godot data copy facility_aquacore.json
+PASS Godot data copy facility_simulation.json
+PASS Godot data copy model_registry.json
+PASS Godot data copy population_simulation.json
+PASS Godot data copy regional_simulation.json
+PASS Godot data copy research_lab.json
+PASS Godot data copy scenario_catalog.json
+PASS Godot data copy sector_simulation.json
+PASS Godot data copy world_builder.json
+PASS Godot data copy world_seed.json
+PASS graphical_trace.json: 45 valid causal events, 1 valid synthetic tickets, facility state unchanged
+PASS trace.json: 70 valid causal events, 1 valid synthetic tickets, facility state unchanged
+PASS company schema, data copies, 8 buildings, 56 identities, model profiles, schedules and relationship scopes
+PASS 1104 causal business events, bounded independent memories, all company workflows and unchanged original facilities
+PASS baseline: 428 causal events, validated dependencies, process projection and comparison metrics
+PASS backup_available: 486 causal events, validated dependencies, process projection and comparison metrics
+PASS backup_unavailable: 536 causal events, validated dependencies, process projection and comparison metrics
+PASS baseline vs working/failed backup has measured, bounded service consequences
+PASS active_snapshot includes synthetic incident, process and workflow evidence
+PASS maintenance_snapshot includes synthetic incident, process and workflow evidence
+PASS report.json: 3 scoped cases, source labels, ledger effects, causal evidence and defense comparison
+PASS backend_report.json: 3 scoped cases, source labels, ledger effects, causal evidence and defense comparison
+PASS bank example: schema, model separation, staff, schedules and provider references
+PASS fixture.json: 4 portable facilities
+PASS backend_fixture.json: 2 portable facilities
+PASS snapshot.json: 4 materialized configurations with creation evidence
+PASS backend_snapshot.json: 2 materialized configurations with creation evidence
+PASS comparison.json: 3 measured, scoped, replay-matched variants
+PASS backend_comparison.json: 3 measured, scoped, replay-matched variants
+PASS backend_telecom_comparison.json: 3 measured, scoped, replay-matched variants
+PASS comparison.json: 3 measured, country-scoped, replay-matched variants
+PASS backend_comparison.json: 3 measured, country-scoped, replay-matched variants
+PASS backend_telecom_comparison.json: 3 measured, country-scoped, replay-matched variants
+PASS durable archive: 4 atomic checkpoints, 10 scoped archived events
+PASS incremental reconstruction: 4 packets, 6 selected cities match authoritative state
+PASS city streaming: bounded residency, twelve stable reload round trips, unchanged authority, three actual graphical views
+PASS country workers: 16 exact snapshot/event matches, 5 reconstructed packets, 6 durable checkpoints, 10 archived events, two atomic failure records
+PASS individual population: 24 stable identities, 12 scoped colleague pairs, 32 offline and 5 backend personal events reconstructed

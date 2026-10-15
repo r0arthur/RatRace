@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "kind": "regions_baseline",
+  "sequence": 1,
+  "base_sequence": 0,
+  "region_ids": [
+    "region-harbor-reach"
+  ],
+  "authority_id": "f8ff2ce2-7c0c-4a1d-b63f-36ff9cff7868",
+  "generation": 0,
+  "world_revision": 83,
+  "sim_time": 548,
+  "paused": false,
+  "simulation_speed": 1,
+  "execution": "Local regional calculations",
+  "regions": [
+    {
+      "center": [
+        -284.0,
+        0.0,
+        0.0
+      ],
+      "cohorts": [
+        {
+          "capacity_pct": 60,
+          "mode": "anonymous_workforce_summary",
+          "service": "administration",
+          "state": "LIMITED_SERVICE"
+        },
+        {
+          "capacity_pct": 60,
+          "mode": "anonymous_workforce_summary",
+          "service": "business",
+          "state": "LIMITED_SERVICE"
+        },
+        {
+          "capacity_pct": 60,
+          "mode": "anonymous_workforce_summary",
+          "service": "healthcare",
+          "state": "LIMITED_SERVICE"
+        }
+      ],
+      "country_id": "country-coastal",
+      "description": "Fictional aggregate regional rehearsal; scenery buildings retain their own state.",
+      "event_id": "evt-000083",
+      "id": "region-harbor-reach",
+      "location": {
+        "x": -284.0,
+        "y": 0,
+        "z": 0.0
+      },
+      "mode": "aggregate_rehearsal",
+      "name": "Harbor Reach",
+      "process": {
+        "buffer_capacity_units": 400,
+        "buffer_units": 0,
+        "care_delivered_units": 740,
+        "care_requested_units": 800,
+        "care_unserved_units": 60,
+        "elapsed_minutes": 8,
+        "history": [
+          {
+            "administration_pending": 0,
+            "buffer_units": 400,
+            "business_pending": 0,
+            "care_capacity_pct": 100,
+            "minute": 0
+          },
+          {
+            "administration_pending": 40,
+            "buffer_units": 340,
+            "business_pending": 40,
+            "care_capacity_pct": 100,
+            "minute": 1
+          },
+          {
+            "administration_pending": 80,
+            "buffer_units": 280,
+            "business_pending": 80,
+            "care_capacity_pct": 100,
+            "minute": 2
+          },
+          {
+            "administration_pending": 120,
+            "buffer_units": 220,
+            "business_pending": 120,
+            "care_capacity_pct": 100,
+            "minute": 3
+          },
+          {
+            "administration_pending": 160,
+            "buffer_units": 160,
+            "business_pending": 160,
+            "care_capacity_pct": 100,
+            "minute": 4
+          },
+          {
+            "administration_pending": 200,
+            "buffer_units": 100,
+            "business_pending": 200,
+            "care_capacity_pct": 100,
+            "minute": 5
+          },
+          {
+            "administration_pending": 240,
+            "buffer_units": 40,
+            "business_pending": 240,
+            "care_capacity_pct": 100,
+            "minute": 6
+          },
+          {
+            "administration_pending": 280,
+            "buffer_units": 0,
+            "business_pending": 280,
+            "care_capacity_pct": 80,
+            "minute": 7
+          },
+          {
+            "administration_pending": 290,
+            "buffer_units": 0,
+            "business_pending": 290,
+            "care_capacity_pct": 60,
+            "minute": 8
+          }
+        ],
+        "mass_balance_ok": true,
+        "model_id": "capacity-buffer-queue-v1",
+        "queues": {
+          "administration": {
+            "completed": 510,
+            "discarded": 0,
+            "peak_pending": 290,
+            "pending": 290,
+            "submitted": 800
+          },
+          "business": {
+            "completed": 510,
+            "discarded": 0,
+            "peak_pending": 290,
+            "pending": 290,
+            "submitted": 800
+          }
+        },
+        "region_id": "region-harbor-reach",
+        "run_id": "REG-0001",
+        "scenario_id": "REGION-CAPACITY-01",
+        "units": "illustrative_service_units",
+        "water_produced_units": 340,
+        "water_spilled_units": 0
+      },
+      "record_kind": "region",
+      "run_id": "REG-0001",
+      "status": "DEGRADED",
+      "values": {
+        "capacities": {
+          "administration": 60,
+          "business": 60,
+          "electricity": 100,
+          "healthcare": 60,
+          "telecom": 100,
+          "water": 60
+        },
+        "hospital_reserve_minutes": 0,
+        "mode": "RECOVERY",
+        "support_available": false
+      }
+    }
+  ],
+  "runs": {
+    "REG-0001": {
+      "allocation_event_id": "",
+      "closed_event_id": "",
+      "country_id": "country-coastal",
+      "defense_enabled": false,
+      "degraded_minutes": {
+        "administration": 8,
+        "business": 8,
+        "electricity": 7,
+        "healthcare": 2,
+        "telecom": 0,
+        "water": 8
+      },
+      "delivery_event_id": "",
+      "id": "REG-0001",
+      "last_sample_at": 548,
+      "minimum_capacity_pct": {
+        "administration": 40,
+        "business": 40,
+        "electricity": 40,
+        "healthcare": 60,
+        "telecom": 100,
+        "water": 40
+      },
+      "natural_restore_at": 548,
+      "phase": "RECOVERING",
+      "region_id": "region-harbor-reach",
+      "resolved_at": -1,
+      "restored_at": 548,
+      "root_event_id": "evt-000001",
+      "scenario_id": "REGION-CAPACITY-01",
+      "source_event_id": "evt-000082",
+      "source_service": "electricity",
+      "started_at": 540,
+      "support_delivered_at": -1,
+      "support_due": -1,
+      "support_event_id": "",
+      "support_requested_event_id": "",
+      "support_status": "NONE",
+      "team_slot": 0
+    }
+  },
+  "reason": "subscribe",
+  "request_id": "interest"
+}

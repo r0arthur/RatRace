@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://tests/city_streaming_benchmark.gd" id="benchmark"]
+[ext_resource type="PackedScene" path="res://scenes/core/Main.tscn" id="main"]
+[node name="CityStreamingBenchmark" type="Node"]
+script = ExtResource("benchmark")
+[node name="Main" parent="." instance=ExtResource("main")]

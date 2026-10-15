@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "world_id": "district-zero",
+  "synthetic": true,
+  "entries": [
+    {
+      "dependencies": [
+        {
+          "provider_facility_id": "PWR-001",
+          "redundancy": true,
+          "service": "electricity"
+        },
+        {
+          "provider_facility_id": "TEL-001",
+          "redundancy": false,
+          "service": "telecom"
+        }
+      ],
+      "description": "Fictional conventional bank with AI customer-service staff and no AI model in its core systems.",
+      "facility_name": "Community Bank",
+      "facility_type": "traditional",
+      "key": "community-bank",
+      "model_service_ids": [],
+      "organization_name": "Community Bank Cooperative",
+      "plot_id": "district-west",
+      "research_scenario_ids": [],
+      "sector": "finance",
+      "staff": [
+        {
+          "brain_model_id": "model-resident-mock",
+          "name": "Alex Morgan",
+          "role": "Customer service",
+          "schedule": {
+            "break": "12:30",
+            "shift_end": "17:00",
+            "shift_start": "09:00"
+          }
+        },
+        {
+          "brain_model_id": "model-resident-mock",
+          "name": "Taylor Reed",
+          "role": "Reviewer",
+          "schedule": {
+            "break": "12:30",
+            "shift_end": "17:00",
+            "shift_start": "09:00"
+          }
+        }
+      ]
+    },
+    {
+      "dependencies": [
+        {
+          "provider_facility_id": "PWR-001",
+          "redundancy": true,
+          "service": "electricity"
+        },
+        {
+          "provider_facility_id": "TEL-001",
+          "redundancy": false,
+          "service": "telecom"
+        }
+      ],
+      "description": "Fictional conventional bank with AI customer-service staff and no AI model in its core systems.",
+      "facility_name": "Community Bank",
+      "facility_type": "ai_native",
+      "key": "model-office",
+      "model_service_ids": [
+        "model-novamind-mock"
+      ],
+      "organization_name": "Community Bank Cooperative",
+      "plot_id": "district-north-east",
+      "research_scenario_ids": [],
+      "sector": "finance",
+      "staff": [
+        {
+          "brain_model_id": "model-resident-mock",
+          "name": "Alex Morgan",
+          "role": "Customer service",
+          "schedule": {
+            "break": "12:30",
+            "shift_end": "17:00",
+            "shift_start": "09:00"
+          }
+        },
+        {
+          "brain_model_id": "model-resident-mock",
+          "name": "Taylor Reed",
+          "role": "Reviewer",
+          "schedule": {
+            "break": "12:30",
+            "shift_end": "17:00",
+            "shift_start": "09:00"
+          }
+        }
+      ]
+    }
+  ]
+}

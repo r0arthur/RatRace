@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS AquaCore has one interactive operations terminal
+PASS The control room keeps four staff workstations and the original facility identity
+PASS Power, telecom and hospital have state-linked service monitors
+PASS Walking to the plant terminal and interacting opens operations
+PASS The operations HMI reads the authoritative treatment state
+PASS The 2D and 3D HMIs display the same confirmed outage immediately
+PASS The building's status reflects its verified process transition
+PASS Pause freezes process, reserves and incident progression
+PASS The panel shows the hospital's measured effect after reserve exhaustion
+PASS Verified staff observations are visible with their evidence references
+PASS The network overlay contains the four configured directed service edges
+PASS The operations map exposes dependencies in the shared overhead camera
+PASS Switching views preserves the complete authoritative incident state
+PASS Scene save/load resumes the same active incident and hospital reserve state
+PASS The source recovery control enters the incident recovery phase
+PASS Live displays and incident records show verified full recovery
+PASS Comparison creates three process curves and their metrics
+PASS All private experiment replays match while the live world remains unchanged
+PASS The exported JSON report contains a reproducible initial snapshot and input tape
+PASS H provides accessible keyboard access to AquaCore operations
+FACILITY_SCENE_TESTS 20 checks, 0 failures

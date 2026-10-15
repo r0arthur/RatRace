@@ -1,0 +1,65 @@
+{
+  "adapter": "Mesa Intel(R) Graphics (MTL)",
+  "engine": "4.7.2-stable (official)",
+  "notes": "Exploratory run overlapped headless scene checks; excluded from the controlled comparison.",
+  "phase": "baseline_current",
+  "renderer": "gl_compatibility",
+  "resolution": [
+    1280,
+    800
+  ],
+  "samples": [
+    {
+      "draw_calls": 1883.0,
+      "fps": 6.25905692340139,
+      "frame_p95_ms": 145.363333333333,
+      "sample_seconds": 3.674675,
+      "static_memory_bytes": 447323251,
+      "streaming": {
+        "enabled": false,
+        "nearby_actors": 555,
+        "suspended_actors": 0,
+        "total_actors": 555,
+        "updates": 10
+      },
+      "tick": 4,
+      "view": "district",
+      "visible_objects": 2548.0
+    },
+    {
+      "draw_calls": 1449.0,
+      "fps": 9.75635455763225,
+      "frame_p95_ms": 142.504666666667,
+      "sample_seconds": 3.074919,
+      "static_memory_bytes": 447931067,
+      "streaming": {
+        "enabled": false,
+        "nearby_actors": 555,
+        "suspended_actors": 0,
+        "total_actors": 555,
+        "updates": 19
+      },
+      "tick": 9,
+      "view": "coastal",
+      "visible_objects": 1933.0
+    },
+    {
+      "draw_calls": 429.0,
+      "fps": 9.66799783561597,
+      "frame_p95_ms": 138.951666666667,
+      "sample_seconds": 3.206455,
+      "static_memory_bytes": 448608103,
+      "streaming": {
+        "enabled": false,
+        "nearby_actors": 555,
+        "suspended_actors": 0,
+        "total_actors": 555,
+        "updates": 28
+      },
+      "tick": 14,
+      "view": "international",
+      "visible_objects": 1196.0
+    }
+  ],
+  "simulation_paused": false
+}

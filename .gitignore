@@ -1,0 +1,37 @@
+# Godot cache and generated exports
+.godot/
+build/
+dist/
+
+# Local tools, editor settings and account configuration
+.codex/
+.agents/
+.aws/
+.tools/
+.idea/
+.vscode/
+.DS_Store
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Live backend sessions, credentials and local environment files
+server/.state/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+
+# Prepared engine binaries and temporary files
+docker/.runtime/
+*.tmp
+*.swp
+*~

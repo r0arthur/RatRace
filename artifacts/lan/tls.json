@@ -1,0 +1,9 @@
+{
+  "transport": "ssl.MemoryBIO",
+  "tls_version": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "encrypted_payload": true,
+  "wrong_host_refused": true,
+  "untrusted_certificate_refused": true,
+  "tcp_tested": false
+}

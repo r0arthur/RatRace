@@ -1,0 +1,45 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS legacy headless checks retain their complete physical scene
+PASS twelve existing cities have real serialized geometry chunks
+PASS packed batches release duplicate original mesh resources
+PASS each city retains a cheap skyline representation
+PASS nearby city detail settles through bounded asynchronous loads
+PASS distance frees distant rendering nodes under the configured budget
+PASS K panel exposes geometry streaming and confirmed load status
+PASS geometry controls preserve the operations panel viewport bounds
+PASS packing and unloading never modify authoritative world state
+PASS collision rooms and inspection identities remain registered
+PASS Paris detail is freed while its skyline remains visible
+PASS unloaded city preserves walkable-room inspection records
+PASS unloaded campus walls still physically block entry outside the doorway
+PASS camera focus asynchronously restores Paris detail
+PASS looking overseas keeps the researcher's local city loaded
+PASS returning camera focus unloads distant detail again
+PASS unloading frees both scene nodes and their mesh resources
+PASS geometry scene resources do not remain in the engine's resource cache
+PASS revisiting a freed city reloads its cached scene
+PASS reloaded geometry and facade transforms match the original chunk
+PASS reloaded roofs and facades still follow the original interior cutaway
+PASS regional overview keeps only nearby detailed cities
+PASS wide overview uses distant skyline proxies
+PASS a selected city pins detail even during a wide overview
+PASS distant city still accepts authoritative scoped rehearsals
+PASS distant support deadlines execute on the shared simulation clock
+PASS international boarding retains its authority and physical departure point
+PASS active journey prewarms its destination city
+PASS destination detail is ready before authoritative arrival
+PASS arrival restores walking with destination geometry and original collisions
+PASS disabling geometry streaming restores every city
+PASS all detailed scenes return when streaming is disabled
+PASS detail restoration preserves the active regional rehearsal
+PASS save/load preserves authority independently of geometry cache state
+PASS world restore does not invalidate resident city geometry
+PASS corrupted cache fails closed and retains its skyline
+PASS cache corruption cannot change simulation or event evidence
+PASS asynchronous requests stay within the configured bound
+PASS scene disposal removes only its generated cache directory
+CITY_STREAMING_TESTS 39 checks, 0 failures

@@ -1,0 +1,2356 @@
+[
+	{
+		"activity": "walking",
+		"id": "person-clerk-nia",
+		"position": [
+			-35.0693016052246,
+			0.00031120702624321,
+			-144.475128173828
+		],
+		"room": "interior-site-government-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "person-officer-esi",
+		"position": [
+			36.7902412414551,
+			0.000346185639500618,
+			-144.192199707031
+		],
+		"room": "interior-site-security-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "person-officer-kojo",
+		"position": [
+			39.4799995422363,
+			0.0600642077624798,
+			-149.740005493164
+		],
+		"room": "interior-site-security-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "person-engineer-leon",
+		"position": [
+			-234.964218139648,
+			0.0608147084712982,
+			-197.350296020508
+		],
+		"room": "interior-site-grid-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "person-operator-mari",
+		"position": [
+			-332.100006103516,
+			0.0606516636908054,
+			-210.880004882812
+		],
+		"room": "interior-site-water-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "person-technician-ade",
+		"position": [
+			232.779541015625,
+			0.000788616947829723,
+			-141.024063110352
+		],
+		"room": "interior-site-assembly-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "person-sentry-kai",
+		"position": [
+			331.482788085938,
+			0.000720372423529625,
+			-172.315536499023
+		],
+		"room": "interior-site-military-2",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "person-sentry-noor",
+		"position": [
+			338.064514160156,
+			0.0600204952061176,
+			-179.415817260742
+		],
+		"room": "interior-site-military-2",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "person-engineer-amahle",
+		"position": [
+			249.479995727539,
+			0.0600175820291042,
+			-221.740005493164
+		],
+		"room": "interior-site-telecom-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-00",
+		"position": [
+			-20.9518585205078,
+			0.000861792825162411,
+			66.2705001831055
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-01",
+		"position": [
+			-23.1458110809326,
+			0.000845421105623245,
+			66.9598770141602
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-02",
+		"position": [
+			-26.6756458282471,
+			0.0607458055019379,
+			58.5652351379395
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "browsing",
+		"id": "activity-person-03",
+		"position": [
+			-14.1999998092651,
+			0.0607942380011082,
+			58.4500007629395
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 2
+	},
+	{
+		"activity": "drinking",
+		"id": "activity-person-04",
+		"position": [
+			-14.1999998092651,
+			0.060818687081337,
+			60.2000007629395
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-05",
+		"position": [
+			307.048187255859,
+			0.000250704120844603,
+			66.247688293457
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-06",
+		"position": [
+			304.853973388672,
+			0.000702785793691874,
+			66.9604721069336
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-07",
+		"position": [
+			301.351226806641,
+			0.0607016943395138,
+			58.5667686462402
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "browsing",
+		"id": "activity-person-08",
+		"position": [
+			313.799987792969,
+			0.0608031339943409,
+			58.4500007629395
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 2
+	},
+	{
+		"activity": "drinking",
+		"id": "activity-person-09",
+		"position": [
+			313.799987792969,
+			0.0599767901003361,
+			60.2000007629395
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-19",
+		"position": [
+			-260.691528320312,
+			0.0608111321926117,
+			13.8147993087769
+		],
+		"room": "interior-tower--262-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-20",
+		"position": [
+			-260.812469482422,
+			0.0603765025734901,
+			18.8156909942627
+		],
+		"room": "interior-tower--262-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-22",
+		"position": [
+			63.2865257263184,
+			0.0600957348942757,
+			18.1561717987061
+		],
+		"room": "interior-tower-62-14",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-23",
+		"position": [
+			57.3938140869141,
+			0.0601424537599087,
+			8.65999984741211
+		],
+		"room": "interior-tower-62-14",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-25",
+		"position": [
+			307.039123535156,
+			0.000508611323311925,
+			26.1399383544922
+		],
+		"room": "interior-tower-306-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-26",
+		"position": [
+			309.710144042969,
+			-0.000971719622612,
+			28.3352966308594
+		],
+		"room": "interior-tower-306-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-28",
+		"position": [
+			-544.695922851562,
+			0.0607758387923241,
+			13.8147993087769
+		],
+		"room": "interior-tower--546-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-29",
+		"position": [
+			-544.951293945312,
+			-0.000565477646887302,
+			28.2670402526855
+		],
+		"room": "interior-tower--546-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-31",
+		"position": [
+			591.05126953125,
+			0.00051716947928071,
+			28.2659473419189
+		],
+		"room": "interior-tower-590-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-32",
+		"position": [
+			590.815063476562,
+			0.0603720247745514,
+			14.612060546875
+		],
+		"room": "interior-tower-590-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-34",
+		"position": [
+			23.0390110015869,
+			0.000895367993507534,
+			-541.863952636719
+		],
+		"room": "interior-tower-22--552",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "activity-person-35",
+		"position": [
+			25.708927154541,
+			0.000662865350022912,
+			-539.668151855469
+		],
+		"room": "interior-tower-22--552",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-00",
+		"position": [
+			-341.359985351562,
+			0.0607635863125324,
+			95.6800003051758
+		],
+		"room": "interior-police-harbor-reach-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-01",
+		"position": [
+			-344.956085205078,
+			0.0604876428842545,
+			92.3198394775391
+		],
+		"room": "interior-police-harbor-reach-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-02",
+		"position": [
+			-304.969696044922,
+			0.0601859726011753,
+			87.9132461547852
+		],
+		"room": "interior-security-harbor-reach-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-03",
+		"position": [
+			-260.968231201172,
+			0.0606987625360489,
+			90.4441452026367
+		],
+		"room": "interior-fire-harbor-reach-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-04",
+		"position": [
+			-256.779998779297,
+			0.0606351234018803,
+			87.8199996948242
+		],
+		"room": "interior-fire-harbor-reach-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-05",
+		"position": [
+			-65.1470718383789,
+			0.000600362196564674,
+			103.186477661133
+		],
+		"room": "interior-police-district-zero-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-06",
+		"position": [
+			-58.3774909973145,
+			0.0604848153889179,
+			90.4989166259766
+		],
+		"room": "interior-police-district-zero-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-07",
+		"position": [
+			-64.9681549072266,
+			0.0605510696768761,
+			-146.504928588867
+		],
+		"room": "interior-fire-district-zero-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-08",
+		"position": [
+			-60.7799987792969,
+			0.0606123693287373,
+			-149.179992675781
+		],
+		"room": "interior-fire-district-zero-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-09",
+		"position": [
+			218.854339599609,
+			0.000718106515705585,
+			103.186508178711
+		],
+		"room": "interior-police-meridian-bay-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-10",
+		"position": [
+			223.044555664062,
+			0.0601584501564503,
+			92.3197174072266
+		],
+		"room": "interior-police-meridian-bay-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-11",
+		"position": [
+			263.030303955078,
+			0.0601859726011753,
+			87.9132461547852
+		],
+		"room": "interior-security-meridian-bay-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-12",
+		"position": [
+			307.031768798828,
+			0.0600991509854794,
+			90.4443283081055
+		],
+		"room": "interior-fire-meridian-bay-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-13",
+		"position": [
+			311.220001220703,
+			0.0606430768966675,
+			87.8199996948242
+		],
+		"room": "interior-fire-meridian-bay-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-14",
+		"position": [
+			-633.142395019531,
+			0.000602723099291325,
+			103.186325073242
+		],
+		"room": "interior-police-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-15",
+		"position": [
+			-626.354187011719,
+			0.0605652332305908,
+			90.4965133666992
+		],
+		"room": "interior-police-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-16",
+		"position": [
+			-592.377319335938,
+			0.0601493194699287,
+			87.3427429199219
+		],
+		"room": "interior-security-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-17",
+		"position": [
+			-543.071594238281,
+			0.0606988742947578,
+			88.0009613037109
+		],
+		"room": "interior-fire-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-18",
+		"position": [
+			-544.9638671875,
+			0.0607046186923981,
+			87.0158157348633
+		],
+		"room": "interior-fire-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-19",
+		"position": [
+			506.742614746094,
+			0.000607778318226337,
+			102.909782409668
+		],
+		"room": "interior-police-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-20",
+		"position": [
+			509.622009277344,
+			0.0604273974895477,
+			90.4989700317383
+		],
+		"room": "interior-police-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-21",
+		"position": [
+			543.622680664062,
+			0.060111865401268,
+			87.3425598144531
+		],
+		"room": "interior-security-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-22",
+		"position": [
+			592.928405761719,
+			0.0606882274150848,
+			88.0009613037109
+		],
+		"room": "interior-fire-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-23",
+		"position": [
+			591.0361328125,
+			0.0607110261917114,
+			87.0157012939453
+		],
+		"room": "interior-fire-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-24",
+		"position": [
+			-61.255687713623,
+			0.000921351835131645,
+			-465.089965820312
+		],
+		"room": "interior-police-northgate-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-25",
+		"position": [
+			-66.6399993896484,
+			0.0605871640145779,
+			-472.320007324219
+		],
+		"room": "interior-police-northgate-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-26",
+		"position": [
+			-18.5200004577637,
+			0.0601306334137917,
+			-480.739990234375
+		],
+		"room": "interior-security-northgate-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-27",
+		"position": [
+			18.0304107666016,
+			0.0502413772046566,
+			-472.357971191406
+		],
+		"room": "interior-fire-northgate-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-28",
+		"position": [
+			23.0480518341064,
+			0.0606248155236244,
+			-485.163604736328
+		],
+		"room": "interior-fire-northgate-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-29",
+		"position": [
+			-60.3993606567383,
+			0.0608067847788334,
+			-200.658233642578
+		],
+		"room": "interior-security-pinehaven-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-30",
+		"position": [
+			59.0317649841309,
+			0.0607645809650421,
+			-197.504745483398
+		],
+		"room": "interior-fire-pinehaven-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-31",
+		"position": [
+			63.2200012207031,
+			0.0605755038559437,
+			-200.179992675781
+		],
+		"room": "interior-fire-pinehaven-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-32",
+		"position": [
+			-91.1458969116211,
+			0.000565126538276672,
+			-341.010589599609
+		],
+		"room": "interior-security-riverbend-village-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-33",
+		"position": [
+			-41.2358589172363,
+			0.000646173488348722,
+			-337.307189941406
+		],
+		"room": "interior-fire-riverbend-village-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-34",
+		"position": [
+			-45.2200012207031,
+			0.0603346191346645,
+			-345.179992675781
+		],
+		"room": "interior-fire-riverbend-village-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-35",
+		"position": [
+			33.4799995422363,
+			0.0603773072361946,
+			-346.739990234375
+		],
+		"room": "interior-security-hillstead-village-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-36",
+		"position": [
+			82.0537643432617,
+			0.000342614017426968,
+			-338.359283447266
+		],
+		"room": "interior-fire-hillstead-village-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-37",
+		"position": [
+			87.0478897094727,
+			0.0608147047460079,
+			-351.112640380859
+		],
+		"room": "interior-fire-hillstead-village-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-38",
+		"position": [
+			69.0430526733398,
+			0.0605422519147396,
+			-239.382720947266
+		],
+		"room": "interior-police-pinehaven-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-39",
+		"position": [
+			70.5613861083984,
+			0.0604305304586887,
+			-240.320007324219
+		],
+		"room": "interior-police-pinehaven-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-40",
+		"position": [
+			-87.3600006103516,
+			0.0600999221205711,
+			-373.320007324219
+		],
+		"room": "interior-police-riverbend-village-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-41",
+		"position": [
+			-90.9556884765625,
+			0.0603168681263924,
+			-376.702392578125
+		],
+		"room": "interior-police-riverbend-village-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-42",
+		"position": [
+			100.744285583496,
+			0.000200122594833374,
+			-366.089965820312
+		],
+		"room": "interior-police-hillstead-village-0",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-43",
+		"position": [
+			95.3600006103516,
+			0.0606368482112885,
+			-373.320007324219
+		],
+		"room": "interior-police-hillstead-village-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "service-person-44",
+		"position": [
+			213.479995727539,
+			0.0606434382498264,
+			-280.739990234375
+		],
+		"room": "interior-security-brookfield-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-45",
+		"position": [
+			240.055328369141,
+			0.000290632946416736,
+			-272.359375
+		],
+		"room": "interior-fire-brookfield-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-46",
+		"position": [
+			245.047775268555,
+			0.0606103502213955,
+			-285.113983154297
+		],
+		"room": "interior-fire-brookfield-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-47",
+		"position": [
+			357.04345703125,
+			0.0607033409178257,
+			-329.380767822266
+		],
+		"room": "interior-police-brookfield-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "service-person-48",
+		"position": [
+			358.561401367188,
+			0.0602418519556522,
+			-330.320007324219
+		],
+		"room": "interior-police-brookfield-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62--64-staff-0",
+		"position": [
+			-60.950080871582,
+			0.0607074275612831,
+			-57.7132377624512
+		],
+		"room": "interior-tower--62--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--22--64-staff-0",
+		"position": [
+			-20.9500694274902,
+			0.0600559152662754,
+			-57.1327972412109
+		],
+		"room": "interior-tower--22--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-22--64-staff-0",
+		"position": [
+			23.0499305725098,
+			0.0600599385797977,
+			-56.552433013916
+		],
+		"room": "interior-tower-22--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62--64-staff-0",
+		"position": [
+			63.049919128418,
+			0.0600981563329697,
+			-57.7126159667969
+		],
+		"room": "interior-tower-62--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62--24-staff-0",
+		"position": [
+			-60.950080871582,
+			0.0601075440645218,
+			-17.131986618042
+		],
+		"room": "interior-tower--62--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--22--24-staff-0",
+		"position": [
+			-20.9500694274902,
+			0.0607158206403255,
+			-16.5536727905273
+		],
+		"room": "interior-tower--22--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-22--24-staff-0",
+		"position": [
+			23.0499305725098,
+			0.0601262822747231,
+			-17.7140922546387
+		],
+		"room": "interior-tower-22--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62--24-staff-0",
+		"position": [
+			63.049919128418,
+			0.0601075440645218,
+			-17.131986618042
+		],
+		"room": "interior-tower-62--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62-14-staff-0",
+		"position": [
+			-60.950080871582,
+			0.0607254542410374,
+			21.446460723877
+		],
+		"room": "interior-tower--62-14",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62-54-staff-0",
+		"position": [
+			-60.950080871582,
+			0.0600445009768009,
+			60.8671875
+		],
+		"room": "interior-tower--62-54",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62-54-staff-0",
+		"position": [
+			63.049919128418,
+			0.0603617951273918,
+			61.4457778930664
+		],
+		"room": "interior-tower-62-54",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--22-94-staff-0",
+		"position": [
+			-20.9500675201416,
+			0.0602161511778831,
+			100.236045837402
+		],
+		"room": "interior-tower--22-94",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-22-94-staff-0",
+		"position": [
+			23.0499324798584,
+			0.0602244548499584,
+			100.815544128418
+		],
+		"room": "interior-tower-22-94",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62-94-staff-0",
+		"position": [
+			63.049919128418,
+			0.0599902309477329,
+			101.447952270508
+		],
+		"room": "interior-tower-62-94",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--100--64-staff-0",
+		"position": [
+			-98.9500503540039,
+			0.0600959211587906,
+			-61.7486953735352
+		],
+		"room": "interior-tower--100--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-100--64-staff-0",
+		"position": [
+			101.049949645996,
+			0.0600959211587906,
+			-61.7486953735352
+		],
+		"room": "interior-tower-100--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--100--24-staff-0",
+		"position": [
+			-98.9500503540039,
+			0.0601387545466423,
+			-21.7490158081055
+		],
+		"room": "interior-tower--100--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-100--24-staff-0",
+		"position": [
+			101.049949645996,
+			0.0601387545466423,
+			-21.7490158081055
+		],
+		"room": "interior-tower-100--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--100-14-staff-0",
+		"position": [
+			-98.9500503540039,
+			0.0600521825253963,
+			16.2509899139404
+		],
+		"room": "interior-tower--100-14",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-100-14-staff-0",
+		"position": [
+			101.049949645996,
+			0.0601522102952003,
+			16.2509174346924
+		],
+		"room": "interior-tower-100-14",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--100-54-staff-0",
+		"position": [
+			-98.9500503540039,
+			0.0601948723196983,
+			56.2511596679688
+		],
+		"room": "interior-tower--100-54",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-100-54-staff-0",
+		"position": [
+			101.049949645996,
+			0.0602189600467682,
+			56.2496032714844
+		],
+		"room": "interior-tower-100-54",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--346--64-staff-0",
+		"position": [
+			-344.950653076172,
+			0.0402004569768906,
+			-54.4902076721191
+		],
+		"room": "interior-tower--346--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--346--24-staff-0",
+		"position": [
+			-344.950653076172,
+			0.040586344897747,
+			-14.490255355835
+		],
+		"room": "interior-tower--346--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--346-16-staff-0",
+		"position": [
+			-344.950653076172,
+			0.0398937650024891,
+			25.5106258392334
+		],
+		"room": "interior-tower--346-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--306--64-staff-0",
+		"position": [
+			-304.950653076172,
+			0.0407255180180073,
+			-54.4906120300293
+		],
+		"room": "interior-tower--306--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--306--24-staff-0",
+		"position": [
+			-304.950653076172,
+			0.0404291227459908,
+			-14.4900722503662
+		],
+		"room": "interior-tower--306--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--306-16-staff-0",
+		"position": [
+			-304.950653076172,
+			0.0403614602982998,
+			25.5101737976074
+		],
+		"room": "interior-tower--306-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--262--64-staff-0",
+		"position": [
+			-260.950653076172,
+			0.0407255180180073,
+			-54.4906120300293
+		],
+		"room": "interior-tower--262--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--262--24-staff-0",
+		"position": [
+			-260.950653076172,
+			0.0405771881341934,
+			-14.490062713623
+		],
+		"room": "interior-tower--262--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--222--64-staff-0",
+		"position": [
+			-220.95036315918,
+			0.0405435748398304,
+			-54.490592956543
+		],
+		"room": "interior-tower--222--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--222--24-staff-0",
+		"position": [
+			-220.950378417969,
+			0.0394205972552299,
+			-14.4873886108398
+		],
+		"room": "interior-tower--222--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--222-16-staff-0",
+		"position": [
+			-220.95036315918,
+			0.0404062569141388,
+			25.5095520019531
+		],
+		"room": "interior-tower--222-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-222--64-staff-0",
+		"position": [
+			223.049621582031,
+			0.0392277911305428,
+			-54.4876251220703
+		],
+		"room": "interior-tower-222--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-222--24-staff-0",
+		"position": [
+			223.04963684082,
+			0.0400809980928898,
+			-14.4895429611206
+		],
+		"room": "interior-tower-222--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-222-16-staff-0",
+		"position": [
+			223.04963684082,
+			0.0404062569141388,
+			25.5095520019531
+		],
+		"room": "interior-tower-222-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-262--64-staff-0",
+		"position": [
+			263.049346923828,
+			0.0407255180180073,
+			-54.4906120300293
+		],
+		"room": "interior-tower-262--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-262--24-staff-0",
+		"position": [
+			263.049346923828,
+			0.0404227562248707,
+			-14.4900350570679
+		],
+		"room": "interior-tower-262--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-262-16-staff-0",
+		"position": [
+			263.049346923828,
+			0.0400079675018787,
+			25.5102138519287
+		],
+		"room": "interior-tower-262-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-306--64-staff-0",
+		"position": [
+			307.049346923828,
+			0.0403718389570713,
+			-54.4902381896973
+		],
+		"room": "interior-tower-306--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-306--24-staff-0",
+		"position": [
+			307.049346923828,
+			0.0405202992260456,
+			-14.4899873733521
+		],
+		"room": "interior-tower-306--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-346--64-staff-0",
+		"position": [
+			347.049346923828,
+			0.0395977608859539,
+			-54.4882965087891
+		],
+		"room": "interior-tower-346--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-346--24-staff-0",
+		"position": [
+			347.049346923828,
+			0.0400743708014488,
+			-14.4900541305542
+		],
+		"room": "interior-tower-346--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-346-16-staff-0",
+		"position": [
+			347.049346923828,
+			0.0400268323719501,
+			25.5103359222412
+		],
+		"room": "interior-tower-346-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--630--64-staff-0",
+		"position": [
+			-628.950439453125,
+			0.0312673151493073,
+			-54.4698066711426
+		],
+		"room": "interior-tower--630--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--630--24-staff-0",
+		"position": [
+			-628.950439453125,
+			0.0403281152248383,
+			-14.4895238876343
+		],
+		"room": "interior-tower--630--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--630-16-staff-0",
+		"position": [
+			-628.950439453125,
+			0.0315887369215488,
+			25.5296001434326
+		],
+		"room": "interior-tower--630-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--590--64-staff-0",
+		"position": [
+			-588.950439453125,
+			0.0314544104039669,
+			-54.469654083252
+		],
+		"room": "interior-tower--590--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--590--24-staff-0",
+		"position": [
+			-588.950439453125,
+			0.0398249588906765,
+			-14.489541053772
+		],
+		"room": "interior-tower--590--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--590-16-staff-0",
+		"position": [
+			-588.950439453125,
+			0.0401465967297554,
+			25.5102710723877
+		],
+		"room": "interior-tower--590-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--546--64-staff-0",
+		"position": [
+			-544.950439453125,
+			0.0314544104039669,
+			-54.469654083252
+		],
+		"room": "interior-tower--546--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--546--24-staff-0",
+		"position": [
+			-544.950439453125,
+			0.0307275447994471,
+			-14.4680604934692
+		],
+		"room": "interior-tower--546--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--506--64-staff-0",
+		"position": [
+			-504.950653076172,
+			0.0397444367408752,
+			-54.4896354675293
+		],
+		"room": "interior-tower--506--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--506--24-staff-0",
+		"position": [
+			-504.950653076172,
+			0.0403846055269241,
+			-14.490119934082
+		],
+		"room": "interior-tower--506--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--506-16-staff-0",
+		"position": [
+			-504.950653076172,
+			0.0403892435133457,
+			25.5092525482178
+		],
+		"room": "interior-tower--506-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-506--64-staff-0",
+		"position": [
+			507.049346923828,
+			0.0402797609567642,
+			-54.4895439147949
+		],
+		"room": "interior-tower-506--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-506--24-staff-0",
+		"position": [
+			507.049346923828,
+			0.0403986126184464,
+			-14.4895515441895
+		],
+		"room": "interior-tower-506--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-506-16-staff-0",
+		"position": [
+			507.049346923828,
+			0.0395156219601631,
+			25.5122337341309
+		],
+		"room": "interior-tower-506-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-546--64-staff-0",
+		"position": [
+			547.049560546875,
+			0.0403245277702808,
+			-54.489990234375
+		],
+		"room": "interior-tower-546--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-546--24-staff-0",
+		"position": [
+			547.049560546875,
+			0.0315507054328918,
+			-14.4696683883667
+		],
+		"room": "interior-tower-546--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-546-16-staff-0",
+		"position": [
+			547.049560546875,
+			0.0317735858261585,
+			25.5296783447266
+		],
+		"room": "interior-tower-546-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-590--64-staff-0",
+		"position": [
+			591.049560546875,
+			0.031321544200182,
+			-54.4699630737305
+		],
+		"room": "interior-tower-590--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-590--24-staff-0",
+		"position": [
+			591.049560546875,
+			0.0307275447994471,
+			-14.4680604934692
+		],
+		"room": "interior-tower-590--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-630--64-staff-0",
+		"position": [
+			631.049560546875,
+			0.0316009856760502,
+			-54.469612121582
+		],
+		"room": "interior-tower-630--64",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-630--24-staff-0",
+		"position": [
+			631.049560546875,
+			0.0315507054328918,
+			-14.4696683883667
+		],
+		"room": "interior-tower-630--24",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-630-16-staff-0",
+		"position": [
+			631.049560546875,
+			0.0310923419892788,
+			25.5303955078125
+		],
+		"room": "interior-tower-630-16",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62--632-staff-0",
+		"position": [
+			-60.9501647949219,
+			0.0380987338721752,
+			-622.484497070312
+		],
+		"room": "interior-tower--62--632",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62--592-staff-0",
+		"position": [
+			-60.9501686096191,
+			0.0380620360374451,
+			-582.484069824219
+		],
+		"room": "interior-tower--62--592",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--62--552-staff-0",
+		"position": [
+			-60.9501724243164,
+			0.0381849221885204,
+			-542.485534667969
+		],
+		"room": "interior-tower--62--552",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--22--632-staff-0",
+		"position": [
+			-20.9501476287842,
+			0.0372611619532108,
+			-622.484069824219
+		],
+		"room": "interior-tower--22--632",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--22--592-staff-0",
+		"position": [
+			-20.9501514434814,
+			0.0385221242904663,
+			-582.485046386719
+		],
+		"room": "interior-tower--22--592",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower--22--552-staff-0",
+		"position": [
+			-20.9501514434814,
+			0.037983164191246,
+			-542.484069824219
+		],
+		"room": "interior-tower--22--552",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-22--632-staff-0",
+		"position": [
+			23.0498485565186,
+			0.038232609629631,
+			-622.484313964844
+		],
+		"room": "interior-tower-22--632",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-22--592-staff-0",
+		"position": [
+			23.0498485565186,
+			0.038036085665226,
+			-582.484375
+		],
+		"room": "interior-tower-22--592",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62--632-staff-0",
+		"position": [
+			63.0498275756836,
+			0.0377108044922352,
+			-622.484985351562
+		],
+		"room": "interior-tower-62--632",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62--592-staff-0",
+		"position": [
+			63.0498352050781,
+			0.0381069295108318,
+			-582.484619140625
+		],
+		"room": "interior-tower-62--592",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-tower-62--552-staff-0",
+		"position": [
+			63.0498352050781,
+			0.0380840338766575,
+			-542.484619140625
+		],
+		"room": "interior-tower-62--552",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-foundry-0-staff-0",
+		"position": [
+			-336.950622558594,
+			0.000104068778455257,
+			-141.129257202148
+		],
+		"room": "interior-site-foundry-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-military-0-staff-0",
+		"position": [
+			320.825378417969,
+			0.0603858605027199,
+			-200.513336181641
+		],
+		"room": "interior-site-military-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-military-1-staff-0",
+		"position": [
+			346.825378417969,
+			0.0603858605027199,
+			-200.513336181641
+		],
+		"room": "interior-site-military-1",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-port-authority-0-staff-0",
+		"position": [
+			-276.015930175781,
+			0.0607626438140869,
+			-234.428817749023
+		],
+		"room": "interior-site-port-authority-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-pinehaven-0-staff-0",
+		"position": [
+			-18.0198421478271,
+			0.0603052154183388,
+			-230.524520874023
+		],
+		"room": "interior-place-pinehaven-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-pinehaven-1-staff-0",
+		"position": [
+			-18.0198421478271,
+			0.0602906160056591,
+			-206.524520874023
+		],
+		"room": "interior-place-pinehaven-1",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-pinehaven-2-staff-0",
+		"position": [
+			17.9801578521729,
+			0.0602323561906815,
+			-230.524520874023
+		],
+		"room": "interior-place-pinehaven-2",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-pinehaven-3-staff-0",
+		"position": [
+			17.9801578521729,
+			0.0608430728316307,
+			-206.524520874023
+		],
+		"room": "interior-place-pinehaven-3",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "interior-place-pinehaven-4-staff-0",
+		"position": [
+			28.1000003814697,
+			0.0604497082531452,
+			-225.600006103516
+		],
+		"room": "interior-place-pinehaven-4",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-riverbend-0-staff-0",
+		"position": [
+			-76.0198516845703,
+			0.0601515993475914,
+			-328.524505615234
+		],
+		"room": "interior-place-riverbend-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-riverbend-1-staff-0",
+		"position": [
+			-76.0198516845703,
+			0.0602002181112766,
+			-304.524505615234
+		],
+		"room": "interior-place-riverbend-1",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-riverbend-2-staff-0",
+		"position": [
+			-52.0198287963867,
+			0.0602491199970245,
+			-328.524505615234
+		],
+		"room": "interior-place-riverbend-2",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-riverbend-3-staff-0",
+		"position": [
+			-52.0198287963867,
+			0.0602323859930038,
+			-304.524505615234
+		],
+		"room": "interior-place-riverbend-3",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-hillstead-0-staff-0",
+		"position": [
+			44.9801712036133,
+			0.0601978711783886,
+			-380.524505615234
+		],
+		"room": "interior-place-hillstead-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-hillstead-1-staff-0",
+		"position": [
+			44.9801712036133,
+			0.0602579303085804,
+			-356.524505615234
+		],
+		"room": "interior-place-hillstead-1",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-hillstead-2-staff-0",
+		"position": [
+			68.9801483154297,
+			0.0602340027689934,
+			-380.524505615234
+		],
+		"room": "interior-place-hillstead-2",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-place-hillstead-3-staff-0",
+		"position": [
+			68.9801483154297,
+			0.0602450706064701,
+			-356.524505615234
+		],
+		"room": "interior-place-hillstead-3",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-central-mall-0-staff-1",
+		"position": [
+			-20.9508476257324,
+			0.000543694943189621,
+			66.701416015625
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-central-mall-0-staff-3",
+		"position": [
+			-20.9494361877441,
+			0.00049638282507658,
+			66.8667373657227
+		],
+		"room": "interior-site-central-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-meridian-mall-0-staff-1",
+		"position": [
+			307.048980712891,
+			0.000829263590276241,
+			66.6727676391602
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-site-meridian-mall-0-staff-3",
+		"position": [
+			307.050628662109,
+			0.000322087667882442,
+			66.8649978637695
+		],
+		"room": "interior-site-meridian-mall-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-seabrook-0-staff-1",
+		"position": [
+			-544.950622558594,
+			0.000851696357131004,
+			66.6954116821289
+		],
+		"room": "interior-mall-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-seabrook-0-staff-3",
+		"position": [
+			-544.949584960938,
+			0.000851698219776154,
+			66.8648834228516
+		],
+		"room": "interior-mall-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-seabrook-0-staff-0",
+		"position": [
+			-544.950439453125,
+			0.0602225549519062,
+			60.7417945861816
+		],
+		"room": "interior-mall-seabrook-0",
+		"visits": 1
+	},
+	{
+		"activity": "browsing",
+		"id": "interior-mall-seabrook-0-staff-4",
+		"position": [
+			-553.799987792969,
+			0.0605363622307777,
+			58.4500007629395
+		],
+		"room": "interior-mall-seabrook-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-seabrook-0-staff-8",
+		"position": [
+			-541.052062988281,
+			0.0608446300029755,
+			60.2000007629395
+		],
+		"room": "interior-mall-seabrook-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-eastport-0-staff-1",
+		"position": [
+			591.049377441406,
+			0.000851696357131004,
+			66.6954116821289
+		],
+		"room": "interior-mall-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-eastport-0-staff-3",
+		"position": [
+			591.050415039062,
+			0.000851698219776154,
+			66.8648834228516
+		],
+		"room": "interior-mall-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-eastport-0-staff-0",
+		"position": [
+			591.049560546875,
+			0.0602591671049595,
+			60.7415428161621
+		],
+		"room": "interior-mall-eastport-0",
+		"visits": 1
+	},
+	{
+		"activity": "browsing",
+		"id": "interior-mall-eastport-0-staff-4",
+		"position": [
+			582.200012207031,
+			0.0605363622307777,
+			58.4500007629395
+		],
+		"room": "interior-mall-eastport-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-eastport-0-staff-8",
+		"position": [
+			594.947937011719,
+			0.0603742301464081,
+			60.2000007629395
+		],
+		"room": "interior-mall-eastport-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-northgate-0-staff-1",
+		"position": [
+			23.0491542816162,
+			0.000904753804206848,
+			-501.297821044922
+		],
+		"room": "interior-mall-northgate-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-northgate-0-staff-3",
+		"position": [
+			23.05055809021,
+			0.000945119187235832,
+			-501.129699707031
+		],
+		"room": "interior-mall-northgate-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-northgate-0-staff-0",
+		"position": [
+			23.0499324798584,
+			0.0600411333143711,
+			-507.252288818359
+		],
+		"room": "interior-mall-northgate-0",
+		"visits": 1
+	},
+	{
+		"activity": "browsing",
+		"id": "interior-mall-northgate-0-staff-4",
+		"position": [
+			14.1999998092651,
+			0.0603430010378361,
+			-509.549987792969
+		],
+		"room": "interior-mall-northgate-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-mall-northgate-0-staff-8",
+		"position": [
+			26.9483985900879,
+			0.060782041400671,
+			-507.799987792969
+		],
+		"room": "interior-mall-northgate-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "interior-ot-energy-0-staff-0",
+		"position": [
+			-532.059997558594,
+			0.0599828511476517,
+			-133.0
+		],
+		"room": "interior-ot-energy-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-water-0-staff-0",
+		"position": [
+			-90.2957534790039,
+			0.0599077753722668,
+			-188.399993896484
+		],
+		"room": "interior-ot-water-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-wastewater-0-staff-0",
+		"position": [
+			-89.2957534790039,
+			0.0599287115037441,
+			-217.399993896484
+		],
+		"room": "interior-ot-wastewater-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "interior-ot-telecom-0-staff-0",
+		"position": [
+			-95.4800033569336,
+			0.0593685992062092,
+			-616.700012207031
+		],
+		"room": "interior-ot-telecom-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-manufacturing-0-staff-0",
+		"position": [
+			507.049377441406,
+			0.0009648147970438,
+			-121.128784179688
+		],
+		"room": "interior-ot-manufacturing-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-food-0-staff-0",
+		"position": [
+			51.0494270324707,
+			0.000112332869321108,
+			-317.144256591797
+		],
+		"room": "interior-ot-food-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-health-0-staff-0",
+		"position": [
+			338.049774169922,
+			0.0606236532330513,
+			-134.175369262695
+		],
+		"room": "interior-ot-health-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-pharma-0-staff-0",
+		"position": [
+			513.049560546875,
+			0.000188683625310659,
+			-217.130340576172
+		],
+		"room": "interior-ot-pharma-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-oil-0-staff-0",
+		"position": [
+			-627.38330078125,
+			0.0600115768611431,
+			-162.100006103516
+		],
+		"room": "interior-ot-oil-0",
+		"visits": 2
+	},
+	{
+		"activity": "typing",
+		"id": "interior-ot-mining-0-staff-0",
+		"position": [
+			-623.77001953125,
+			0.0603956468403339,
+			-230.600006103516
+		],
+		"room": "interior-ot-mining-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-port-0-staff-0",
+		"position": [
+			504.794525146484,
+			0.060357790440321,
+			-183.631820678711
+		],
+		"room": "interior-ot-port-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-rail-0-staff-0",
+		"position": [
+			-90.9500503540039,
+			0.0600304119288921,
+			-572.162902832031
+		],
+		"room": "interior-ot-rail-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-aviation-0-staff-0",
+		"position": [
+			599.049560546875,
+			0.060015607625246,
+			-166.373458862305
+		],
+		"room": "interior-ot-aviation-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-aviation-1-staff-0",
+		"position": [
+			596.997924804688,
+			0.000873479060828686,
+			-187.126922607422
+		],
+		"room": "interior-ot-aviation-1",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-agriculture-0-staff-0",
+		"position": [
+			49.0499382019043,
+			0.0600087754428387,
+			-282.179382324219
+		],
+		"room": "interior-ot-agriculture-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-agriculture-1-staff-0",
+		"position": [
+			69.0499496459961,
+			0.0607023201882839,
+			-282.179779052734
+		],
+		"room": "interior-ot-agriculture-1",
+		"visits": 1
+	},
+	{
+		"activity": "typing",
+		"id": "interior-ot-waste-0-staff-0",
+		"position": [
+			-521.349975585938,
+			0.060369785875082,
+			-193.300003051758
+		],
+		"room": "interior-ot-waste-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-data-0-staff-0",
+		"position": [
+			93.0499496459961,
+			0.0601311028003693,
+			-560.164001464844
+		],
+		"room": "interior-ot-data-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-heating-0-staff-0",
+		"position": [
+			-238.383285522461,
+			0.0598911754786968,
+			-136.100006103516
+		],
+		"room": "interior-ot-heating-0",
+		"visits": 2
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-buildings-0-staff-0",
+		"position": [
+			-16.9500675201416,
+			0.0607694014906883,
+			-180.168228149414
+		],
+		"room": "interior-ot-buildings-0",
+		"visits": 1
+	},
+	{
+		"activity": "walking",
+		"id": "interior-ot-roads-0-staff-0",
+		"position": [
+			93.0499496459961,
+			0.0602120347321033,
+			-607.163818359375
+		],
+		"room": "interior-ot-roads-0",
+		"visits": 1
+	}
+]

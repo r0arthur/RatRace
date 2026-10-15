@@ -1,0 +1,133 @@
+{
+  "total_checks": 1098,
+  "suites": [
+    {
+      "suite": "integration",
+      "exit_code": 0,
+      "checks": 331,
+      "failures": 0,
+      "seconds": null,
+      "retested": true
+    },
+    {
+      "suite": "companies",
+      "exit_code": 0,
+      "checks": 159,
+      "failures": 0,
+      "seconds": 0.616
+    },
+    {
+      "suite": "company-scenes",
+      "exit_code": 0,
+      "checks": 49,
+      "failures": 0,
+      "seconds": 70.956
+    },
+    {
+      "suite": "aquacore",
+      "exit_code": 0,
+      "checks": 60,
+      "failures": 0,
+      "seconds": 1.467
+    },
+    {
+      "suite": "aquacore-scenes",
+      "exit_code": 0,
+      "checks": 20,
+      "failures": 0,
+      "seconds": 4.273
+    },
+    {
+      "suite": "remote",
+      "exit_code": 0,
+      "checks": 23,
+      "failures": 0,
+      "seconds": 0.365
+    },
+    {
+      "suite": "backend-scenes",
+      "exit_code": 0,
+      "checks": 24,
+      "failures": 0,
+      "seconds": 2.419
+    },
+    {
+      "suite": "research",
+      "exit_code": 0,
+      "checks": 64,
+      "failures": 0,
+      "seconds": 0.916
+    },
+    {
+      "suite": "research-scenes",
+      "exit_code": 0,
+      "checks": 21,
+      "failures": 0,
+      "seconds": 2.621
+    },
+    {
+      "suite": "builder",
+      "exit_code": 0,
+      "checks": 69,
+      "failures": 0,
+      "seconds": 0.465
+    },
+    {
+      "suite": "builder-scenes",
+      "exit_code": 0,
+      "checks": 30,
+      "failures": 0,
+      "seconds": 2.719
+    },
+    {
+      "suite": "sectors",
+      "exit_code": 0,
+      "checks": 57,
+      "failures": 0,
+      "seconds": 1.017
+    },
+    {
+      "suite": "sector-scenes",
+      "exit_code": 0,
+      "checks": 31,
+      "failures": 0,
+      "seconds": 3.321
+    },
+    {
+      "suite": "regions",
+      "exit_code": 0,
+      "checks": 49,
+      "failures": 0,
+      "seconds": 0.917
+    },
+    {
+      "suite": "region-scenes",
+      "exit_code": 0,
+      "checks": 28,
+      "failures": 0,
+      "seconds": 3.371
+    },
+    {
+      "suite": "region-stream",
+      "exit_code": 0,
+      "checks": 32,
+      "failures": 0,
+      "seconds": 0.365
+    },
+    {
+      "suite": "region-stream-scenes",
+      "exit_code": 0,
+      "checks": 12,
+      "failures": 0,
+      "seconds": 2.269
+    },
+    {
+      "suite": "city-streaming",
+      "exit_code": 0,
+      "checks": 39,
+      "failures": 0,
+      "seconds": null,
+      "retested": true
+    }
+  ]
+}

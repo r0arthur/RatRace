@@ -1,0 +1,2 @@
+IPv4 socket creation refused: PermissionError, errno=1: Operation not permitted.
+No TCP/LAN success is claimed.

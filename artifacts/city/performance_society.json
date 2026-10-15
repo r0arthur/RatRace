@@ -1,0 +1,152 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-5.0,
+			3.5,
+			24.0
+		],
+		"draw_calls": 719,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"simulation_paused": true,
+		"simulation_tick": 1,
+		"view": "society_ticket_response",
+		"visible_objects": 1593
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-5.0,
+			3.5,
+			24.0
+		],
+		"draw_calls": 718,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": true,
+		"simulation_tick": 1,
+		"view": "society_denied_request",
+		"visible_objects": 1515
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-5.0,
+			3.5,
+			24.0
+		],
+		"draw_calls": 742,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": true,
+		"simulation_tick": 1,
+		"view": "society_community",
+		"visible_objects": 2070
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-17.0,
+			3.5,
+			30.0
+		],
+		"draw_calls": 899,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"simulation_paused": true,
+		"simulation_tick": 212,
+		"view": "society_break",
+		"visible_objects": 1534
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			0.0,
+			128.0,
+			70.4000015258789
+		],
+		"draw_calls": 500,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"simulation_paused": false,
+		"simulation_tick": 215,
+		"view": "society_overhead",
+		"visible_objects": 1210
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 721,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 218,
+		"view": "society_region",
+		"visible_objects": 1171
+	}
+]

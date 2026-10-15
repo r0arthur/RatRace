@@ -1,0 +1,152 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 52.6,
+		"camera_position": [
+			16.0,
+			2.79999995231628,
+			14.0
+		],
+		"draw_calls": 2376,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "ai_building",
+		"visible_objects": 2944
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.3,
+		"camera_position": [
+			-22.0,
+			2.70000004768372,
+			-47.0
+		],
+		"draw_calls": 1877,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 6,
+		"view": "automation_lobby",
+		"visible_objects": 2448
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 49.6,
+		"camera_position": [
+			-31.0,
+			4.5,
+			12.0
+		],
+		"draw_calls": 3150,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"simulation_paused": false,
+		"simulation_tick": 9,
+		"view": "plant_inspection_robot",
+		"visible_objects": 3725
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.8,
+		"camera_position": [
+			-612.0,
+			5.5,
+			-272.0
+		],
+		"draw_calls": 549,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 12,
+		"view": "car_assembly",
+		"visible_objects": 1236
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 59.8,
+		"camera_position": [
+			624.0,
+			3.5,
+			-289.0
+		],
+		"draw_calls": 625,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 15,
+		"view": "assembly_robot",
+		"visible_objects": 1200
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 36.2,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 3844,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 18,
+		"view": "region_active",
+		"visible_objects": 4261
+	}
+]

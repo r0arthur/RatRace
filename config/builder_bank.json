@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "world_id": "district-zero",
+  "synthetic": true,
+  "entries": [
+    {
+      "key": "community-bank",
+      "organization_name": "Community Bank Cooperative",
+      "facility_name": "Community Bank",
+      "sector": "finance",
+      "facility_type": "traditional",
+      "plot_id": "district-west",
+      "description": "Fictional conventional bank with AI customer-service staff and no AI model in its core systems.",
+      "model_service_ids": [],
+      "research_scenario_ids": [],
+      "staff": [
+        {
+          "name": "Alex Morgan",
+          "role": "Customer service",
+          "brain_model_id": "model-resident-mock",
+          "schedule": {
+            "shift_start": "09:00",
+            "shift_end": "17:00",
+            "break": "12:30"
+          }
+        },
+        {
+          "name": "Taylor Reed",
+          "role": "Reviewer",
+          "brain_model_id": "model-resident-mock",
+          "schedule": {
+            "shift_start": "09:00",
+            "shift_end": "17:00",
+            "break": "12:30"
+          }
+        }
+      ],
+      "dependencies": [
+        {
+          "provider_facility_id": "PWR-001",
+          "service": "electricity",
+          "redundancy": true
+        },
+        {
+          "provider_facility_id": "TEL-001",
+          "service": "telecom",
+          "redundancy": false
+        }
+      ]
+    }
+  ]
+}

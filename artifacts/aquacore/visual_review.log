@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.6 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Intel - Mesa Intel(R) Graphics (MTL)
+
+WARNING: The variable "sign" has the same name as a built-in function.
+   at: GDScript::reload (res://scripts/world/landmark_site.gd:19)
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 240 walkable rooms, 385 regional people
+VISUAL_BATCHES 18208 static sources into 1244 batches
+CITY_REVIEW {"adapter":"Mesa Intel(R) Graphics (MTL)","average_fps":56.8,"camera_position":[-41.0,23.0,31.0],"draw_calls":2082,"focus":[0.0,0.0],"overhead_height":128.0,"renderer":"gl_compatibility","resolution":[1280,800],"sample_seconds":2.01,"view":"aquacore_exterior","visible_objects":2082}
+CITY_REVIEW {"adapter":"Mesa Intel(R) Graphics (MTL)","average_fps":59.7,"camera_position":[-16.2000007629395,2.5,10.9499998092651],"draw_calls":1077,"focus":[0.0,0.0],"overhead_height":128.0,"renderer":"gl_compatibility","resolution":[1280,800],"sample_seconds":2.03,"view":"aquacore_control_room","visible_objects":1077}
+CITY_REVIEW {"adapter":"Mesa Intel(R) Graphics (MTL)","average_fps":59.2,"camera_position":[-16.2000007629395,2.5,10.9499998092651],"draw_calls":1175,"focus":[0.0,0.0],"overhead_height":128.0,"renderer":"gl_compatibility","resolution":[1280,800],"sample_seconds":2.03,"view":"aquacore_operations_failure","visible_objects":2650}
+CITY_REVIEW {"adapter":"Mesa Intel(R) Graphics (MTL)","average_fps":59.9,"camera_position":[-16.2000007629395,2.5,10.9499998092651],"draw_calls":1107,"focus":[0.0,0.0],"overhead_height":128.0,"renderer":"gl_compatibility","resolution":[1280,800],"sample_seconds":2.02,"view":"aquacore_incident_staff","visible_objects":2869}
+CITY_REVIEW {"adapter":"Mesa Intel(R) Graphics (MTL)","average_fps":60.0,"camera_position":[-8.0,112.0,70.0],"draw_calls":874,"focus":[-8.0,-12.0],"overhead_height":128.0,"renderer":"gl_compatibility","resolution":[1280,800],"sample_seconds":2.0,"view":"aquacore_dependencies_failure","visible_objects":874}
+CITY_REVIEW {"adapter":"Mesa Intel(R) Graphics (MTL)","average_fps":59.3,"camera_position":[-8.0,112.0,70.0],"draw_calls":963,"focus":[-8.0,-12.0],"overhead_height":128.0,"renderer":"gl_compatibility","resolution":[1280,800],"sample_seconds":1.99,"view":"aquacore_comparison","visible_objects":3399}
+FACILITY_VISUAL_REVIEW_COMPLETE

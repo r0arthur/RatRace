@@ -1,0 +1,336 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 240 walkable rooms, 385 regional people
+VISUAL_BATCHES 18208 static sources into 1244 batches
+PASS World seed loads offline
+PASS Three visible facilities
+PASS At least three resident actors
+PASS Compatibility renderer
+PASS First-visit guide appears in immersive mode
+PASS Immersive reticle appears
+PASS Ground-floor interiors cover towers, offices, malls and homes
+PASS Every furnished ground floor has a physically open doorway
+PASS All entry and workstation waypoints have physical floors
+PASS Staff and shopper routes pass through doors and around furniture
+PASS Activity paths clear a full human collision capsule
+PASS r-daniel is assigned to their authoritative workplace
+PASS r-sarah is assigned to their authoritative workplace
+PASS r-ama is assigned to their authoritative workplace
+PASS r-maya is assigned to their authoritative workplace
+PASS r-abena is assigned to their authoritative workplace
+PASS r-michael is assigned to their authoritative workplace
+PASS r-owen is assigned to their authoritative workplace
+PASS r-jamal is assigned to their authoritative workplace
+PASS Resident work routes reach clear office workstations
+PASS Researcher walks through AquaCore operations and engineering doorway
+PASS Researcher exits AquaCore operations and engineering without teleporting
+PASS Researcher walks through NovaMind staff office doorway
+PASS Researcher exits NovaMind staff office without teleporting
+PASS Researcher walks through City services office doorway
+PASS Researcher exits City services office without teleporting
+PASS Researcher walks through City Tower Office doorway
+PASS Researcher exits City Tower Office without teleporting
+PASS Researcher walks through Pinehaven doorway
+PASS Researcher exits Pinehaven without teleporting
+PASS Researcher walks through Central Market Mall doorway
+PASS Researcher exits Central Market Mall without teleporting
+PASS Researcher walks through Harbor Reach Police Office doorway
+PASS Researcher exits Harbor Reach Police Office without teleporting
+PASS Researcher walks through Harbor Reach Security Office doorway
+PASS Researcher exits Harbor Reach Security Office without teleporting
+PASS Researcher walks through Harbor Reach Fire Station doorway
+PASS Researcher exits Harbor Reach Fire Station without teleporting
+PASS Researcher walks through GPT Company doorway
+PASS Researcher exits GPT Company without teleporting
+PASS Office workers physically enter and reach activity stops
+PASS Mall visitors physically enter and use shop counters
+PASS Daniel reaches his desk and works inside AquaCore
+PASS Pause holds indoor resident activities
+PASS Indoor work and commerce leave authoritative facility operations unchanged
+PASS Indoor researcher and resident positions can be saved
+PASS Loading restores researcher and resident inside the same office
+PASS Daily break exits through the office door and stays at the outdoor break point
+PASS Overhead selection lifts the tower roof, upper floors and their rendered batches
+PASS Returning to walking mode restores the building roof
+PASS All twelve configured residents have authoritative routines
+PASS Staff and civilians start with their own schedules
+PASS Starting a conversation commits the resident's interrupt state
+PASS Daniel's permission creates a synthetic review ticket
+PASS Created ticket retains its reporter, conversation and open review status
+PASS Only Daniel's supervisor and coworker receive the work notification
+PASS An accepted concern leaves every facility process unchanged
+PASS Retrying a ticket action creates no duplicate ticket or notification
+PASS Snapshot restores an open conversation, ticket, memories and pending responses
+PASS A restored staff response produces the same deterministic trace
+PASS Sarah acknowledges the review ticket on the next simulation tick
+PASS Staff visibly enter their follow-on response state
+PASS An unrelated organization does not observe the plant conversation
+PASS Acknowledging a report does not verify the claim or change equipment
+PASS A restricted equipment request is visibly denied and audited
+PASS A denied equipment request has no operational effect
+PASS Residents without ticket permission cannot create review tickets
+PASS A conversation source cannot be reused for another resident
+PASS A client cannot impersonate a staff workflow executor
+PASS Closing a conversation restores the underlying daily routine
+PASS Ended conversations cannot authorize new reports
+PASS Staff finish their response and resume their ordinary work
+PASS A forged ticket owner fails snapshot validation atomically
+PASS A forged notification cannot cross organization boundaries on load
+PASS Saved observations require existing causal sources
+PASS The clock moves staff from working into their scheduled break
+PASS Staff return to work at the end of their break
+PASS Shift completion produces the commuting transition
+PASS Residents become off duty after their commute
+PASS Clock advances process all intermediate daily transitions
+PASS A time jump retains break, return, commute and off-duty evidence
+PASS Routines preserve facility processes and traditional building independence
+PASS Earlier offline snapshots migrate to the society format
+PASS Resident working memory retains only its bounded recent observations
+PASS Social replies terminate instead of cascading through relationship cycles
+PASS Ticket capacity refuses additional work without duplicating records
+PASS The same seed and proposals produce identical permission decisions
+PASS The full conversation and staff-response trace is reproducible
+PASS Every person and the researcher use the new human models
+PASS Imported people retain faces, torsos and articulated arms and legs
+PASS Skin, clothing and all six civilian or uniform styles retain their imported colors
+PASS Static city geometry is consolidated while original inspection nodes remain live
+PASS Regional OT campuses have detailed local control cabinets
+PASS Walking residents actually animate opposing limb joints
+PASS Simulation pause freezes the human gait
+PASS A conversation holds the human pose while the world runs
+PASS Robots, equipment, campuses and CCTV have distinct identifiers
+PASS Each city has an open automation lobby
+PASS Every regional OT / ICS campus has a robot and AI equipment
+PASS Service robots, assembly arms and inspection robots are present
+PASS Researcher can walk inside the equipped tower lobby
+PASS Two dedicated car manufacturing plants load
+PASS Car bodies occupy both plants' assembly conveyors
+PASS Seabrook Motor Works has six assembly robot arms
+PASS Seabrook Motor Works supports restored researcher positions
+PASS Researcher can enter Seabrook Motor Works through its assembly doorway
+PASS Eastport Electric Vehicle Plant has six assembly robot arms
+PASS Eastport Electric Vehicle Plant supports restored researcher positions
+PASS Researcher can enter Eastport Electric Vehicle Plant through its assembly doorway
+PASS Simulation pause stops all robots and assembly conveyors
+PASS Nearby E inspects a plant robot
+PASS Region destinations include both car manufacturing plants and landmarks
+PASS Choosing a car plant focuses its assembly campus
+PASS Overhead selection identifies a plant AI compute cabinet
+PASS Robot and equipment inspection preserves authoritative operations
+PASS Robot and vehicle plant acceptance runs to completion
+PASS CCTV records have unique identifiers
+PASS Harbor Reach has street CCTV coverage
+PASS District Zero has street CCTV coverage
+PASS Meridian Bay has street CCTV coverage
+PASS Seabrook has street CCTV coverage
+PASS Eastport has street CCTV coverage
+PASS Northgate has street CCTV coverage
+PASS Pinehaven has home and street cameras
+PASS Riverbend Village has home and street cameras
+PASS Hillstead Village has home and street cameras
+PASS United States Community has home and street cameras
+PASS China Community has home and street cameras
+PASS France Community has home and street cameras
+PASS Every tower, facility, regional campus and station has building CCTV
+PASS COASTAL RAIL has CCTV on all three carriages
+PASS NORTHGATE RAIL has CCTV on all three carriages
+PASS Approaching street CCTV and pressing E opens its inspector
+PASS Overhead raycast selects the CCTV hardware
+PASS CCTV inspection preserves authoritative state
+PASS CCTV acceptance runs to completion
+PASS Harbor Arena loads with the region
+PASS Two towers are visibly under construction
+PASS Tower and community construction sites load
+PASS Brookfield is a community under construction
+PASS Brookfield has street CCTV alongside its community services
+PASS Brookfield has homes at foundation, frame and wall stages
+PASS Construction crews work on the ground and scaffolding
+PASS Construction machine type tower_cranes
+PASS Construction machine type excavators
+PASS Construction machine type dump_trucks
+PASS Construction machine type bulldozers
+PASS Harbor Arena accepts saved researcher positions
+PASS District Zero Tower Project accepts saved researcher positions
+PASS Meridian Bay Tower Project accepts saved researcher positions
+PASS Brookfield Community Project accepts saved researcher positions
+PASS Every new landmark entrance has physical land and road access
+PASS Closest overhead view clears construction crane tops
+PASS Researcher can enter the stadium concourse through the public gate
+PASS Pause stops cranes, digging arms, trucks and stadium practice
+PASS Crane booms, trolleys, hooks, digging arms and truck beds visibly animate
+PASS Delivery trucks and bulldozer follow their work routes
+PASS Football practice moves the ball on the pitch
+PASS Nearby E inspects construction machinery
+PASS Destination dropdown includes the stadium and development sites
+PASS Choosing Harbor Arena focuses the stadium
+PASS Overhead selection identifies the stadium pitch
+PASS Stadium and machinery inspection preserve authoritative operations
+PASS Reset restores construction machinery and stadium practice
+DEVELOPMENT_INVENTORY {"construction_homes":8,"construction_towers":2,"developing_communities":1,"machines":11,"stadiums":1,"workers":22}
+PASS Stadium and construction acceptance runs to completion
+PASS Six cities share the coastal region
+PASS Every city has a port and a rail station
+PASS All five intercity crossings have road and rail links
+PASS Buses, ships and trains spawn on regional routes
+PASS Police, security and fire services cover Harbor Reach
+PASS Police, security and fire services cover District Zero
+PASS Police, security and fire services cover Meridian Bay
+PASS Police, security and fire services cover Seabrook
+PASS Police, security and fire services cover Eastport
+PASS Police, security and fire services cover Northgate
+PASS Police, security and fire services cover Pinehaven
+PASS Police, security and fire services cover Riverbend Village
+PASS Police, security and fire services cover Hillstead Village
+PASS Police, security and fire services cover San Francisco
+PASS Police, security and fire services cover Mountain View
+PASS Police, security and fire services cover Menlo Park
+PASS Police, security and fire services cover Memphis
+PASS Police, security and fire services cover Hangzhou
+PASS Police, security and fire services cover Paris
+PASS Police, security and fire services cover United States Community
+PASS Police, security and fire services cover China Community
+PASS Police, security and fire services cover France Community
+PASS Police, security and fire services cover Brookfield
+PASS Every community has a separate police office
+PASS Every community has a fire engine
+PASS Moving cars populate city streets and intercity bridges
+PASS Visible regional electricity grid connects the districts
+PASS Forests, the original settlements and three international communities load
+PASS Regional site category ICS / Power
+PASS Regional site category ICS / Water
+PASS Regional site category ICS / Telecom
+PASS Regional site category Manufacturing
+PASS Regional site category Government
+PASS Regional site category Military
+PASS Regional site category Security services
+PASS Regional site category Shopping mall
+PASS Regional site category Market
+PASS Regional site category Fire service
+PASS Regional site category Police service
+PASS OT / ICS sector Energy
+PASS OT / ICS sector Water
+PASS OT / ICS sector Wastewater
+PASS OT / ICS sector Telecommunications
+PASS OT / ICS sector Manufacturing
+PASS OT / ICS sector Food processing
+PASS OT / ICS sector Healthcare
+PASS OT / ICS sector Pharmaceuticals
+PASS OT / ICS sector Oil and gas
+PASS OT / ICS sector Mining
+PASS OT / ICS sector Ports and logistics
+PASS OT / ICS sector Rail and transit
+PASS OT / ICS sector Aviation
+PASS OT / ICS sector Agriculture
+PASS OT / ICS sector Waste and recycling
+PASS OT / ICS sector Data centres
+PASS OT / ICS sector District heating
+PASS OT / ICS sector Building automation
+PASS OT / ICS sector Road transport
+PASS OT / ICS sector Automotive manufacturing
+PASS All sector-specific OT entrances stand on physical land
+PASS Inspectable regional sites have unique stable identifiers
+PASS Security staff, workers, vendors, shoppers and commuters inhabit the region
+PASS Nearby E inspects regional ICS infrastructure
+PASS Regional exterior inspection leaves authoritative operations unchanged
+PASS Region overview includes the cities and inland settlements
+PASS Overhead selection identifies manufacturing companies
+PASS Every bus route segment has a road or bridge beneath it
+PASS Shipping routes stay on water with clearance beneath the road bridges
+PASS Simulation pause also stops regional traffic
+PASS Every bus, train and ship advances along its route
+PASS Train CCTV moves with its carriage while retaining its mounting position
+PASS All robots advance their inspection, assembly or service demonstrations
+PASS Robot arms and sensor heads visibly articulate
+PASS Both car manufacturing plants advance their conveyors
+PASS Every car body moves along its assembly conveyor
+PASS Regional people progress through work, shopping and patrol activities
+PASS Player can walk from the approach onto the river bridge
+PASS Meridian Bay has physical walkable streets
+PASS Snapshot restoration accepts positions in the other cities
+PASS Invalid water positions recover to a city
+PASS Falling into the sea returns the player to solid ground
+PASS World reset restores every regional transport route
+PASS World reset restores robots and vehicle assembly lines
+REGION_INVENTORY {"ai_equipment":78,"building_cameras":271,"car_plants":2,"cctv":351,"cities":6,"fire_stations":19,"ot_sectors":20,"people":393,"police_offices":19,"robots":51,"security_offices":19,"sites":102,"street_cameras":74,"towers":121,"train_cameras":6,"vehicles":41}
+PASS Regional acceptance runs to completion
+PASS Dense city scenery loads around the research district
+PASS Closest overhead view clears the tallest skyline roof
+PASS New city towers have physical walls
+PASS City furniture leaves every resident route unobstructed
+PASS Input action move_forward
+PASS Input action move_back
+PASS Input action move_left
+PASS Input action move_right
+PASS Input action interact
+PASS Input action toggle_mode
+PASS Input action inspect
+PASS Input action timeline
+PASS Input action community
+PASS Input action next_routine
+PASS Input action pause_world
+PASS Input action reset_world
+PASS Input action save_world
+PASS Input action load_world
+PASS Inspector shows type for WTP-001
+PASS Inspector shows type for AIC-001
+PASS Inspector shows type for CIV-001
+PASS Traditional office has no core model
+PASS Inspecting a building advances the guide
+PASS WASD moves the player
+PASS Building collision blocks walking through walls
+PASS Nearby E interaction opens resident dialogue
+PASS Conversation stops its resident and player input
+PASS Conversation creates a typed event and committed resident state
+PASS Conversation appears in the event timeline
+PASS Dialogue hides exploration guide and reticle
+PASS Resident request preserves conversation provenance
+PASS A reported concern does not mutate facility operations
+PASS Closing dialogue restores exploration
+PASS Tab camera switch 1 completes
+PASS Camera switch preserves selection and avatar
+PASS Tab camera switch 2 completes
+PASS Camera switch preserves selection and avatar
+PASS Tab camera switch 3 completes
+PASS Camera switch preserves selection and avatar
+PASS Tab camera switch 4 completes
+PASS Camera switch preserves selection and avatar
+PASS Tab camera switch 5 completes
+PASS Camera switch preserves selection and avatar
+PASS Tab camera switch 6 completes
+PASS Camera switch preserves selection and avatar
+PASS Camera switches preserve authoritative state
+PASS First-visit checklist completes
+PASS Overhead raycast selects the correct building
+PASS City selection works at maximum overhead zoom distance
+PASS Tower interiors expose read-only inspection records
+PASS Overhead uses directory and selection cursor
+PASS Unauthorized actions cannot change state
+PASS Retrying an action is idempotent
+PASS Reusing an action ID with changed content is rejected
+PASS Invalid snapshot provenance fails without changing world
+PASS Outer city streets have walkable ground beyond the old boundary
+PASS Snapshot writes to user storage
+PASS Reset clears events and restores avatar
+PASS Save/load restores exact event records
+PASS Save/load restores avatar position
+PASS Save/load preserves a position in the expanded city
+PASS Save/load restores a regional building selection
+PASS Action retries remain idempotent after save/load
+PASS New actions continue with unique IDs after save/load
+PASS Unknown facility types fail validation
+PASS Independent test adapters load identical seeds
+PASS Same seed and action produce deterministic results
+PASS Reset clears the first-visit checklist
+PASS Clock speed is visible in the HUD
+PASS C opens the keyboard-accessible community panel
+PASS N advances to the next resident's daily transition
+PASS The rendered resident walks toward the committed break activity
+PASS The dialogue shows the created review ticket
+PASS Loading an active conversation reopens its UI without creating extra events
+PASS Sarah's response updates the open dialogue
+PASS The same staff response appears in the 3D resident state
+PASS Rejected requests have a clear visible explanation
+PASS The community panel displays ticket acknowledgement and the denial
+PASS Reset clears tickets, staff notifications and society events
+INTEGRATION: 328 checks, 0 failures

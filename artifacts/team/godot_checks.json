@@ -1,0 +1,191 @@
+[
+  {
+    "scene": "Integration",
+    "exit_code": 0,
+    "checks": 331,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "RemoteAdapterTests",
+    "exit_code": 0,
+    "checks": 23,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "BackendSceneTests",
+    "exit_code": 0,
+    "checks": 24,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "CompanyTests",
+    "exit_code": 0,
+    "checks": 159,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "CompanySceneTests",
+    "exit_code": 0,
+    "checks": 49,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "FacilityTests",
+    "exit_code": 0,
+    "checks": 60,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "FacilitySceneTests",
+    "exit_code": 0,
+    "checks": 20,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "ResearchTests",
+    "exit_code": 0,
+    "checks": 64,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "ResearchSceneTests",
+    "exit_code": 0,
+    "checks": 21,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "BuilderTests",
+    "exit_code": 0,
+    "checks": 69,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "BuilderSceneTests",
+    "exit_code": 0,
+    "checks": 30,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "SectorTests",
+    "exit_code": 0,
+    "checks": 57,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "SectorSceneTests",
+    "exit_code": 0,
+    "checks": 31,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "RegionalTests",
+    "exit_code": 0,
+    "checks": 49,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "RegionalSceneTests",
+    "exit_code": 0,
+    "checks": 28,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "RegionalStreamTests",
+    "exit_code": 0,
+    "checks": 32,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "RegionalStreamSceneTests",
+    "exit_code": 0,
+    "checks": 12,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "CityStreamingTests",
+    "exit_code": 0,
+    "checks": 39,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "RegionWorkerPreview",
+    "exit_code": 0,
+    "checks": 7,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "PopulationTests",
+    "exit_code": 0,
+    "checks": 58,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "PopulationSceneTests",
+    "exit_code": 0,
+    "checks": 39,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "CapacityTests",
+    "exit_code": 0,
+    "checks": 42,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "CapacitySceneTests",
+    "exit_code": 0,
+    "checks": 18,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "ResearcherTests",
+    "exit_code": 0,
+    "checks": 25,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "ResearcherSceneTests",
+    "exit_code": 0,
+    "checks": 13,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "TeamTests",
+    "exit_code": 0,
+    "checks": 24,
+    "failures": 0,
+    "script_errors": false
+  },
+  {
+    "scene": "TeamSceneTests",
+    "exit_code": 0,
+    "checks": 16,
+    "failures": 0,
+    "script_errors": false
+  }
+]

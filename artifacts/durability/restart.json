@@ -1,0 +1,30 @@
+{
+  "before": {
+    "schema_version": "1.0",
+    "authority_id": "6707f178-cd12-4ffa-be76-a2af27b6fead",
+    "generation": 0,
+    "world_revision": 20,
+    "recovered": false,
+    "durable": true,
+    "storage_version": 1,
+    "epoch": 0,
+    "commit_id": 8,
+    "current_events": 20,
+    "archived_events": 20
+  },
+  "after": {
+    "schema_version": "1.0",
+    "authority_id": "7e7d04b3-b7b3-4646-b21f-5750d90f2213",
+    "generation": 0,
+    "world_revision": 23,
+    "recovered": true,
+    "durable": true,
+    "storage_version": 1,
+    "epoch": 0,
+    "commit_id": 10,
+    "current_events": 23,
+    "archived_events": 23
+  },
+  "exact_snapshot_recovered": true,
+  "action_retry_matched": true
+}

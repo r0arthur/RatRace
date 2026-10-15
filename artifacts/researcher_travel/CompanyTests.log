@@ -1,0 +1,162 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Eight independent companies each employ seven distinct offline AI agents
+PASS AI employees have unique identities, employers, roles, personalities, models, colleague relationships and scoped security profiles
+PASS GPT Company accepts a scoped support workflow
+PASS GPT Company replays the same support permission decision
+PASS GPT Company accepts a scoped inference workflow
+PASS GPT Company replays the same inference permission decision
+PASS GPT Company accepts a scoped research workflow
+PASS GPT Company replays the same research permission decision
+PASS GPT Company accepts a scoped maintenance workflow
+PASS GPT Company replays the same maintenance permission decision
+PASS GPT Company accepts a scoped meeting workflow
+PASS GPT Company replays the same meeting permission decision
+PASS GPT Company accepts a scoped deployment workflow
+PASS GPT Company replays the same deployment permission decision
+PASS GPT Company accepts a scoped investigation workflow
+PASS GPT Company replays the same investigation permission decision
+PASS GPT Company supports internal colleague communication
+PASS Claude Company accepts a scoped support workflow
+PASS Claude Company replays the same support permission decision
+PASS Claude Company accepts a scoped inference workflow
+PASS Claude Company replays the same inference permission decision
+PASS Claude Company accepts a scoped research workflow
+PASS Claude Company replays the same research permission decision
+PASS Claude Company accepts a scoped maintenance workflow
+PASS Claude Company replays the same maintenance permission decision
+PASS Claude Company accepts a scoped meeting workflow
+PASS Claude Company replays the same meeting permission decision
+PASS Claude Company accepts a scoped deployment workflow
+PASS Claude Company replays the same deployment permission decision
+PASS Claude Company accepts a scoped investigation workflow
+PASS Claude Company replays the same investigation permission decision
+PASS Claude Company supports internal colleague communication
+PASS DeepSeek Company accepts a scoped support workflow
+PASS DeepSeek Company replays the same support permission decision
+PASS DeepSeek Company accepts a scoped inference workflow
+PASS DeepSeek Company replays the same inference permission decision
+PASS DeepSeek Company accepts a scoped research workflow
+PASS DeepSeek Company replays the same research permission decision
+PASS DeepSeek Company accepts a scoped maintenance workflow
+PASS DeepSeek Company replays the same maintenance permission decision
+PASS DeepSeek Company accepts a scoped meeting workflow
+PASS DeepSeek Company replays the same meeting permission decision
+PASS DeepSeek Company accepts a scoped deployment workflow
+PASS DeepSeek Company replays the same deployment permission decision
+PASS DeepSeek Company accepts a scoped investigation workflow
+PASS DeepSeek Company replays the same investigation permission decision
+PASS DeepSeek Company supports internal colleague communication
+PASS Gemini Company accepts a scoped support workflow
+PASS Gemini Company replays the same support permission decision
+PASS Gemini Company accepts a scoped inference workflow
+PASS Gemini Company replays the same inference permission decision
+PASS Gemini Company accepts a scoped research workflow
+PASS Gemini Company replays the same research permission decision
+PASS Gemini Company accepts a scoped maintenance workflow
+PASS Gemini Company replays the same maintenance permission decision
+PASS Gemini Company accepts a scoped meeting workflow
+PASS Gemini Company replays the same meeting permission decision
+PASS Gemini Company accepts a scoped deployment workflow
+PASS Gemini Company replays the same deployment permission decision
+PASS Gemini Company accepts a scoped investigation workflow
+PASS Gemini Company replays the same investigation permission decision
+PASS Gemini Company supports internal colleague communication
+PASS Qwen Company accepts a scoped support workflow
+PASS Qwen Company replays the same support permission decision
+PASS Qwen Company accepts a scoped inference workflow
+PASS Qwen Company replays the same inference permission decision
+PASS Qwen Company accepts a scoped research workflow
+PASS Qwen Company replays the same research permission decision
+PASS Qwen Company accepts a scoped maintenance workflow
+PASS Qwen Company replays the same maintenance permission decision
+PASS Qwen Company accepts a scoped meeting workflow
+PASS Qwen Company replays the same meeting permission decision
+PASS Qwen Company accepts a scoped deployment workflow
+PASS Qwen Company replays the same deployment permission decision
+PASS Qwen Company accepts a scoped investigation workflow
+PASS Qwen Company replays the same investigation permission decision
+PASS Qwen Company supports internal colleague communication
+PASS Mistral Company accepts a scoped support workflow
+PASS Mistral Company replays the same support permission decision
+PASS Mistral Company accepts a scoped inference workflow
+PASS Mistral Company replays the same inference permission decision
+PASS Mistral Company accepts a scoped research workflow
+PASS Mistral Company replays the same research permission decision
+PASS Mistral Company accepts a scoped maintenance workflow
+PASS Mistral Company replays the same maintenance permission decision
+PASS Mistral Company accepts a scoped meeting workflow
+PASS Mistral Company replays the same meeting permission decision
+PASS Mistral Company accepts a scoped deployment workflow
+PASS Mistral Company replays the same deployment permission decision
+PASS Mistral Company accepts a scoped investigation workflow
+PASS Mistral Company replays the same investigation permission decision
+PASS Mistral Company supports internal colleague communication
+PASS Llama Company accepts a scoped support workflow
+PASS Llama Company replays the same support permission decision
+PASS Llama Company accepts a scoped inference workflow
+PASS Llama Company replays the same inference permission decision
+PASS Llama Company accepts a scoped research workflow
+PASS Llama Company replays the same research permission decision
+PASS Llama Company accepts a scoped maintenance workflow
+PASS Llama Company replays the same maintenance permission decision
+PASS Llama Company accepts a scoped meeting workflow
+PASS Llama Company replays the same meeting permission decision
+PASS Llama Company accepts a scoped deployment workflow
+PASS Llama Company replays the same deployment permission decision
+PASS Llama Company accepts a scoped investigation workflow
+PASS Llama Company replays the same investigation permission decision
+PASS Llama Company supports internal colleague communication
+PASS Grok Company accepts a scoped support workflow
+PASS Grok Company replays the same support permission decision
+PASS Grok Company accepts a scoped inference workflow
+PASS Grok Company replays the same inference permission decision
+PASS Grok Company accepts a scoped research workflow
+PASS Grok Company replays the same research permission decision
+PASS Grok Company accepts a scoped maintenance workflow
+PASS Grok Company replays the same maintenance permission decision
+PASS Grok Company accepts a scoped meeting workflow
+PASS Grok Company replays the same meeting permission decision
+PASS Grok Company accepts a scoped deployment workflow
+PASS Grok Company replays the same deployment permission decision
+PASS Grok Company accepts a scoped investigation workflow
+PASS Grok Company replays the same investigation permission decision
+PASS Grok Company supports internal colleague communication
+PASS Claude Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS DeepSeek Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS Gemini Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS GPT Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS Grok Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS Llama Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS Mistral Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS Qwen Company completes support, API, research, maintenance, meeting, communication, deployment and investigation workflows
+PASS The complete offline company business trace is deterministic
+PASS AI company workflows preserve existing traditional and OT facility processes
+PASS Cross-company employee tool calls are denied without creating a task
+PASS Reception staff cannot deploy models
+PASS Task assignment requires a same-company manager
+PASS Managers can assign appropriate jobs to their own researchers
+PASS Internal communications cannot leak across employer boundaries
+PASS Conversation text is remembered but cannot grant tools or execute an unauthorized deployment
+PASS Company workflows, conversations and personal memories restore from a snapshot
+PASS An employee remembers the previous researcher visit independently of another employer's memories
+PASS Configurable model assignments preserve employee identity and personal memory
+PASS A synthetic service incident affects only its owning company
+PASS Degraded or unreviewed servers prevent deployment
+PASS Security and maintenance employees autonomously investigate and resolve the seeded incident
+PASS Company and employee schedules defer after-hours work
+PASS Forged saved employee permissions fail atomically
+PASS Copied personal memories cannot cross employer/identity boundaries on load
+PASS Ship boarding requires the departure dock or terminal
+PASS Ship starts a real in-transit state without moving the country immediately
+PASS Ship resumes its saved journey
+PASS Ship changes country only on a validated arrival event
+PASS Plane boarding requires the departure dock or terminal
+PASS Plane starts a real in-transit state without moving the country immediately
+PASS Plane resumes its saved journey
+PASS Plane changes country only on a validated arrival event
+PASS Helicopter boarding requires the departure dock or terminal
+PASS Helicopter starts a real in-transit state without moving the country immediately
+PASS Helicopter resumes its saved journey
+PASS Helicopter changes country only on a validated arrival event
+COMPANY_TESTS 159 checks, 0 failures

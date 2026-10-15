@@ -1,0 +1,6 @@
+PASS baseline: 416 causal events, validated dependencies, process projection and comparison metrics
+PASS backup_available: 474 causal events, validated dependencies, process projection and comparison metrics
+PASS backup_unavailable: 524 causal events, validated dependencies, process projection and comparison metrics
+PASS baseline vs working/failed backup has measured, bounded service consequences
+PASS active_snapshot includes synthetic incident, process and workflow evidence
+PASS maintenance_snapshot includes synthetic incident, process and workflow evidence

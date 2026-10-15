@@ -1,0 +1,27 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS actual two-player pose and world packets exist
+PASS first authenticated teammate receives a bounded baseline
+PASS two players have distinct server-assigned slots
+PASS actual viewer pose and view mode are confirmed
+PASS presence never mutates domain snapshots or event history
+PASS older full presence frames cannot roll back player positions
+PASS identical heartbeat baseline is safe
+PASS conflicting same-sequence positions hide avatars without domain changes
+PASS invalid coordinate pose fails atomically
+PASS invalid nan pose fails atomically
+PASS invalid bool pose fails atomically
+PASS invalid duplicate pose fails atomically
+PASS invalid role pose fails atomically
+PASS invalid self pose fails atomically
+PASS invalid session pose fails atomically
+PASS invalid digest pose fails atomically
+PASS invalid sequence pose fails atomically
+PASS invalid yaw pose fails atomically
+PASS foreign authority presence cannot replace the current team
+PASS departed teammate is removed by a full baseline
+PASS replaced session stops automatic takeover and removes peers
+PASS explicit rejoin permits a fresh authenticated connection
+PASS world generation change invalidates old team poses
+PASS world disconnect removes ghost avatars while retaining confirmed domain cache
+TEAM_TESTS 24 checks, 0 failures

@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "World seed",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "world_id",
+    "display_name",
+    "seed",
+    "sim_start_time",
+    "simulation_mode",
+    "districts",
+    "organizations",
+    "facilities",
+    "residents",
+    "dependencies"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "world_id": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "sim_start_time": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "simulation_mode": {
+      "enum": [
+        "offline",
+        "remote"
+      ]
+    },
+    "districts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "organizations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "sector"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "sector": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "facilities": {
+      "type": "array",
+      "items": {
+        "$ref": "facility.schema.json"
+      }
+    },
+    "residents": {
+      "type": "array",
+      "items": {
+        "$ref": "resident.schema.json"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from_facility_id",
+          "to_facility_id",
+          "service"
+        ],
+        "properties": {
+          "from_facility_id": {
+            "type": "string"
+          },
+          "to_facility_id": {
+            "type": "string"
+          },
+          "service": {
+            "type": "string"
+          },
+          "active": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "company_state": {
+      "type": "object"
+    },
+    "facility_state": {
+      "type": "object"
+    },
+    "research_state": {
+      "type": "object"
+    },
+    "builder_state": {
+      "type": "object"
+    },
+    "sector_state": {
+      "type": "object"
+    },
+    "regional_state": {
+      "type": "object"
+    },
+    "population_state": {
+      "type": "object"
+    }
+  }
+}

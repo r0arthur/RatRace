@@ -1,0 +1,35 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS actual backend regional stream fixture exists
+PASS scoped baseline synchronizes exactly one city
+PASS baseline reports actual normal services
+PASS baseline clears stale audit and owns initial cursor
+PASS incremental packet advances consecutive cursor
+PASS confirmed outage updates scoped services
+PASS delta carries only confirmed scoped support audit
+PASS delivery follows actual authoritative clock
+PASS delivered backup changes measured availability
+PASS unrelated region advances cursor without leaking its records
+PASS empty delta retains confirmed global revision
+PASS read-only cache has no simulation clock
+PASS country interest change requires a fresh baseline
+PASS in-flight prior-country packet is ignored
+PASS replacement baseline removes former country rows
+PASS replacement baseline excludes former country audit
+PASS world reset replaces projection and audit atomically
+PASS obsolete generation cannot overwrite reset
+PASS restarted connection accepts a full new-authority baseline
+PASS cursor gap freezes cache for reconnection
+PASS complete resync baseline restores readiness
+PASS invalid capacity is rejected atomically
+PASS invalid duplicate is rejected atomically
+PASS invalid incomplete is rejected atomically
+PASS invalid audit is rejected atomically
+PASS invalid cursor is rejected atomically
+PASS invalid controls is rejected atomically
+PASS invalid delta cannot partially change cache
+PASS regional helper also rejects non-loopback addresses
+PASS country selection resolves existing six-city interest
+PASS unknown interest cannot replace valid scope
+PASS regional baseline/delta handling never mutates live world
+REGIONAL_STREAM_TESTS 32 checks, 0 failures

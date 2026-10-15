@@ -1,0 +1,150 @@
+{
+	"after_twelve_round_trips": {
+		"geometry": {
+			"cache_bytes": 3983125,
+			"enabled": true,
+			"failed_regions": [],
+			"last_load_ms": 3.362,
+			"loaded_regions": [
+				"region-harbor-reach",
+				"region-district-zero",
+				"region-meridian-bay"
+			],
+			"loads": 22,
+			"max_load_ms": 13.787,
+			"pending_loads": 0,
+			"prepare_ms": 627.03,
+			"prepared": true,
+			"preparing": false,
+			"released_source_meshes": 18199,
+			"resident_detail_nodes": 845,
+			"total_detail_nodes": 2120,
+			"unloads": 31,
+			"wanted_regions": [
+				"region-district-zero",
+				"region-harbor-reach",
+				"region-meridian-bay"
+			]
+		},
+		"objects": 55600.0,
+		"resources": 243.0,
+		"static_memory_bytes": 331784487
+	},
+	"authoritative_state_unchanged": true,
+	"engine": "4.7.2-stable (official)",
+	"environment": "headless",
+	"nearby": {
+		"geometry": {
+			"cache_bytes": 3983125,
+			"enabled": true,
+			"failed_regions": [],
+			"last_load_ms": 3.668,
+			"loaded_regions": [
+				"region-harbor-reach",
+				"region-district-zero",
+				"region-meridian-bay"
+			],
+			"loads": 9,
+			"max_load_ms": 13.787,
+			"pending_loads": 0,
+			"prepare_ms": 627.03,
+			"prepared": true,
+			"preparing": false,
+			"released_source_meshes": 18199,
+			"resident_detail_nodes": 845,
+			"total_detail_nodes": 2120,
+			"unloads": 18,
+			"wanted_regions": [
+				"region-district-zero",
+				"region-harbor-reach",
+				"region-meridian-bay"
+			]
+		},
+		"objects": 55600.0,
+		"resources": 243.0,
+		"static_memory_bytes": 331778575
+	},
+	"notes": "Engine allocation and resource/node counts. Headless loads are staged on the main thread to avoid dummy-renderer allocator races; this is not graphical FPS or process RSS.",
+	"resident": {
+		"geometry": {
+			"cache_bytes": 3983125,
+			"enabled": false,
+			"failed_regions": [],
+			"last_load_ms": 3.668,
+			"loaded_regions": [
+				"region-harbor-reach",
+				"region-district-zero",
+				"region-meridian-bay",
+				"region-seabrook",
+				"region-eastport",
+				"region-northgate",
+				"region-san-francisco",
+				"region-mountain-view",
+				"region-menlo-park",
+				"region-memphis",
+				"region-hangzhou",
+				"region-paris"
+			],
+			"loads": 9,
+			"max_load_ms": 13.787,
+			"pending_loads": 0,
+			"prepare_ms": 627.03,
+			"prepared": true,
+			"preparing": false,
+			"released_source_meshes": 18199,
+			"resident_detail_nodes": 2120,
+			"total_detail_nodes": 2120,
+			"unloads": 9,
+			"wanted_regions": [
+				"region-harbor-reach",
+				"region-district-zero",
+				"region-meridian-bay",
+				"region-seabrook",
+				"region-eastport",
+				"region-northgate",
+				"region-san-francisco",
+				"region-mountain-view",
+				"region-menlo-park",
+				"region-memphis",
+				"region-hangzhou",
+				"region-paris"
+			]
+		},
+		"objects": 58774.0,
+		"resources": 243.0,
+		"static_memory_bytes": 353076983
+	},
+	"round_trip_cycles": 12,
+	"round_trip_total_ms": 54.003,
+	"warmed": {
+		"geometry": {
+			"cache_bytes": 3983125,
+			"enabled": true,
+			"failed_regions": [],
+			"last_load_ms": 4.915,
+			"loaded_regions": [
+				"region-harbor-reach",
+				"region-district-zero",
+				"region-meridian-bay"
+			],
+			"loads": 10,
+			"max_load_ms": 13.787,
+			"pending_loads": 0,
+			"prepare_ms": 627.03,
+			"prepared": true,
+			"preparing": false,
+			"released_source_meshes": 18199,
+			"resident_detail_nodes": 845,
+			"total_detail_nodes": 2120,
+			"unloads": 19,
+			"wanted_regions": [
+				"region-district-zero",
+				"region-harbor-reach",
+				"region-meridian-bay"
+			]
+		},
+		"objects": 55600.0,
+		"resources": 243.0,
+		"static_memory_bytes": 331781135
+	}
+}

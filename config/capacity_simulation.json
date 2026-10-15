@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "model_id": "capacity-buffer-queue-v1",
+  "scenario_id": "REGION-CAPACITY-01",
+  "units": "illustrative_service_units",
+  "source_capacity_pct": 40,
+  "recovery_pct_per_minute": 20,
+  "buffer_capacity_units": 400,
+  "buffer_refill_units_per_minute": 80,
+  "care_demand_units_per_minute": 100,
+  "office_demand_units_per_minute": 100,
+  "office_service_units_per_minute": 150,
+  "queue_limit_units": 800,
+  "horizon_minutes": 24,
+  "assumptions": [
+    "Fixed illustrative units, without calibration to physical equipment or real organizations.",
+    "Integer one-minute updates preserve stock and queue balances.",
+    "Support uses existing country-owned teams and only declared redundancy.",
+    "Source recovery starts consumer ramp-up; closure also requires full buffer and empty queues."
+  ]
+}

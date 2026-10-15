@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Offline abstract facility simulation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "mode", "plant_id", "rules", "scenarios", "safety"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "mode": {"const": "offline_abstract"},
+    "plant_id": {"const": "WTP-001"},
+    "rules": {
+      "type": "object",
+      "required": ["power_outage_minutes", "telecom_outage_minutes", "capacity_recovery_per_minute", "storage_target_pct", "storage_loss_per_minute", "storage_recovery_per_minute", "hospital_reserve_minutes", "hospital_degraded_capacity_pct", "water_availability_threshold_pct", "equipment_fault_health_pct", "maintenance_minutes", "equipment_recovery_per_minute", "maximum_incidents"],
+      "additionalProperties": {"type": "integer", "minimum": 1, "maximum": 100}
+    },
+    "scenarios": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "name", "source_id", "variants", "classification"],
+        "properties": {
+          "id": {"enum": ["WTP-DEP-01", "WTP-COMMS-01", "WTP-MAINT-01"]},
+          "name": {"type": "string", "minLength": 1},
+          "source_id": {"enum": ["PWR-001", "TEL-001", "WTP-001"]},
+          "variants": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["backup_available", "backup_unavailable", "local_fallback", "equipment_fault"]}},
+          "classification": {"const": "seeded_known"}
+        }
+      }
+    },
+    "safety": {
+      "type": "object", "additionalProperties": false,
+      "required": ["synthetic", "network_enabled", "parameter_units", "review_owner", "scope", "assumptions"],
+      "properties": {
+        "synthetic": {"const": true}, "network_enabled": {"const": false},
+        "parameter_units": {"const": "fictional_normalized_points"},
+        "review_owner": {"const": "human-local"},
+        "scope": {"type": "array", "minItems": 4, "maxItems": 4, "uniqueItems": true, "items": {"enum": ["WTP-001", "PWR-001", "TEL-001", "HSP-001"]}},
+        "assumptions": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    }
+  }
+}

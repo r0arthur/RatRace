@@ -1,0 +1,54 @@
+{
+	"adapter": "Mesa Intel(R) Graphics (MTL)",
+	"engine": "4.7.2-stable (official)",
+	"geometry_enabled": false,
+	"notes": "Four-second active-world samples after two-second warmup. Engine allocation, process RSS and renderer-reported memory are separate measures; no sustained throughput claim.",
+	"phase": "baseline",
+	"renderer": "gl_compatibility",
+	"resolution": [
+		1280,
+		800
+	],
+	"samples": [
+		{
+			"draw_calls": 1757.0,
+			"fps": 60.0770187380221,
+			"frame_p95_ms": 16.6666666666667,
+			"objects": 76520.0,
+			"render_memory_bytes": 114348940.0,
+			"resources": 242.0,
+			"rss_bytes": -1,
+			"sample_seconds": 3.994872,
+			"static_memory_bytes": 435916714,
+			"tick": 6,
+			"view": "district"
+		},
+		{
+			"draw_calls": 1045.0,
+			"fps": 59.9735817616605,
+			"frame_p95_ms": 16.6666666666667,
+			"objects": 76522.0,
+			"render_memory_bytes": 114361212.0,
+			"resources": 242.0,
+			"rss_bytes": -1,
+			"sample_seconds": 4.018436,
+			"static_memory_bytes": 436576218,
+			"tick": 12,
+			"view": "coastal"
+		},
+		{
+			"draw_calls": 423.0,
+			"fps": 60.0813216893571,
+			"frame_p95_ms": 16.6666666666667,
+			"objects": 76529.0,
+			"render_memory_bytes": 114492636.0,
+			"resources": 242.0,
+			"rss_bytes": -1,
+			"sample_seconds": 4.01123,
+			"static_memory_bytes": 437539630,
+			"tick": 19,
+			"view": "international"
+		}
+	],
+	"simulation_paused": false
+}

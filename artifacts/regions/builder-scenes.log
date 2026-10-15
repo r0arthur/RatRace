@@ -1,0 +1,36 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1244 batches
+PASS District Zero / North far west has a clear reserved building footprint
+PASS District Zero / North west has a clear reserved building footprint
+PASS District Zero / North east has a clear reserved building footprint
+PASS District Zero / North outer has a clear reserved building footprint
+PASS scrolling menu keeps builder access and settings within the viewport
+PASS G opens the builder from the walkable world
+PASS builder form fits the configured viewport
+PASS bank example is editable in the form
+PASS draft review distinguishes core services from employee brains
+PASS draft validation creates no scenery or domain state
+PASS confirmed placement creates a building
+PASS building sign preserves the conventional bank classification
+PASS created bank has a furnished walkable staff interior
+PASS bank doorway and all four workstations have floors and capsule clearance
+PASS AI staff receive bodies and the correct workplace
+PASS walking to new staff and pressing E opens ordinary conversation
+PASS new staff create a scoped synthetic review ticket
+PASS bank conversation cannot change plant or bank process state
+PASS new reviewer participates in existing society responses
+PASS overhead selection identifies the created bank: builder-community-bank
+PASS overhead inspector agrees with the bank sign
+PASS placed building and configured links are reachable from overhead controls
+PASS UI export contains the repeatable conventional-bank fixture
+PASS same-world import cannot duplicate staff bodies
+PASS reset removes authored scenery, staff and destinations
+PASS scene save/load reconstructs the bank and its workflow
+PASS pending remote placement creates neither a local entity nor a body
+PASS backend confirmation creates the shared bank once
+PASS disconnected builder cannot mutate the cached world
+PASS confirmed cached configuration remains exportable while disconnected
+BUILDER_SCENE_TESTS 30 checks, 0 failures

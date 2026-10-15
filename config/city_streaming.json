@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "presentation_only": true,
+  "headless_opt_in": true,
+  "camera_load_distance": 240,
+  "camera_unload_distance": 330,
+  "player_load_distance": 210,
+  "player_unload_distance": 300,
+  "overview_height": 650,
+  "refresh_seconds": 0.25,
+  "max_detail_regions": 6,
+  "max_pending_loads": 2,
+  "cache_version": 1,
+  "preserve_collision_and_identity": true
+}

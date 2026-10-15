@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "team_id": "team-district-zero",
+  "team_name": "RatRace Research Team",
+  "max_members": 8,
+  "send_interval_seconds": 0.1,
+  "heartbeat_seconds": 1.0,
+  "expiry_seconds": 15.0,
+  "minimum_interval_seconds": 0.05,
+  "queue_capacity": 4,
+  "position_min": [-700, -6, -1650],
+  "position_max": [3000, 220, 190],
+  "spawns": [[0, 0.2, 23], [-3, 0.2, 23], [3, 0.2, 23], [-6, 0.2, 23], [6, 0.2, 23], [-9, 0.2, 23], [9, 0.2, 23], [0, 0.2, 27]]
+}

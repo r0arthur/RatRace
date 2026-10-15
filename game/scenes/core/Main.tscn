@@ -1,0 +1,161 @@
+[gd_scene load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/main.gd" id="main"]
+[ext_resource type="PackedScene" path="res://scenes/world/RatRace.tscn" id="district"]
+[ext_resource type="PackedScene" path="res://scenes/player/ResearchPlayer.tscn" id="player"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/ResidentView.tscn" id="resident"]
+[ext_resource type="PackedScene" path="res://scenes/cameras/ModeCamera.tscn" id="camera"]
+[ext_resource type="PackedScene" path="res://scenes/ui/HUD.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/world/CoastalRegion.tscn" id="region"]
+[ext_resource type="PackedScene" path="res://scenes/world/Countryside.tscn" id="country"]
+[ext_resource type="PackedScene" path="res://scenes/world/RegionalActivities.tscn" id="activity"]
+[ext_resource type="PackedScene" path="res://scenes/world/CommunityServices.tscn" id="services"]
+[ext_resource type="PackedScene" path="res://scenes/world/OTSectors.tscn" id="ot"]
+[ext_resource type="PackedScene" path="res://scenes/world/SurveillanceNetwork.tscn" id="surveillance"]
+[ext_resource type="PackedScene" path="res://scenes/world/AutomotivePlants.tscn" id="auto_plants"]
+[ext_resource type="PackedScene" path="res://scenes/world/AutomationSystems.tscn" id="automation"]
+[ext_resource type="PackedScene" path="res://scenes/world/RegionalDevelopments.tscn" id="developments"]
+[ext_resource type="PackedScene" path="res://scenes/world/WorldVisualBatcher.tscn" id="batcher"]
+[ext_resource type="Script" path="res://scripts/world/interior_activities.gd" id="interiors"]
+[ext_resource type="Script" path="res://scripts/companies/international_world.gd" id="international"]
+[ext_resource type="Script" path="res://scripts/companies/travel_controller.gd" id="travel"]
+[ext_resource type="PackedScene" path="res://scenes/facilities/FacilityNetwork.tscn" id="facility_network"]
+[ext_resource type="Script" path="res://scripts/builder/builder_world.gd" id="builder_world"]
+
+[ext_resource type="Script" path="res://scripts/sectors/sector_map.gd" id="sector_map"]
+
+[ext_resource type="Script" path="res://scripts/regions/region_streaming.gd" id="streaming"]
+
+[ext_resource type="Script" path="res://scripts/regions/regional_map.gd" id="regional_map"]
+[ext_resource type="Script" path="res://scripts/regions/city_geometry_streaming.gd" id="city_geometry_streaming"]
+[ext_resource type="Script" path="res://scripts/player/team_world.gd" id="team_world"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial_city"]
+sky_top_color = Color(0.22, 0.42, 0.6, 1)
+sky_horizon_color = Color(0.76, 0.82, 0.82, 1)
+ground_bottom_color = Color(0.3, 0.38, 0.42, 1)
+ground_horizon_color = Color(0.76, 0.82, 0.82, 1)
+sun_angle_max = 8.0
+
+[sub_resource type="Sky" id="Sky_city"]
+sky_material = SubResource("SkyMaterial_city")
+
+[sub_resource type="Environment" id="Environment_day"]
+background_mode = 2
+sky = SubResource("Sky_city")
+ambient_light_source = 3
+ambient_light_color = Color(0.89, 0.92, 0.94, 1)
+ambient_light_energy = 0.32
+tonemap_mode = 0
+
+[node name="Main" type="Node3D"]
+script = ExtResource("main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_day")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -30, 0)
+light_color = Color(1, 0.92, 0.8, 1)
+light_energy = 0.72
+shadow_enabled = true
+directional_shadow_max_distance = 150.0
+
+[node name="RatRace" parent="." instance=ExtResource("district")]
+[node name="CoastalRegion" parent="." instance=ExtResource("region")]
+[node name="Countryside" parent="." instance=ExtResource("country")]
+[node name="RegionalActivities" parent="." instance=ExtResource("activity")]
+[node name="CommunityServices" parent="." instance=ExtResource("services")]
+[node name="OTSectors" parent="." instance=ExtResource("ot")]
+[node name="AutomotivePlants" parent="." instance=ExtResource("auto_plants")]
+[node name="AutomationSystems" parent="." instance=ExtResource("automation")]
+[node name="RegionalDevelopments" parent="." instance=ExtResource("developments")]
+[node name="InternationalWorld" type="Node3D" parent="."]
+script = ExtResource("international")
+[node name="FacilityNetwork" parent="." instance=ExtResource("facility_network")]
+[node name="RegionalMap" type="Node3D" parent="."]
+script = ExtResource("regional_map")
+[node name="SectorMap" type="Node3D" parent="."]
+script = ExtResource("sector_map")
+[node name="SurveillanceNetwork" parent="." instance=ExtResource("surveillance")]
+[node name="InteriorActivities" type="Node3D" parent="."]
+script = ExtResource("interiors")
+[node name="BuilderWorld" type="Node3D" parent="."]
+script = ExtResource("builder_world")
+[node name="WorldVisualBatcher" parent="." instance=ExtResource("batcher")]
+[node name="CityGeometryStreaming" type="Node3D" parent="."]
+script = ExtResource("city_geometry_streaming")
+[node name="RegionStreaming" type="Node" parent="."]
+script = ExtResource("streaming")
+[node name="Researcher" parent="." instance=ExtResource("player")]
+position = Vector3(0, 0.2, 23)
+[node name="TeamWorld" type="Node3D" parent="."]
+script = ExtResource("team_world")
+[node name="TravelController" type="Node3D" parent="."]
+script = ExtResource("travel")
+[node name="Residents" type="Node3D" parent="."]
+[node name="Daniel" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(-10, 0.2, 14)
+entity_id = "r-daniel"
+route = PackedVector3Array(-10, 0, 14, -7, 0, 14, -7, 0, 20, -10, 0, 20)
+break_point = Vector3(-10, 0, 24)
+off_duty_point = Vector3(-7, 0, 26)
+commute_route = PackedVector3Array(-10, 0, 24, -7, 0, 24, -7, 0, 14, -10, 0, 14)
+[node name="Sarah" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(-23, 0.2, 15)
+entity_id = "r-sarah"
+coat_color = Color(0.38, 0.56, 0.8, 1)
+route = PackedVector3Array(-23, 0, 15, -16, 0, 15, -16, 0, 18, -23, 0, 18)
+break_point = Vector3(-23, 0, 22)
+off_duty_point = Vector3(-16, 0, 24)
+commute_route = PackedVector3Array(-23, 0, 24, -16, 0, 24, -16, 0, 15, -23, 0, 15)
+[node name="Ama" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(-13, 0.2, 21)
+entity_id = "r-ama"
+coat_color = Color(0.83, 0.53, 0.34, 1)
+route = PackedVector3Array(-13, 0, 21, -7, 0, 21, -7, 0, 26, -13, 0, 26)
+break_point = Vector3(-13, 0, 27)
+off_duty_point = Vector3(-7, 0, 29)
+commute_route = PackedVector3Array(-13, 0, 27, -7, 0, 27, -7, 0, 21, -13, 0, 21)
+[node name="Maya" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(12, 0.2, 15)
+entity_id = "r-maya"
+coat_color = Color(0.65, 0.58, 0.9, 1)
+route = PackedVector3Array(12, 0, 15, 21, 0, 15, 21, 0, 20, 12, 0, 20)
+break_point = Vector3(12, 0, 25)
+off_duty_point = Vector3(21, 0, 26)
+commute_route = PackedVector3Array(12, 0, 25, 21, 0, 25, 21, 0, 15, 12, 0, 15)
+[node name="Abena" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(-4, 0.2, -10)
+entity_id = "r-abena"
+coat_color = Color(0.82, 0.71, 0.4, 1)
+route = PackedVector3Array(-4, 0, -10, 4, 0, -10, 4, 0, -9, -4, 0, -9)
+break_point = Vector3(-4, 0, -8)
+off_duty_point = Vector3(4, 0, -8)
+commute_route = PackedVector3Array(-4, 0, -8, 4, 0, -8, 4, 0, -10, -4, 0, -10)
+
+[node name="Michael" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(-26, 0.2, 20)
+entity_id = "r-michael"
+route = PackedVector3Array(-26, 0, 20, -19, 0, 20, -19, 0, 22, -26, 0, 22)
+break_point = Vector3(-26, 0, 25)
+off_duty_point = Vector3(-19, 0, 27)
+commute_route = PackedVector3Array(-26, 0, 25, -19, 0, 25, -19, 0, 20, -26, 0, 20)
+
+[node name="Owen" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(24, 0.2, 17)
+entity_id = "r-owen"
+route = PackedVector3Array(24, 0, 17, 29, 0, 17, 29, 0, 21, 24, 0, 21)
+break_point = Vector3(24, 0, 25)
+off_duty_point = Vector3(29, 0, 27)
+commute_route = PackedVector3Array(24, 0, 25, 29, 0, 25, 29, 0, 17, 24, 0, 17)
+
+[node name="Jamal" parent="Residents" instance=ExtResource("resident")]
+position = Vector3(16, 0.2, 36)
+entity_id = "r-jamal"
+route = PackedVector3Array(16, 0, 36, 20, 0, 36, 20, 0, 38, 16, 0, 38)
+break_point = Vector3(16, 0, 44)
+off_duty_point = Vector3(20, 0, 46)
+commute_route = PackedVector3Array(16, 0, 44, 20, 0, 44, 20, 0, 36, 16, 0, 36)
+[node name="ModeCamera" parent="." instance=ExtResource("camera")]
+[node name="HUD" parent="." instance=ExtResource("hud")]

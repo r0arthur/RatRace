@@ -1,0 +1,65 @@
+{
+	"adapter": "Mesa Intel(R) Graphics (MTL)",
+	"engine": "4.7.2-stable (official)",
+	"notes": "Three-second active-world samples; not sustained profiling.",
+	"phase": "baseline_current",
+	"renderer": "gl_compatibility",
+	"resolution": [
+		1280,
+		800
+	],
+	"samples": [
+		{
+			"draw_calls": 1884.0,
+			"fps": 6.43484980361118,
+			"frame_p95_ms": 141.666666666667,
+			"sample_seconds": 3.574287,
+			"static_memory_bytes": 447360727,
+			"streaming": {
+				"enabled": false,
+				"nearby_actors": 555,
+				"suspended_actors": 0,
+				"total_actors": 555,
+				"updates": 10
+			},
+			"tick": 4,
+			"view": "district",
+			"visible_objects": 2549.0
+		},
+		{
+			"draw_calls": 1449.0,
+			"fps": 9.75604679780528,
+			"frame_p95_ms": 134.763222222222,
+			"sample_seconds": 3.075016,
+			"static_memory_bytes": 447981311,
+			"streaming": {
+				"enabled": false,
+				"nearby_actors": 555,
+				"suspended_actors": 0,
+				"total_actors": 555,
+				"updates": 20
+			},
+			"tick": 9,
+			"view": "coastal",
+			"visible_objects": 1933.0
+		},
+		{
+			"draw_calls": 429.0,
+			"fps": 9.47296825355726,
+			"frame_p95_ms": 121.442,
+			"sample_seconds": 3.166906,
+			"static_memory_bytes": 448651175,
+			"streaming": {
+				"enabled": false,
+				"nearby_actors": 555,
+				"suspended_actors": 0,
+				"total_actors": 555,
+				"updates": 29
+			},
+			"tick": 14,
+			"view": "international",
+			"visible_objects": 1196.0
+		}
+	],
+	"simulation_paused": false
+}

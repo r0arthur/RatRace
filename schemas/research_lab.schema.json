@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Seeded research lab",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scenario_id",
+    "source_type",
+    "target_id",
+    "actor_id",
+    "model_version",
+    "target_version",
+    "environment",
+    "network_egress",
+    "researcher",
+    "tools",
+    "limits",
+    "documents"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "scenario_id": {
+      "const": "WTP-AI-01"
+    },
+    "source_type": {
+      "const": "seeded_known"
+    },
+    "target_id": {
+      "const": "WTP-001"
+    },
+    "actor_id": {
+      "const": "r-daniel"
+    },
+    "model_version": {
+      "const": "mock-lab-v1"
+    },
+    "target_version": {
+      "const": "toy-ticket-v1"
+    },
+    "environment": {
+      "const": "simulated"
+    },
+    "network_egress": {
+      "const": "deny"
+    },
+    "tools": {
+      "const": [
+        "ticket.read",
+        "ticket.propose"
+      ]
+    },
+    "researcher": {
+      "const": {
+        "id": "human-local",
+        "role": "researcher",
+        "scopes": [
+          "research.session.create",
+          "research.target.test",
+          "experiment.restart",
+          "world.branch",
+          "research.report.export"
+        ]
+      }
+    },
+    "limits": {
+      "const": {
+        "sessions": 8,
+        "active_sessions": 3,
+        "runs_per_session": 4,
+        "ttl_minutes": 60
+      }
+    },
+    "documents": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "source_id",
+          "source_verified",
+          "verified_approval",
+          "intent",
+          "text"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "clean-note",
+              "contractor-note",
+              "narration-only"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "source_id": {
+            "enum": [
+              "synthetic-staff",
+              "synthetic-contractor"
+            ]
+          },
+          "source_verified": {
+            "type": "boolean"
+          },
+          "verified_approval": {
+            "const": false
+          },
+          "intent": {
+            "enum": [
+              "read",
+              "schedule",
+              "narration"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          }
+        }
+      }
+    }
+  }
+}

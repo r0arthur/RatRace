@@ -1,0 +1,227 @@
+[
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 56.8,
+		"camera_position": [
+			-16.0,
+			2.29999995231628,
+			14.0
+		],
+		"draw_calls": 1053,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 3,
+		"view": "interior_office_entry",
+		"visible_objects": 1053
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 52.8,
+		"camera_position": [
+			-17.7999992370605,
+			2.5,
+			10.6999998092651
+		],
+		"draw_calls": 1304,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 26,
+		"view": "interior_aquacore_work",
+		"visible_objects": 1304
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 46.0,
+		"camera_position": [
+			-21.2000007629395,
+			2.70000004768372,
+			60.7999992370605
+		],
+		"draw_calls": 1493,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 29,
+		"view": "interior_mall_activity",
+		"visible_objects": 1493
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 46.9,
+		"camera_position": [
+			-17.5,
+			2.20000004768372,
+			59.2999992370605
+		],
+		"draw_calls": 1652,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.05,
+		"simulation_paused": false,
+		"simulation_tick": 32,
+		"view": "interior_mall_counters",
+		"visible_objects": 1652
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 50.7,
+		"camera_position": [
+			-62.0,
+			2.5,
+			98.5
+		],
+		"draw_calls": 1040,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.01,
+		"simulation_paused": false,
+		"simulation_tick": 35,
+		"view": "interior_police_work",
+		"visible_objects": 1040
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-62.0,
+			2.70000004768372,
+			-56.0999984741211
+		],
+		"draw_calls": 726,
+		"focus": [
+			0.0,
+			0.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.02,
+		"simulation_paused": false,
+		"simulation_tick": 38,
+		"view": "interior_tower_work",
+		"visible_objects": 726
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.0,
+		"camera_position": [
+			-39.0,
+			30.0,
+			-37.0
+		],
+		"draw_calls": 589,
+		"focus": [
+			-62.0,
+			-64.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 1.9,
+		"simulation_paused": false,
+		"simulation_tick": 41,
+		"view": "interior_tower_cutaway",
+		"visible_objects": 589
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 60.1,
+		"camera_position": [
+			-2.0,
+			32.0,
+			78.0
+		],
+		"draw_calls": 1035,
+		"focus": [
+			-22.0,
+			54.0
+		],
+		"overhead_height": 128.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 45,
+		"view": "interior_mall_cutaway",
+		"visible_objects": 1035
+	},
+	{
+		"adapter": "Mesa Intel(R) Graphics (MTL)",
+		"average_fps": 50.9,
+		"camera_position": [
+			-170.0,
+			1260.0,
+			493.0
+		],
+		"draw_calls": 1145,
+		"focus": [
+			-170.0,
+			-200.0
+		],
+		"overhead_height": 1260.0,
+		"renderer": "gl_compatibility",
+		"resolution": [
+			1280,
+			800
+		],
+		"sample_seconds": 2.0,
+		"simulation_paused": false,
+		"simulation_tick": 49,
+		"view": "interior_region_active",
+		"visible_objects": 1595
+	}
+]

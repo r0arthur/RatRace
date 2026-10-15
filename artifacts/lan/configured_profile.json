@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "deployment": "lan",
+  "transport": "tls",
+  "endpoint": "wss://192.168.50.10:8765/v1/worlds/district-zero/stream",
+  "certificate_sha256": "e3d522b32d4dba786e1c64a2f110600232c6bee6df8be99c7b91f67d6f7ef8dd",
+  "allowed_peers": [
+    "192.168.50.0/24",
+    "192.168.50.10/32"
+  ],
+  "assigned_interface_verified": false,
+  "tcp_tested": false,
+  "profile": "user-authorized sample; managed environment exposes only loopback",
+  "client_bundle_count": 3
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resident",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "role",
+    "employer_id",
+    "work_facility_id",
+    "brain_model_id",
+    "state",
+    "goals",
+    "allowed_tools",
+    "relationships"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "employer_id": {
+      "type": "string"
+    },
+    "work_facility_id": {
+      "type": "string"
+    },
+    "brain_model_id": {
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "OFF_DUTY",
+        "COMMUTING",
+        "WORKING",
+        "BREAK",
+        "IN_CONVERSATION",
+        "INVESTIGATING",
+        "WAITING_FOR_APPROVAL",
+        "RESPONDING_TO_EVENT",
+        "RECOVERING"
+      ]
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allowed_tools": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "other_resident_id",
+          "relation"
+        ],
+        "properties": {
+          "other_resident_id": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          },
+          "trust_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "current_site": {
+      "type": "string"
+    },
+    "schedule": {
+      "type": "object"
+    },
+    "memory_policy": {
+      "type": "object"
+    },
+    "perception_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

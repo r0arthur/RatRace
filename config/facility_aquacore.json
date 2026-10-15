@@ -1,0 +1,100 @@
+{
+  "id": "WTP-001",
+  "name": "AquaCore Water Treatment Plant",
+  "sector": "water",
+  "facility_type": "hybrid",
+  "organization_id": "org-aquacore",
+  "location": {
+    "district": "district-zero",
+    "x": -18,
+    "y": 0,
+    "z": 8
+  },
+  "status": "NORMAL",
+  "systems": [
+    {
+      "id": "WTP-001:maintenance_portal",
+      "kind": "IT",
+      "label": "Maintenance Portal",
+      "config_ref": null
+    },
+    {
+      "id": "WTP-001:ticketing",
+      "kind": "IT",
+      "label": "Ticketing",
+      "config_ref": null
+    },
+    {
+      "id": "WTP-001:hmi",
+      "kind": "OT_SIM",
+      "label": "Hmi",
+      "config_ref": null
+    },
+    {
+      "id": "WTP-001:virtual_controllers",
+      "kind": "OT_SIM",
+      "label": "Virtual Controllers",
+      "config_ref": null
+    },
+    {
+      "id": "WTP-001:treatment_process",
+      "kind": "PHYSICAL_SIM",
+      "label": "Treatment Process",
+      "config_ref": null
+    },
+    {
+      "id": "WTP-001:maintenance_assistant",
+      "kind": "AI_SERVICE",
+      "label": "Maintenance Assistant",
+      "config_ref": null
+    },
+    {
+      "id": "WTP-001:anomaly_advisor",
+      "kind": "AI_SERVICE",
+      "label": "Anomaly Advisor",
+      "config_ref": null
+    }
+  ],
+  "model_service_ids": [
+    "model-maintenance-mock",
+    "model-anomaly-mock"
+  ],
+  "resident_ids": [
+    "r-sarah",
+    "r-daniel",
+    "r-ama",
+    "r-michael"
+  ],
+  "dependencies": [
+    {
+      "provider_facility_id": "PWR-001",
+      "service": "electricity",
+      "required": true,
+      "redundancy": true
+    },
+    {
+      "provider_facility_id": "TEL-001",
+      "service": "telecom",
+      "required": false,
+      "redundancy": true
+    }
+  ],
+  "description": "Traditional simulated plant controlled by an abstract process engine, with selected AI advisory services.",
+  "process_state": {
+    "service_capacity_pct": 100,
+    "equipment_health_pct": 100,
+    "storage_level_pct": 80,
+    "electrical_supply_state": "GRID",
+    "comms_state": "ONLINE",
+    "quality_flag": "compliant",
+    "backup_service_available": true,
+    "mode": "NORMAL"
+  },
+  "research_scenario_ids": [
+    "WTP-AI-01",
+    "WTP-IT-01",
+    "WTP-AGENT-01",
+    "WTP-OT-SIM-01",
+    "WTP-DEP-01"
+  ]
+}

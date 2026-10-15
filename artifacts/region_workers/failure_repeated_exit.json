@@ -1,0 +1,52 @@
+{
+  "failure": "repeated_exit",
+  "snapshot_unchanged": true,
+  "central_snapshot_unchanged": true,
+  "commit_id_before": 3,
+  "commit_id_after": 3,
+  "subscriber_queue_empty": true,
+  "status": {
+    "schema_version": "1.0",
+    "authority_id": "af0329a3-3b15-4f80-be03-0d3980ec5b09",
+    "generation": 0,
+    "world_revision": 10,
+    "sim_time": 540,
+    "available": false,
+    "mode": "country_processes",
+    "transport": "private_stdio",
+    "failed": true,
+    "committed_ticks": 0,
+    "aborted_ticks": 1,
+    "last_tick_ms": 985.66,
+    "workers": [
+      {
+        "country_id": "country-coastal",
+        "region_count": 5,
+        "ready": true,
+        "restarts": 1,
+        "completed_jobs": 0
+      },
+      {
+        "country_id": "country-us",
+        "region_count": 4,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 0
+      },
+      {
+        "country_id": "country-china",
+        "region_count": 1,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 0
+      },
+      {
+        "country_id": "country-france",
+        "region_count": 1,
+        "ready": true,
+        "restarts": 0,
+        "completed_jobs": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=RatRace
+Comment=Explore the RatRace prototype
+Exec=bash /home/deloitte-pentest/Documents/gervin/ratrace/ai_security_civilization/scripts/launch.sh play
+Icon=applications-games
+Terminal=false
+Categories=Game;

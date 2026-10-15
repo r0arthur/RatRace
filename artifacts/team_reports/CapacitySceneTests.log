@@ -1,0 +1,24 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS K exposes the fixed capacity-pressure scenario
+PASS confirmed start exposes the initial buffer observation
+PASS selected city exposes actual office backlog and model label
+PASS care stock and balance evidence are visible
+PASS chart uses bounded confirmed history
+PASS history hover inspects a minute without changing authority
+PASS capacity UI leaves core process state unchanged
+PASS capacity history fits the regional scroll layout
+PASS closed process retains its measured recovery history
+PASS comparison presents quantitative support outcomes
+PASS actual backend capacity packets exist
+PASS read-only regional stream accepts actual capacity history
+PASS invalid buffer history freezes the cache atomically
+PASS invalid queue history freezes the cache atomically
+PASS invalid scope history freezes the cache atomically
+PASS invalid history history freezes the cache atomically
+PASS backend panel can use the confirmed full-world capacity cache
+PASS disconnected capacity recovery remains read-only
+CAPACITY_SCENE_TESTS 18 checks, 0 failures

@@ -1,0 +1,88 @@
+{
+	"engine": "4.7.2-stable (official)",
+	"environment": "headless",
+	"horizon_minutes": 32,
+	"maximum_classroom": {
+		"authored_facilities": 4,
+		"authored_staff": 16,
+		"private_compare_and_replay_ms": 411.629,
+		"replays_matched": true,
+		"scenario_id": "GRID-01",
+		"service_nodes": 10
+	},
+	"notes": "Wall timings include comparison and replay; static engine memory is not process RSS or graphical FPS. Repeated readings follow report release.",
+	"renderer": "gl_compatibility",
+	"repeated_compare_static_memory_bytes": [
+		45008556,
+		45008636,
+		45008636,
+		45008660,
+		45008708
+	],
+	"results": [
+		{
+			"private_compare_and_replay_ms": 289.821,
+			"scenario_id": "GRID-01",
+			"static_memory_after_bytes": 45386172,
+			"static_memory_before_bytes": 40875104,
+			"variants": [
+				{
+					"benchmark": {
+						"logical_steps": 32,
+						"new_event_count": 416,
+						"simulation_ms": 40.524
+					},
+					"variant": "baseline"
+				},
+				{
+					"benchmark": {
+						"logical_steps": 32,
+						"new_event_count": 503,
+						"simulation_ms": 38.967
+					},
+					"variant": "defense_enabled"
+				},
+				{
+					"benchmark": {
+						"logical_steps": 32,
+						"new_event_count": 601,
+						"simulation_ms": 49.885
+					},
+					"variant": "defense_disabled"
+				}
+			]
+		},
+		{
+			"private_compare_and_replay_ms": 339.544,
+			"scenario_id": "COMMS-01",
+			"static_memory_after_bytes": 45106488,
+			"static_memory_before_bytes": 45386976,
+			"variants": [
+				{
+					"benchmark": {
+						"logical_steps": 32,
+						"new_event_count": 416,
+						"simulation_ms": 62.597
+					},
+					"variant": "baseline"
+				},
+				{
+					"benchmark": {
+						"logical_steps": 32,
+						"new_event_count": 499,
+						"simulation_ms": 71.472
+					},
+					"variant": "defense_enabled"
+				},
+				{
+					"benchmark": {
+						"logical_steps": 32,
+						"new_event_count": 524,
+						"simulation_ms": 40.963
+					},
+					"variant": "defense_disabled"
+				}
+			]
+		}
+	]
+}

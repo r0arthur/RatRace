@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "mode": "deterministic_offline",
+  "limits": {
+    "people": 24,
+    "memory_per_person": 8,
+    "requests": 128,
+    "break_minutes": 3,
+    "break_cooldown_minutes": 30,
+    "checkin_delay_minutes": 2,
+    "checkin_cooldown_minutes": 15
+  },
+  "people": [
+    {
+      "id": "interior-tower--222--24-staff-0",
+      "name": "Mira Vale",
+      "region_id": "region-harbor-reach",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--222--24",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower--222--64-staff-0",
+      "location": {
+        "x": -222,
+        "y": 0,
+        "z": -24
+      }
+    },
+    {
+      "id": "interior-tower--222--64-staff-0",
+      "name": "Jonah Reed",
+      "region_id": "region-harbor-reach",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--222--64",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower--222--24-staff-0",
+      "location": {
+        "x": -222,
+        "y": 0,
+        "z": -64
+      }
+    },
+    {
+      "id": "interior-tower--100--24-staff-0",
+      "name": "Nia Moss",
+      "region_id": "region-district-zero",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--100--24",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower--100--64-staff-0",
+      "location": {
+        "x": -100,
+        "y": 0,
+        "z": -24
+      }
+    },
+    {
+      "id": "interior-tower--100--64-staff-0",
+      "name": "Theo Lane",
+      "region_id": "region-district-zero",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--100--64",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower--100--24-staff-0",
+      "location": {
+        "x": -100,
+        "y": 0,
+        "z": -64
+      }
+    },
+    {
+      "id": "interior-tower-222--24-staff-0",
+      "name": "Iris Bell",
+      "region_id": "region-meridian-bay",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower-222--24",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-222--64-staff-0",
+      "location": {
+        "x": 222,
+        "y": 0,
+        "z": -24
+      }
+    },
+    {
+      "id": "interior-tower-222--64-staff-0",
+      "name": "Amir Stone",
+      "region_id": "region-meridian-bay",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower-222--64",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-222--24-staff-0",
+      "location": {
+        "x": 222,
+        "y": 0,
+        "z": -64
+      }
+    },
+    {
+      "id": "interior-tower--506--24-staff-0",
+      "name": "Leah Brook",
+      "region_id": "region-seabrook",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--506--24",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower--506--64-staff-0",
+      "location": {
+        "x": -506,
+        "y": 0,
+        "z": -24
+      }
+    },
+    {
+      "id": "interior-tower--506--64-staff-0",
+      "name": "Owen Ash",
+      "region_id": "region-seabrook",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--506--64",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower--506--24-staff-0",
+      "location": {
+        "x": -506,
+        "y": 0,
+        "z": -64
+      }
+    },
+    {
+      "id": "interior-tower-506--24-staff-0",
+      "name": "Ada Wells",
+      "region_id": "region-eastport",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower-506--24",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-506--64-staff-0",
+      "location": {
+        "x": 506,
+        "y": 0,
+        "z": -24
+      }
+    },
+    {
+      "id": "interior-tower-506--64-staff-0",
+      "name": "Noah Finch",
+      "region_id": "region-eastport",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower-506--64",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-506--24-staff-0",
+      "location": {
+        "x": 506,
+        "y": 0,
+        "z": -64
+      }
+    },
+    {
+      "id": "interior-tower--22--552-staff-0",
+      "name": "Sana Lake",
+      "region_id": "region-northgate",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--22--552",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower--22--592-staff-0",
+      "location": {
+        "x": -22,
+        "y": 0,
+        "z": -552
+      }
+    },
+    {
+      "id": "interior-tower--22--592-staff-0",
+      "name": "Eli Rowe",
+      "region_id": "region-northgate",
+      "country_id": "country-coastal",
+      "room_id": "interior-tower--22--592",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower--22--552-staff-0",
+      "location": {
+        "x": -22,
+        "y": 0,
+        "z": -592
+      }
+    },
+    {
+      "id": "interior-tower-1257--375-staff-0",
+      "name": "Maya Chen",
+      "region_id": "region-san-francisco",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1257--375",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-1320--375-staff-0",
+      "location": {
+        "x": 1257,
+        "y": 0,
+        "z": -375
+      }
+    },
+    {
+      "id": "interior-tower-1320--375-staff-0",
+      "name": "Leo Park",
+      "region_id": "region-san-francisco",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1320--375",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-1257--375-staff-0",
+      "location": {
+        "x": 1320,
+        "y": 0,
+        "z": -375
+      }
+    },
+    {
+      "id": "interior-tower-1437--375-staff-0",
+      "name": "Zara Cole",
+      "region_id": "region-mountain-view",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1437--375",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-1500--375-staff-0",
+      "location": {
+        "x": 1437,
+        "y": 0,
+        "z": -375
+      }
+    },
+    {
+      "id": "interior-tower-1500--375-staff-0",
+      "name": "Hugo Vale",
+      "region_id": "region-mountain-view",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1500--375",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-1437--375-staff-0",
+      "location": {
+        "x": 1500,
+        "y": 0,
+        "z": -375
+      }
+    },
+    {
+      "id": "interior-tower-1617--375-staff-0",
+      "name": "Asha Green",
+      "region_id": "region-menlo-park",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1617--375",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-1680--375-staff-0",
+      "location": {
+        "x": 1617,
+        "y": 0,
+        "z": -375
+      }
+    },
+    {
+      "id": "interior-tower-1680--375-staff-0",
+      "name": "Finn Ross",
+      "region_id": "region-menlo-park",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1680--375",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-1617--375-staff-0",
+      "location": {
+        "x": 1680,
+        "y": 0,
+        "z": -375
+      }
+    },
+    {
+      "id": "interior-tower-1437--145-staff-0",
+      "name": "Lina West",
+      "region_id": "region-memphis",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1437--145",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-1500--145-staff-0",
+      "location": {
+        "x": 1437,
+        "y": 0,
+        "z": -145
+      }
+    },
+    {
+      "id": "interior-tower-1500--145-staff-0",
+      "name": "Arun Hill",
+      "region_id": "region-memphis",
+      "country_id": "country-us",
+      "room_id": "interior-tower-1500--145",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-1437--145-staff-0",
+      "location": {
+        "x": 1500,
+        "y": 0,
+        "z": -145
+      }
+    },
+    {
+      "id": "interior-tower-2537--295-staff-0",
+      "name": "Mei Rowan",
+      "region_id": "region-hangzhou",
+      "country_id": "country-china",
+      "room_id": "interior-tower-2537--295",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-2600--295-staff-0",
+      "location": {
+        "x": 2537,
+        "y": 0,
+        "z": -295
+      }
+    },
+    {
+      "id": "interior-tower-2600--295-staff-0",
+      "name": "Kai Spring",
+      "region_id": "region-hangzhou",
+      "country_id": "country-china",
+      "room_id": "interior-tower-2600--295",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-2537--295-staff-0",
+      "location": {
+        "x": 2600,
+        "y": 0,
+        "z": -295
+      }
+    },
+    {
+      "id": "interior-tower-1437--1415-staff-0",
+      "name": "Camille Dawn",
+      "region_id": "region-paris",
+      "country_id": "country-france",
+      "room_id": "interior-tower-1437--1415",
+      "role": "Community coordinator",
+      "service": "administration",
+      "personality": "careful",
+      "shift_start": 540,
+      "shift_end": 1020,
+      "lunch_start": 750,
+      "peer_id": "interior-tower-1500--1415-staff-0",
+      "location": {
+        "x": 1437,
+        "y": 0,
+        "z": -1415
+      }
+    },
+    {
+      "id": "interior-tower-1500--1415-staff-0",
+      "name": "Luc Martin",
+      "region_id": "region-paris",
+      "country_id": "country-france",
+      "room_id": "interior-tower-1500--1415",
+      "role": "Service clerk",
+      "service": "business",
+      "personality": "sociable",
+      "shift_start": 550,
+      "shift_end": 1030,
+      "lunch_start": 765,
+      "peer_id": "interior-tower-1437--1415-staff-0",
+      "location": {
+        "x": 1500,
+        "y": 0,
+        "z": -1415
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS cache seed loads
+PASS remote cache cannot advance simulation
+PASS disconnected mutations are denied
+PASS non-loopback backend rejected
+PASS userinfo cannot disguise an external backend
+PASS real backend wire fixture exists
+PASS real backend snapshot is accepted
+PASS revision matches backend
+PASS clock matches backend
+PASS committed events match backend
+PASS service tickets match backend
+PASS company identities are preserved
+PASS traditional facility remains conventional
+PASS loaded cache also cannot advance
+PASS invalid snapshot does not change cached world
+PASS invalid state disconnects and becomes read-only
+PASS reconnect resynchronizes
+PASS old generation cannot roll back a resynchronized cache
+PASS cursor gap freezes cached state and reconnects
+PASS new authority can reset a higher revision
+PASS direct cache restore is denied
+PASS offline authority can be selected explicitly
+PASS offline adapter still simulates
+REMOTE_ADAPTER_TESTS 23 checks, 0 failures
