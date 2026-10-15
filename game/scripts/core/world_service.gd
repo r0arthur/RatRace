@@ -17,6 +17,7 @@ signal facilities_changed
 signal action_completed(result: Dictionary)
 signal authority_changed
 signal team_changed
+signal chat_changed
 
 const Adapter = preload("res://scripts/core/local_world_adapter.gd")
 const Remote = preload("res://scripts/core/remote_world_adapter.gd")
@@ -246,6 +247,7 @@ func use_backend() -> bool:
 	remote.completed.connect(_remote_completed)
 	remote.region_feed.changed.connect(func() -> void: regions_changed.emit())
 	remote.team_feed.changed.connect(func() -> void: team_changed.emit())
+	remote.chat_feed.changed.connect(func() -> void: chat_changed.emit())
 	remote.connection_changed.connect(func(value: String) -> void:
 		connection_status = value
 		if not remote.connected: paused = true

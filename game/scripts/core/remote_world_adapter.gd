@@ -9,6 +9,7 @@ const MAX_PACKET := 16777216
 const RegionFeed = preload("res://scripts/regions/regional_stream.gd")
 var region_feed := RegionFeed.new()
 var team_feed := TeamPresence.new()
+var chat_feed := TeamChat.new()
 var socket := WebSocketPeer.new()
 var connected := false
 var status := "Backend connecting / read-only"
@@ -41,6 +42,7 @@ func open(url: String, token: String = "", certificate_path: String = "", finger
 	_headers.clear()
 	if not token.is_empty(): _headers.append("Authorization: Bearer " + token)
 	team_feed.configure(url, _headers, _tls_options)
+	chat_feed.configure(url, _headers, _tls_options)
 	_connect()
 	region_feed.select_country("country-coastal")
 	region_feed.open(url, token, certificate_path, fingerprint)
@@ -64,6 +66,7 @@ func _set_status(value: String) -> void:
 
 func close() -> void:
 	team_feed.close()
+	chat_feed.close()
 	region_feed.close()
 	_url = ""
 	_headers.clear()
@@ -75,6 +78,7 @@ func close() -> void:
 
 func poll(delta: float) -> void:
 	team_feed.poll(delta, connected and researcher_session.mode == "shared")
+	chat_feed.poll(delta, connected and researcher_session.mode == "shared")
 	region_feed.poll(delta)
 	if _url.is_empty(): return
 	socket.poll()
@@ -107,6 +111,7 @@ func poll(delta: float) -> void:
 
 func _disconnect(reason: String) -> void:
 	team_feed.suspend()
+	chat_feed.suspend()
 	connected = false
 	socket.close()
 	_set_status(reason)
@@ -171,6 +176,7 @@ func _handle(packet: Dictionary) -> void:
 		researcher_session = profile.duplicate(true)
 		collaboration = shared.duplicate(true)
 		team_feed.set_world(authority_id, generation, researcher_session)
+		chat_feed.set_world(authority_id, generation, researcher_session)
 		_backoff = 1.0
 		_set_status("Backend connected" if profile.mode == "local" else "Backend / %s / %s%s" % [profile.display_name, profile.role, " / read-only" if profile.role == "viewer" else ""])
 		received.emit(saved, changed or bool(packet.get("reset", false)), before)

@@ -1,0 +1,39 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS authenticated LAN ASGI two-client evidence exists
+PASS private WSS endpoint accepts the explicitly trusted certificate
+PASS TLS verifies the certificate and endpoint without bypass or name override
+PASS private endpoint accepted: 10.1.2.3
+PASS private endpoint accepted: 172.16.0.2
+PASS private endpoint accepted: 172.31.255.254
+PASS private endpoint accepted: 192.168.1.2
+PASS unsafe or ambiguous host refused: 8.8.8.8
+PASS unsafe or ambiguous host refused: 0.0.0.0
+PASS unsafe or ambiguous host refused: 127.0.0.1
+PASS unsafe or ambiguous host refused: 169.254.1.1
+PASS unsafe or ambiguous host refused: 172.32.1.2
+PASS unsafe or ambiguous host refused: 100.64.0.1
+PASS unsafe or ambiguous host refused: 192.0.2.1
+PASS unsafe or ambiguous host refused: 192.168.01.2
+PASS unsafe or ambiguous host refused: team.local
+PASS unsafe or ambiguous host refused: user@192.168.50.10
+PASS ambiguous endpoint fails closed
+PASS ambiguous endpoint fails closed
+PASS ambiguous endpoint fails closed
+PASS ambiguous endpoint fails closed
+PASS ambiguous endpoint fails closed
+PASS ambiguous endpoint fails closed
+PASS ambiguous endpoint fails closed
+PASS LAN cannot fall back to anonymous local authority
+PASS changed certificate fingerprint is refused
+PASS missing trust material is refused
+PASS existing loopback default remains available
+PASS team channel cannot use WSS without verified TLS options
+PASS team channel rejects unsafe TLS options
+PASS team stream retains verified transport on reconnect
+PASS closing the team clears credentials and transport
+PASS LAN viewer receives confirmed shared world with read-only domain permissions
+PASS LAN team baseline shows two identities without world mutation
+PASS invalid reconnect closes the prior session and hides stale teammates
+PASS failed connection preserves confirmed cache without granting authority
+LAN: 36 checks, 0 failures

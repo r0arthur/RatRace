@@ -138,3 +138,12 @@ Next recommended task:
 - Accept genuine v9 singleton charters and the retained v8 population input without rewriting prior events/actions. Require version 10 owned runtime on new saves.
 - Enforce eight historical owners and 64 new shared departures with explicit refusals. Preserve all offline travel tests and local/country-worker parity.
 - Independently reconstruct recorded booking state and show a labeled native graphical recording. Keep live two-machine LAN/Docker acceptance limits explicit.
+
+## Milestone 20 — Bounded team communication
+
+- Demonstrate matching confirmed histories for authenticated viewer/operator clients. Bind sender identity to authentication; reject sender, role and team injection without changing world state, evidence or durable receipts.
+- Treat markup, URLs and commands as literal selectable text. Provide keyboard send, character limits, explicit retention and confirmation/rejection feedback. Do not optimistically add unconfirmed messages.
+- Bound history, message characters, UTF-8 frames, rate, identities, retry caches, queues and outstanding sends. Full history baselines must remain consistent after coalescing; maximum Unicode messages must fit the client buffer.
+- Fence authority, world generation and session. Verify duplicate-identity replacement, idle expiry, reconnect history, no disconnected send queue, and no automatic pending-message replay.
+- Clear chat on reset, restore, restart and identity changes; preserve offline play and save version 10. Test actual reset/restore routes and unchanged viewer mutation permissions.
+- Reuse existing private LAN/TLS/Host/Origin/peer policies. Record in-process verification honestly; do not claim live TCP or graphical acceptance without a successful run.

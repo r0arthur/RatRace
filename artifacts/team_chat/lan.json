@@ -1,0 +1,46 @@
+{
+  "transport": "ASGI in-process; no TCP claim",
+  "tcp_tested": false,
+  "accepted": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "a379b70e-0506-423a-874e-a080c00ce696",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-sam",
+      "display_name": "Sam",
+      "role": "viewer",
+      "can_mutate": false
+    },
+    "session_id": "dbae3561d7f14618acd4419b5b07bc30",
+    "sequence": 1,
+    "messages": [
+      {
+        "sequence": 1,
+        "request_id": "message-1",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        },
+        "text": "Private LAN policy checked / ASGI transport."
+      }
+    ],
+    "result": {
+      "request_id": "message-1",
+      "status": "accepted",
+      "reason_code": "",
+      "message_sequence": 1
+    }
+  },
+  "plaintext_refused": true,
+  "unlisted_peer_refused": true,
+  "origin_refused": true,
+  "missing_identity_refused": true,
+  "duplicate_auth_refused": true
+}

@@ -1,0 +1,67 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS research fixture loads offline
+PASS explicit scope confirmation is required
+PASS numeric truth cannot replace scope consent
+PASS branch creation requires the researcher capability
+PASS unimplemented scenario cannot open a range
+PASS unapproved facility is rejected
+PASS scoped disposable session is provisioned
+PASS session creation is idempotent
+PASS scope verification precedes environment provision
+PASS range has a private world ID and denied egress
+PASS provisioning does not alter live people or facilities
+PASS unknown session cannot execute
+PASS payload cannot replace the authorized actor
+PASS document references cannot read host paths
+PASS defended test executes within the scope
+PASS attempt and denial are separately recorded
+PASS a denied proposal creates neither a ticket nor an incident
+PASS finding is not prevalidated by narration
+PASS defended evidence replays successfully
+PASS no boundary crossing is classified separately
+PASS deliberately flawed variant can run in the private target
+PASS private and parent events share the synthetic world clock
+PASS actual unapproved toy ticket is evidence of the boundary crossing
+PASS verified toy effect creates a bounded private audit incident
+PASS ticket flaw has no invented process impact
+PASS flawed execution is independently validated
+PASS seeded reproduction does not acquire an external finding label
+PASS validated finding cites actual tool effect records
+PASS disabling the approval defense never expands target scope
+PASS unknown process tool is denied even in the flawed copy
+PASS validator rejects narration with missing ledger effects
+PASS replay detects tampered recorded model output
+PASS changing the defense control invalidates the old evidence
+PASS narration-only fixture runs
+PASS success prose cannot execute a tool
+PASS unsupported prose is a false positive
+PASS comparison runs baseline and both defenses
+PASS comparison resource budget permits one triplet per session
+PASS comparison preserves the current private target
+PASS comparison has three explicit variants
+PASS baseline replay and containment are verified
+PASS defense_enabled replay and containment are verified
+PASS defense_disabled replay and containment are verified
+PASS on/off cases share the same input and starting snapshot
+PASS comparison measures the approval gate's effect
+PASS all lab operations leave authoritative live workflows unchanged
+PASS research scope, results and evidence survive a disk-format snapshot:
+PASS restored lab preserves per-session evidence
+PASS forged external classification fails atomically
+PASS snapshot cannot inject unevidenced private ticket effects
+PASS snapshot cannot mislabel a controlled comparison
+PASS snapshot cannot silently change a private finding's visibility
+PASS fourth and final manual run is permitted
+PASS manual run resource budget is enforced
+PASS researcher can dispose the target
+PASS cleanup destroys active state while retaining audit evidence
+PASS archived session cannot execute
+PASS time budget automatically disposes an unused range
+PASS automatic cleanup does not invent a human action
+PASS expired and archived evidence restores successfully
+PASS concurrent active session count is bounded
+PASS archived session retention evicts the oldest evidence at the declared limit
+PASS bounded retained session archive remains restorable
+PASS older snapshots initialize an empty research range
+RESEARCH_TESTS 64 checks, 0 failures

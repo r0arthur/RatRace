@@ -241,6 +241,7 @@ def test_launcher_dispatches_advertised_shared_team_and_lan_commands(tmp_path):
     environment = dict(os.environ, GODOT_BIN=str(executable), PATH=str(fake) + ":" + os.environ["PATH"])
     routes = {"shared-setup": "setup", "backend-shared": "backend", "remote-shared": "researcher-sam",
               "test-team": "TeamTests.tscn", "test-team-scenes": "TeamSceneTests.tscn", "preview-team": "TeamPreview.tscn",
+              "test-team-chat": "TeamChatTests.tscn", "test-team-chat-scenes": "TeamChatSceneTests.tscn", "preview-team-chat": "TeamChatPreview.tscn",
               "test-researchers": "ResearcherTests.tscn", "test-researcher-scenes": "ResearcherSceneTests.tscn", "preview-researchers": "ResearcherPreview.tscn",
               "lan-setup": "setup", "lan-check": "check", "backend-lan": "host", "remote-lan": "client", "test-lan": "LanTests.tscn", "preview-lan": "LanPreview.tscn"}
     for name, expected in routes.items():

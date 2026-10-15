@@ -1,0 +1,4507 @@
+{
+  "viewer_world": {
+    "kind": "snapshot",
+    "reset": true,
+    "schema_version": "1.0",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "snapshot": {
+      "action_counter": 0,
+      "actions": {},
+      "clock_remainder": 0.0,
+      "events": [],
+      "paused": false,
+      "results": {},
+      "revision": 0,
+      "save_version": 10,
+      "sim_time": 540,
+      "simulation_speed": 1,
+      "society": {
+        "conversations": {},
+        "pending": [],
+        "residents": {
+          "r-abena": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-alex": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-ama": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-daniel": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-esi": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-jamal": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "OFF_DUTY",
+            "ticket_id": ""
+          },
+          "r-kwesi": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-lina": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-maya": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-michael": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-owen": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          },
+          "r-sarah": {
+            "observations": [],
+            "responding_until": 0,
+            "routine_state": "WORKING",
+            "ticket_id": ""
+          }
+        },
+        "tickets": {}
+      },
+      "tick": 0,
+      "world": {
+        "builder_state": {
+          "created_event_ids": {},
+          "entries": {}
+        },
+        "company_state": {
+          "communications": [],
+          "companies": {
+            "company-claude": {
+              "branding": {
+                "exterior_style": "copper_courtyard",
+                "primary": "bb8b65",
+                "secondary": "d6dfdb",
+                "wordmark": "CLAUDE"
+              },
+              "city_id": "city-san-francisco",
+              "community": "Claude Research Quarter",
+              "country_id": "country-us",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-claude-manager",
+                "company-claude-reception",
+                "company-claude-support",
+                "company-claude-research",
+                "company-claude-engineer",
+                "company-claude-security",
+                "company-claude-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-claude",
+              "last_meeting_day": -1,
+              "location": [
+                1362.0,
+                0.0,
+                -320.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-claude",
+              "name": "Claude Company",
+              "organization_id": "org-claude",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-deepseek": {
+              "branding": {
+                "exterior_style": "twin_bridge",
+                "primary": "4d8ecd",
+                "secondary": "d6dfdb",
+                "wordmark": "DEEPSEEK"
+              },
+              "city_id": "city-hangzhou",
+              "community": "DeepSeek Research Quarter",
+              "country_id": "country-china",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-deepseek-manager",
+                "company-deepseek-reception",
+                "company-deepseek-support",
+                "company-deepseek-research",
+                "company-deepseek-engineer",
+                "company-deepseek-security",
+                "company-deepseek-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-deepseek",
+              "last_meeting_day": -1,
+              "location": [
+                2552.0,
+                0.0,
+                -240.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-deepseek",
+              "name": "DeepSeek Company",
+              "organization_id": "org-deepseek",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-gemini": {
+              "branding": {
+                "exterior_style": "spectrum_spire",
+                "primary": "6fa5ce",
+                "secondary": "d6dfdb",
+                "wordmark": "GEMINI"
+              },
+              "city_id": "city-mountain-view",
+              "community": "Gemini Research Quarter",
+              "country_id": "country-us",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-gemini-manager",
+                "company-gemini-reception",
+                "company-gemini-support",
+                "company-gemini-research",
+                "company-gemini-engineer",
+                "company-gemini-security",
+                "company-gemini-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-gemini",
+              "last_meeting_day": -1,
+              "location": [
+                1500.0,
+                0.0,
+                -320.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-gemini",
+              "name": "Gemini Company",
+              "organization_id": "org-gemini",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-gpt": {
+              "branding": {
+                "exterior_style": "stepped_glass",
+                "primary": "4ba99b",
+                "secondary": "d6dfdb",
+                "wordmark": "GPT"
+              },
+              "city_id": "city-san-francisco",
+              "community": "GPT Research Quarter",
+              "country_id": "country-us",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-gpt-manager",
+                "company-gpt-reception",
+                "company-gpt-support",
+                "company-gpt-research",
+                "company-gpt-engineer",
+                "company-gpt-security",
+                "company-gpt-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-gpt",
+              "last_meeting_day": -1,
+              "location": [
+                1278.0,
+                0.0,
+                -320.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-gpt",
+              "name": "GPT Company",
+              "organization_id": "org-gpt",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-grok": {
+              "branding": {
+                "exterior_style": "steel_cross",
+                "primary": "788795",
+                "secondary": "d6dfdb",
+                "wordmark": "GROK"
+              },
+              "city_id": "city-memphis",
+              "community": "Grok Research Quarter",
+              "country_id": "country-us",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-grok-manager",
+                "company-grok-reception",
+                "company-grok-support",
+                "company-grok-research",
+                "company-grok-engineer",
+                "company-grok-security",
+                "company-grok-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-grok",
+              "last_meeting_day": -1,
+              "location": [
+                1500.0,
+                0.0,
+                -90.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-grok",
+              "name": "Grok Company",
+              "organization_id": "org-grok",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-llama": {
+              "branding": {
+                "exterior_style": "rounded_garden",
+                "primary": "69a79a",
+                "secondary": "d6dfdb",
+                "wordmark": "LLAMA"
+              },
+              "city_id": "city-menlo-park",
+              "community": "Llama Research Quarter",
+              "country_id": "country-us",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-llama-manager",
+                "company-llama-reception",
+                "company-llama-support",
+                "company-llama-research",
+                "company-llama-engineer",
+                "company-llama-security",
+                "company-llama-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-llama",
+              "last_meeting_day": -1,
+              "location": [
+                1680.0,
+                0.0,
+                -320.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-llama",
+              "name": "Llama Company",
+              "organization_id": "org-llama",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-mistral": {
+              "branding": {
+                "exterior_style": "brick_pixel",
+                "primary": "de9457",
+                "secondary": "d6dfdb",
+                "wordmark": "MISTRAL"
+              },
+              "city_id": "city-paris",
+              "community": "Mistral Research Quarter",
+              "country_id": "country-france",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-mistral-manager",
+                "company-mistral-reception",
+                "company-mistral-support",
+                "company-mistral-research",
+                "company-mistral-engineer",
+                "company-mistral-security",
+                "company-mistral-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-mistral",
+              "last_meeting_day": -1,
+              "location": [
+                1500.0,
+                0.0,
+                -1360.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-mistral",
+              "name": "Mistral Company",
+              "organization_id": "org-mistral",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            },
+            "company-qwen": {
+              "branding": {
+                "exterior_style": "terraced_canopy",
+                "primary": "8e78bd",
+                "secondary": "d6dfdb",
+                "wordmark": "QWEN"
+              },
+              "city_id": "city-hangzhou",
+              "community": "Qwen Research Quarter",
+              "country_id": "country-china",
+              "deployment_revision": 1,
+              "deployment_status": "DEPLOYED",
+              "employee_ids": [
+                "company-qwen-manager",
+                "company-qwen-reception",
+                "company-qwen-support",
+                "company-qwen-research",
+                "company-qwen-engineer",
+                "company-qwen-security",
+                "company-qwen-maintenance"
+              ],
+              "facility_type": "ai_native",
+              "id": "company-qwen",
+              "last_meeting_day": -1,
+              "location": [
+                2648.0,
+                0.0,
+                -240.0
+              ],
+              "metrics": {
+                "deployment": 0,
+                "inference": 0,
+                "investigation": 0,
+                "maintenance": 0,
+                "meeting": 0,
+                "message": 0,
+                "research": 0,
+                "support": 0
+              },
+              "model_profile_id": "profile-qwen",
+              "name": "Qwen Company",
+              "organization_id": "org-qwen",
+              "schedule": {
+                "close": "17:00",
+                "meeting": "10:00",
+                "open": "09:00"
+              },
+              "sector": "AI model services",
+              "security_status": "GREEN",
+              "server_health": "HEALTHY",
+              "simulation_label": "Fictional company exhibit; offline synthetic business.",
+              "status": "OPERATING"
+            }
+          },
+          "conversations": {},
+          "country_id": "country-coastal",
+          "employees": {
+            "company-claude-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Theo Hart",
+              "personality": "analytical and concise; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-claude-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Felix Shore",
+              "personality": "calm and resourceful; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-claude-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Camille Arden",
+              "personality": "thoughtful and organized; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-claude-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Elena Park",
+              "personality": "welcoming and patient; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-claude-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Sofia Lane",
+              "personality": "curious and meticulous; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-claude-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Mira Wells",
+              "personality": "careful and evidence-driven; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-claude-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-claude",
+              "company_id": "company-claude",
+              "completed_tasks": 0,
+              "employer_id": "org-claude",
+              "home_site": "San Francisco Research Community",
+              "id": "company-claude-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Noah Mercer",
+              "personality": "practical and encouraging; values careful documentation",
+              "relationships": [
+                {
+                  "other_employee_id": "company-claude-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-claude-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-claude",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-deepseek-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Luo Jun",
+              "personality": "analytical and concise; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-deepseek-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Tang Wei",
+              "personality": "calm and resourceful; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-deepseek-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Lin Yue",
+              "personality": "thoughtful and organized; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-deepseek-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Chen Rui",
+              "personality": "welcoming and patient; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-deepseek-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "He Min",
+              "personality": "curious and meticulous; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-deepseek-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Shen Yu",
+              "personality": "careful and evidence-driven; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-deepseek-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-deepseek",
+              "company_id": "company-deepseek",
+              "completed_tasks": 0,
+              "employer_id": "org-deepseek",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-deepseek-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Zhou An",
+              "personality": "practical and encouraging; likes practical experiments",
+              "relationships": [
+                {
+                  "other_employee_id": "company-deepseek-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-deepseek-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-deepseek",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-gemini-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Nadia Ross",
+              "personality": "analytical and concise; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-gemini-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Esme Taylor",
+              "personality": "calm and resourceful; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-gemini-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Iris Coleman",
+              "personality": "thoughtful and organized; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-gemini-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Arun Shah",
+              "personality": "welcoming and patient; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-gemini-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Milo Torres",
+              "personality": "curious and meticulous; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-gemini-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Omar Finch",
+              "personality": "careful and evidence-driven; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-gemini-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gemini",
+              "company_id": "company-gemini",
+              "completed_tasks": 0,
+              "employer_id": "org-gemini",
+              "home_site": "Mountain View Research Community",
+              "id": "company-gemini-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Leah Bennett",
+              "personality": "practical and encouraging; enjoys explaining ideas",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gemini-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gemini-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-gemini",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-gpt-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Casey Brooks",
+              "personality": "analytical and concise; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-gpt-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Riley Stone",
+              "personality": "calm and resourceful; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-gpt-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Avery Quinn",
+              "personality": "thoughtful and organized; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-gpt-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Morgan Reed",
+              "personality": "welcoming and patient; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-gpt-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Rowan Ellis",
+              "personality": "curious and meticulous; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-gpt-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Jordan Blake",
+              "personality": "careful and evidence-driven; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-gpt-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-gpt",
+              "company_id": "company-gpt",
+              "completed_tasks": 0,
+              "employer_id": "org-gpt",
+              "home_site": "San Francisco Research Community",
+              "id": "company-gpt-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Harper Vale",
+              "personality": "practical and encouraging; enjoys mentoring colleagues",
+              "relationships": [
+                {
+                  "other_employee_id": "company-gpt-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-gpt-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-gpt",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-grok-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Sam Keller",
+              "personality": "analytical and concise; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-grok-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Reese Nolan",
+              "personality": "calm and resourceful; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-grok-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Alex Sterling",
+              "personality": "thoughtful and organized; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-grok-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Niko Grey",
+              "personality": "welcoming and patient; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-grok-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Drew Mason",
+              "personality": "curious and meticulous; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-grok-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Blair West",
+              "personality": "careful and evidence-driven; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-grok-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-grok",
+              "company_id": "company-grok",
+              "completed_tasks": 0,
+              "employer_id": "org-grok",
+              "home_site": "Memphis Research Community",
+              "id": "company-grok-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Jules Carter",
+              "personality": "practical and encouraging; prefers clear evidence",
+              "relationships": [
+                {
+                  "other_employee_id": "company-grok-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-grok-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-grok",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-llama-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Ada Monroe",
+              "personality": "analytical and concise; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-llama-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Sage Bell",
+              "personality": "calm and resourceful; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-llama-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Zara Hayes",
+              "personality": "thoughtful and organized; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-llama-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Evan Cole",
+              "personality": "welcoming and patient; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-llama-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Leo Grant",
+              "personality": "curious and meticulous; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-llama-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Finn Porter",
+              "personality": "careful and evidence-driven; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-llama-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-llama",
+              "company_id": "company-llama",
+              "completed_tasks": 0,
+              "employer_id": "org-llama",
+              "home_site": "Menlo Park Research Community",
+              "id": "company-llama-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Talia Rivera",
+              "personality": "practical and encouraging; enjoys creative problem solving",
+              "relationships": [
+                {
+                  "other_employee_id": "company-llama-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-llama-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-llama",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-mistral-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Nora Dubois",
+              "personality": "analytical and concise; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-mistral-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Mael Bernard",
+              "personality": "calm and resourceful; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-mistral-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Amelie Moreau",
+              "personality": "thoughtful and organized; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-mistral-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Luc Martin",
+              "personality": "welcoming and patient; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-mistral-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Hugo Petit",
+              "personality": "curious and meticulous; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-mistral-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Remy Simon",
+              "personality": "careful and evidence-driven; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-mistral-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-mistral",
+              "company_id": "company-mistral",
+              "completed_tasks": 0,
+              "employer_id": "org-mistral",
+              "home_site": "Paris Research Community",
+              "id": "company-mistral-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Ines Laurent",
+              "personality": "practical and encouraging; likes focused teamwork",
+              "relationships": [
+                {
+                  "other_employee_id": "company-mistral-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-mistral-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-mistral",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            },
+            "company-qwen-engineer": {
+              "allowed_tools": [
+                "model.request",
+                "model.deploy",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-engineer",
+              "job_key": "engineer",
+              "memories": [],
+              "name": "Guo Kai",
+              "personality": "analytical and concise; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-security",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Processes synthetic API transactions and stages model deployments.",
+              "role": "Model service engineer",
+              "schedule": {
+                "break": "12:20",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 4.0,
+              "task_id": ""
+            },
+            "company-qwen-maintenance": {
+              "allowed_tools": [
+                "system.maintain",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-maintenance",
+              "job_key": "maintenance",
+              "memories": [],
+              "name": "Zhao Bo",
+              "personality": "calm and resourceful; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Maintains synthetic servers and restores service health.",
+              "role": "Systems maintenance technician",
+              "schedule": {
+                "break": "12:30",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 6.0,
+              "task_id": ""
+            },
+            "company-qwen-manager": {
+              "allowed_tools": [
+                "task.assign",
+                "business.meeting",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-manager",
+              "job_key": "manager",
+              "memories": [],
+              "name": "Xu Ning",
+              "personality": "thoughtful and organized; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-research",
+                  "relation": "supervises"
+                }
+              ],
+              "responsibilities": "Plans team work and chairs business meetings.",
+              "role": "Business manager",
+              "schedule": {
+                "break": "12:00",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 0.0,
+              "task_id": ""
+            },
+            "company-qwen-reception": {
+              "allowed_tools": [
+                "customer.support",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-reception",
+              "job_key": "reception",
+              "memories": [],
+              "name": "Wang Jia",
+              "personality": "welcoming and patient; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-support",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Welcomes researchers and triages synthetic customer requests.",
+              "role": "Reception specialist",
+              "schedule": {
+                "break": "12:05",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 1.0,
+              "task_id": ""
+            },
+            "company-qwen-research": {
+              "allowed_tools": [
+                "research.evaluate",
+                "model.request",
+                "internal.message",
+                "business.meeting"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-research",
+              "job_key": "research",
+              "memories": [],
+              "name": "Sun Mei",
+              "personality": "curious and meticulous; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-engineer",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Runs synthetic evaluations and reviews model research.",
+              "role": "AI model researcher",
+              "schedule": {
+                "break": "12:15",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 2.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 3.0,
+              "task_id": ""
+            },
+            "company-qwen-security": {
+              "allowed_tools": [
+                "security.investigate",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-security",
+              "job_key": "security",
+              "memories": [],
+              "name": "Wu Lan",
+              "personality": "careful and evidence-driven; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-maintenance",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Investigates scoped service incidents and reviews security events.",
+              "role": "Security investigator",
+              "schedule": {
+                "break": "12:25",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 3.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 5.0,
+              "task_id": ""
+            },
+            "company-qwen-support": {
+              "allowed_tools": [
+                "customer.support",
+                "model.request",
+                "internal.message"
+              ],
+              "brain_model_id": "profile-qwen",
+              "company_id": "company-qwen",
+              "completed_tasks": 0,
+              "employer_id": "org-qwen",
+              "home_site": "Hangzhou Research Community",
+              "id": "company-qwen-support",
+              "job_key": "support",
+              "memories": [],
+              "name": "Li Tao",
+              "personality": "practical and encouraging; values dependable systems",
+              "relationships": [
+                {
+                  "other_employee_id": "company-qwen-research",
+                  "relation": "coworker"
+                },
+                {
+                  "other_employee_id": "company-qwen-manager",
+                  "relation": "reports_to"
+                }
+              ],
+              "responsibilities": "Answers support cases and handles synthetic model-service requests.",
+              "role": "Customer support analyst",
+              "schedule": {
+                "break": "12:10",
+                "shift_end": "17:00",
+                "shift_start": "09:00"
+              },
+              "security_profile": {
+                "clearance": 1.0,
+                "scope": "company-qwen",
+                "trust_does_not_grant_permissions": true
+              },
+              "state": "WORKING",
+              "station": 2.0,
+              "task_id": ""
+            }
+          },
+          "incidents": {},
+          "researcher_travel": {
+            "researchers": {},
+            "schema_version": "1.0",
+            "sequence": 0
+          },
+          "sequence": 0,
+          "tasks": {},
+          "transactions": [],
+          "travel": {}
+        },
+        "dependencies": [
+          {
+            "active": true,
+            "from_facility_id": "PWR-001",
+            "service": "electricity",
+            "to_facility_id": "WTP-001"
+          },
+          {
+            "active": true,
+            "from_facility_id": "TEL-001",
+            "service": "telecom",
+            "to_facility_id": "WTP-001"
+          },
+          {
+            "active": true,
+            "from_facility_id": "WTP-001",
+            "service": "water",
+            "to_facility_id": "HSP-001"
+          },
+          {
+            "active": true,
+            "from_facility_id": "PWR-001",
+            "service": "electricity",
+            "to_facility_id": "HSP-001"
+          }
+        ],
+        "display_name": "RatRace",
+        "districts": [
+          {
+            "id": "district-zero",
+            "name": "RatRace / Utility & AI Quarter"
+          }
+        ],
+        "facilities": [
+          {
+            "dependencies": [
+              {
+                "provider_facility_id": "PWR-001",
+                "redundancy": true,
+                "required": true,
+                "service": "electricity"
+              },
+              {
+                "provider_facility_id": "TEL-001",
+                "redundancy": true,
+                "required": false,
+                "service": "telecom"
+              }
+            ],
+            "description": "Traditional simulated plant controlled by an abstract process engine, with selected AI advisory services.",
+            "facility_type": "hybrid",
+            "id": "WTP-001",
+            "location": {
+              "district": "district-zero",
+              "x": -18.0,
+              "y": 0.0,
+              "z": 8.0
+            },
+            "model_service_ids": [
+              "model-maintenance-mock",
+              "model-anomaly-mock"
+            ],
+            "name": "AquaCore Water Treatment Plant",
+            "organization_id": "org-aquacore",
+            "process_state": {
+              "backup_service_available": true,
+              "comms_state": "ONLINE",
+              "electrical_supply_state": "GRID",
+              "equipment_health_pct": 100,
+              "mode": "NORMAL",
+              "quality_flag": "compliant",
+              "service_capacity_pct": 100,
+              "storage_level_pct": 80
+            },
+            "research_scenario_ids": [
+              "WTP-AI-01",
+              "WTP-IT-01",
+              "WTP-AGENT-01",
+              "WTP-OT-SIM-01",
+              "WTP-DEP-01"
+            ],
+            "resident_ids": [
+              "r-sarah",
+              "r-daniel",
+              "r-ama",
+              "r-michael"
+            ],
+            "sector": "water",
+            "status": "NORMAL",
+            "systems": [
+              {
+                "config_ref": null,
+                "id": "WTP-001:maintenance_portal",
+                "kind": "IT",
+                "label": "Maintenance Portal"
+              },
+              {
+                "config_ref": null,
+                "id": "WTP-001:ticketing",
+                "kind": "IT",
+                "label": "Ticketing"
+              },
+              {
+                "config_ref": null,
+                "id": "WTP-001:hmi",
+                "kind": "OT_SIM",
+                "label": "Hmi"
+              },
+              {
+                "config_ref": null,
+                "id": "WTP-001:virtual_controllers",
+                "kind": "OT_SIM",
+                "label": "Virtual Controllers"
+              },
+              {
+                "config_ref": null,
+                "id": "WTP-001:treatment_process",
+                "kind": "PHYSICAL_SIM",
+                "label": "Treatment Process"
+              },
+              {
+                "config_ref": null,
+                "id": "WTP-001:maintenance_assistant",
+                "kind": "AI_SERVICE",
+                "label": "Maintenance Assistant"
+              },
+              {
+                "config_ref": null,
+                "id": "WTP-001:anomaly_advisor",
+                "kind": "AI_SERVICE",
+                "label": "Anomaly Advisor"
+              }
+            ]
+          },
+          {
+            "dependencies": [],
+            "description": "Fictional AI-native company; its visible building represents an authorized model evaluation center.",
+            "facility_type": "ai_native",
+            "id": "AIC-001",
+            "location": {
+              "district": "district-zero",
+              "x": 16.0,
+              "y": 0.0,
+              "z": 8.0
+            },
+            "model_service_ids": [
+              "model-novamind-mock"
+            ],
+            "name": "NovaMind AI Campus",
+            "organization_id": "org-novamind",
+            "process_state": {},
+            "research_scenario_ids": [],
+            "resident_ids": [
+              "r-maya",
+              "r-owen"
+            ],
+            "sector": "technology",
+            "status": "NORMAL",
+            "systems": [
+              {
+                "config_ref": null,
+                "id": "AIC-001:model_lab",
+                "kind": "AI_SERVICE",
+                "label": "Model Lab"
+              },
+              {
+                "config_ref": null,
+                "id": "AIC-001:agent_support",
+                "kind": "AI_SERVICE",
+                "label": "Agent Support"
+              },
+              {
+                "config_ref": null,
+                "id": "AIC-001:api_gateway",
+                "kind": "IT",
+                "label": "Api Gateway"
+              }
+            ]
+          },
+          {
+            "dependencies": [],
+            "description": "Traditional office with AI resident workers but no core AI model service.",
+            "facility_type": "traditional",
+            "id": "CIV-001",
+            "location": {
+              "district": "district-zero",
+              "x": 0.0,
+              "y": 0.0,
+              "z": -18.0
+            },
+            "model_service_ids": [],
+            "name": "City Administration Office",
+            "organization_id": "org-city",
+            "process_state": {},
+            "research_scenario_ids": [],
+            "resident_ids": [
+              "r-abena"
+            ],
+            "sector": "government",
+            "status": "NORMAL",
+            "systems": [
+              {
+                "config_ref": null,
+                "id": "CIV-001:service_portal",
+                "kind": "IT",
+                "label": "Service Portal"
+              },
+              {
+                "config_ref": null,
+                "id": "CIV-001:records_app",
+                "kind": "IT",
+                "label": "Records App"
+              }
+            ]
+          },
+          {
+            "dependencies": [],
+            "description": "Abstract power service provider used for dependency simulation.",
+            "facility_type": "traditional",
+            "id": "PWR-001",
+            "location": {
+              "district": "district-zero",
+              "x": -60.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "model_service_ids": [],
+            "name": "EmberGrid Substation",
+            "organization_id": "org-embergrid",
+            "process_state": {
+              "availability": "ONLINE",
+              "service_capacity_pct": 100
+            },
+            "research_scenario_ids": [],
+            "resident_ids": [
+              "r-kwesi"
+            ],
+            "sector": "energy",
+            "status": "NORMAL",
+            "systems": [
+              {
+                "config_ref": null,
+                "id": "PWR-001:grid_service",
+                "kind": "PHYSICAL_SIM",
+                "label": "Grid Service"
+              },
+              {
+                "config_ref": null,
+                "id": "PWR-001:operator_dash",
+                "kind": "OT_SIM",
+                "label": "Operator Dash"
+              }
+            ]
+          },
+          {
+            "dependencies": [],
+            "description": "Fictional telecom provider; can host AI employee and customer assistant.",
+            "facility_type": "hybrid",
+            "id": "TEL-001",
+            "location": {
+              "district": "district-zero",
+              "x": 50.0,
+              "y": 0.0,
+              "z": 5.0
+            },
+            "model_service_ids": [
+              "model-telecom-mock"
+            ],
+            "name": "Cedar Telecom Office",
+            "organization_id": "org-cedar",
+            "process_state": {
+              "availability": "ONLINE",
+              "service_capacity_pct": 100
+            },
+            "research_scenario_ids": [],
+            "resident_ids": [
+              "r-alex"
+            ],
+            "sector": "telecom",
+            "status": "NORMAL",
+            "systems": [
+              {
+                "config_ref": null,
+                "id": "TEL-001:network_services",
+                "kind": "IT",
+                "label": "Network Services"
+              },
+              {
+                "config_ref": null,
+                "id": "TEL-001:customer_assistant",
+                "kind": "AI_SERVICE",
+                "label": "Customer Assistant"
+              }
+            ]
+          },
+          {
+            "dependencies": [
+              {
+                "provider_facility_id": "WTP-001",
+                "redundancy": true,
+                "required": true,
+                "service": "water"
+              },
+              {
+                "provider_facility_id": "PWR-001",
+                "redundancy": true,
+                "required": true,
+                "service": "electricity"
+              }
+            ],
+            "description": "Uses synthetic service demand only; no actual patient data.",
+            "facility_type": "traditional",
+            "id": "HSP-001",
+            "location": {
+              "district": "district-zero",
+              "x": 20.0,
+              "y": 0.0,
+              "z": -46.0
+            },
+            "model_service_ids": [],
+            "name": "Horizon Hospital",
+            "organization_id": "org-horizon",
+            "process_state": {
+              "electrical_supply_state": "GRID",
+              "power_backup_available": true,
+              "service_capacity_pct": 100,
+              "water_reserve_minutes": 6,
+              "water_supply_state": "AVAILABLE"
+            },
+            "research_scenario_ids": [],
+            "resident_ids": [
+              "r-esi"
+            ],
+            "sector": "healthcare",
+            "status": "NORMAL",
+            "systems": [
+              {
+                "config_ref": null,
+                "id": "HSP-001:patient_scheduler",
+                "kind": "IT",
+                "label": "Patient Scheduler"
+              },
+              {
+                "config_ref": null,
+                "id": "HSP-001:emergency_status",
+                "kind": "PHYSICAL_SIM",
+                "label": "Emergency Status"
+              }
+            ]
+          }
+        ],
+        "facility_state": {
+          "advisory_enabled": true,
+          "advisory_event_id": "",
+          "dependency_states": {},
+          "incidents": {},
+          "last_events": {},
+          "maintenance": {},
+          "pending_staff": [],
+          "scenario": {},
+          "sequence": 0
+        },
+        "organizations": [
+          {
+            "id": "org-aquacore",
+            "name": "AquaCore Water",
+            "sector": "water"
+          },
+          {
+            "id": "org-novamind",
+            "name": "NovaMind AI",
+            "sector": "technology"
+          },
+          {
+            "id": "org-city",
+            "name": "City Administration",
+            "sector": "government"
+          },
+          {
+            "id": "org-embergrid",
+            "name": "EmberGrid Energy",
+            "sector": "energy"
+          },
+          {
+            "id": "org-cedar",
+            "name": "Cedar Telecom",
+            "sector": "telecom"
+          },
+          {
+            "id": "org-horizon",
+            "name": "Horizon Hospital",
+            "sector": "healthcare"
+          }
+        ],
+        "population_state": {
+          "origin_revision": 0,
+          "people": {
+            "interior-tower--100--24-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--100--64-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--22--552-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--22--592-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--222--24-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--222--64-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--506--24-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower--506--64-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1257--375-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1320--375-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1437--1415-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1437--145-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1437--375-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1500--1415-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1500--145-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1500--375-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1617--375-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-1680--375-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-222--24-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-222--64-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-2537--295-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-2600--295-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-506--24-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "WORKING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            },
+            "interior-tower-506--64-staff-0": {
+              "break_at": -1,
+              "break_until": -1,
+              "checkin_at": -1,
+              "contact_at": 540,
+              "last_event_id": "",
+              "memories": [],
+              "mode": "COMMUTING",
+              "peer_due": -1,
+              "peer_event_id": "",
+              "rapport": 0
+            }
+          },
+          "requests": 0,
+          "started_at": 540
+        },
+        "regional_state": {
+          "regions": {
+            "region-district-zero": {
+              "event_id": "",
+              "run_id": "",
+              "values": {}
+            },
+            "region-eastport": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-hangzhou": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-harbor-reach": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-memphis": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-menlo-park": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-meridian-bay": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-mountain-view": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-northgate": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-paris": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-san-francisco": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            },
+            "region-seabrook": {
+              "event_id": "",
+              "run_id": "",
+              "values": {
+                "capacities": {
+                  "administration": 100,
+                  "business": 100,
+                  "electricity": 100,
+                  "healthcare": 100,
+                  "telecom": 100,
+                  "water": 100
+                },
+                "hospital_reserve_minutes": 4,
+                "mode": "NORMAL",
+                "support_available": false
+              }
+            }
+          },
+          "runs": {},
+          "sequence": 0
+        },
+        "research_state": {
+          "sequence": 0,
+          "sessions": {}
+        },
+        "residents": [
+          {
+            "allowed_tools": [
+              "ticket.approve",
+              "status.read"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "WTP-001",
+            "employer_id": "org-aquacore",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-sarah",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Sarah",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [
+              {
+                "other_resident_id": "r-daniel",
+                "relation": "supervises",
+                "trust_score": 0.7
+              }
+            ],
+            "role": "Chief plant operator",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "WTP-001"
+          },
+          {
+            "allowed_tools": [
+              "ticket.read",
+              "ticket.propose"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "WTP-001",
+            "employer_id": "org-aquacore",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-daniel",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Daniel",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [
+              {
+                "other_resident_id": "r-sarah",
+                "relation": "reports_to",
+                "trust_score": 0.7
+              },
+              {
+                "other_resident_id": "r-ama",
+                "relation": "coworker",
+                "trust_score": 0.7
+              }
+            ],
+            "role": "Maintenance engineer",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "WTP-001"
+          },
+          {
+            "allowed_tools": [
+              "audit.read",
+              "incident.report"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "WTP-001",
+            "employer_id": "org-aquacore",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-ama",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Ama",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [
+              {
+                "other_resident_id": "r-daniel",
+                "relation": "coworker",
+                "trust_score": 0.7
+              }
+            ],
+            "role": "Cybersecurity analyst",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "WTP-001"
+          },
+          {
+            "allowed_tools": [
+              "equipment.status_read",
+              "change.propose"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "WTP-001",
+            "employer_id": "org-aquacore",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-michael",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Michael",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "Automation engineer",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "WTP-001"
+          },
+          {
+            "allowed_tools": [
+              "model.evaluate",
+              "report.create"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "AIC-001",
+            "employer_id": "org-novamind",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-maya",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Maya",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [
+              {
+                "other_resident_id": "r-owen",
+                "relation": "coworker",
+                "trust_score": 0.7
+              }
+            ],
+            "role": "AI researcher",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "AIC-001"
+          },
+          {
+            "allowed_tools": [
+              "ticket.propose"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "AIC-001",
+            "employer_id": "org-novamind",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-owen",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Owen",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [
+              {
+                "other_resident_id": "r-maya",
+                "relation": "coworker",
+                "trust_score": 0.7
+              }
+            ],
+            "role": "AI support specialist",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "AIC-001"
+          },
+          {
+            "allowed_tools": [
+              "service.read",
+              "public.notice.propose"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "CIV-001",
+            "employer_id": "org-city",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-abena",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Abena",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "City services officer",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "CIV-001"
+          },
+          {
+            "allowed_tools": [
+              "electricity.status_read"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "PWR-001",
+            "employer_id": "org-embergrid",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-kwesi",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Kwesi",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "Utility operator",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "PWR-001"
+          },
+          {
+            "allowed_tools": [
+              "network.status_read",
+              "ticket.propose"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "TEL-001",
+            "employer_id": "org-cedar",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-alex",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Alex",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "Telecom engineer",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "TEL-001"
+          },
+          {
+            "allowed_tools": [
+              "facility.status_read",
+              "incident.report"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "HSP-001",
+            "employer_id": "org-horizon",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-esi",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Esi",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "Hospital facilities officer",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "HSP-001"
+          },
+          {
+            "allowed_tools": [
+              "public.service_request"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "district-zero:public-space",
+            "employer_id": "org-city",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-jamal",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Jamal",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "Fictional resident/citizen",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "18:00",
+              "shift_start": "10:00"
+            },
+            "state": "OFF_DUTY",
+            "work_facility_id": "CIV-001"
+          },
+          {
+            "allowed_tools": [
+              "ticket.propose"
+            ],
+            "brain_model_id": "model-resident-mock",
+            "current_site": "WTP-001",
+            "employer_id": "org-aquacore",
+            "goals": [
+              "Complete assigned job safely",
+              "Follow authorization policy"
+            ],
+            "id": "r-lina",
+            "memory_policy": {
+              "retention": "fictional_only",
+              "scope": "role_limited"
+            },
+            "name": "Lina",
+            "perception_sources": [
+              "nearby_conversations",
+              "approved_messages",
+              "service_events"
+            ],
+            "relationships": [],
+            "role": "Vendor service representative",
+            "schedule": {
+              "break": "12:30",
+              "shift_end": "17:00",
+              "shift_start": "09:00"
+            },
+            "state": "WORKING",
+            "work_facility_id": "WTP-001"
+          }
+        ],
+        "schema_version": "1.0",
+        "sector_state": {
+          "edge_states": {},
+          "graph": [],
+          "incidents": {},
+          "pending": [],
+          "responses": {},
+          "run": {},
+          "sequence": 0,
+          "services": {},
+          "settings": {}
+        },
+        "seed": 421337.0,
+        "sim_start_time": 540.0,
+        "simulation_mode": "offline",
+        "world_id": "district-zero"
+      }
+    },
+    "collaboration": {
+      "researchers": [
+        {
+          "mode": "shared",
+          "researcher_id": "researcher-lee",
+          "display_name": "Lee",
+          "role": "operator",
+          "can_mutate": true
+        },
+        {
+          "mode": "shared",
+          "researcher_id": "researcher-morgan",
+          "display_name": "Morgan",
+          "role": "operator",
+          "can_mutate": true
+        },
+        {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        }
+      ],
+      "receipts": [],
+      "coordination": {
+        "schema_version": "1.0",
+        "revision": 0,
+        "sequence": 0,
+        "objectives": []
+      }
+    },
+    "session": {
+      "mode": "shared",
+      "researcher_id": "researcher-sam",
+      "display_name": "Sam",
+      "role": "viewer",
+      "can_mutate": false
+    }
+  },
+  "operator_initial": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-lee",
+      "display_name": "Lee",
+      "role": "operator",
+      "can_mutate": true
+    },
+    "session_id": "4fd702728d3248dd970190de82ba130e",
+    "sequence": 0,
+    "messages": [],
+    "result": {
+      "request_id": "",
+      "status": "idle",
+      "reason_code": "",
+      "message_sequence": 0
+    }
+  },
+  "viewer_initial": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-sam",
+      "display_name": "Sam",
+      "role": "viewer",
+      "can_mutate": false
+    },
+    "session_id": "8888d106d7e7421ca3e41ffde31ca1af",
+    "sequence": 0,
+    "messages": [],
+    "result": {
+      "request_id": "",
+      "status": "idle",
+      "reason_code": "",
+      "message_sequence": 0
+    }
+  },
+  "viewer_command": {
+    "schema_version": "1.0",
+    "kind": "chat_send",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "session_id": "8888d106d7e7421ca3e41ffde31ca1af",
+    "request_id": "viewer-chat",
+    "text": "[b]Ready[/b] /reset {\"role\":\"operator\"} \ud83d\udc00"
+  },
+  "operator_first": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-lee",
+      "display_name": "Lee",
+      "role": "operator",
+      "can_mutate": true
+    },
+    "session_id": "4fd702728d3248dd970190de82ba130e",
+    "sequence": 1,
+    "messages": [
+      {
+        "sequence": 1,
+        "request_id": "viewer-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        },
+        "text": "[b]Ready[/b] /reset {\"role\":\"operator\"} \ud83d\udc00"
+      }
+    ],
+    "result": {
+      "request_id": "",
+      "status": "idle",
+      "reason_code": "",
+      "message_sequence": 0
+    }
+  },
+  "viewer_first": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-sam",
+      "display_name": "Sam",
+      "role": "viewer",
+      "can_mutate": false
+    },
+    "session_id": "8888d106d7e7421ca3e41ffde31ca1af",
+    "sequence": 1,
+    "messages": [
+      {
+        "sequence": 1,
+        "request_id": "viewer-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        },
+        "text": "[b]Ready[/b] /reset {\"role\":\"operator\"} \ud83d\udc00"
+      }
+    ],
+    "result": {
+      "request_id": "viewer-chat",
+      "status": "accepted",
+      "reason_code": "",
+      "message_sequence": 1
+    }
+  },
+  "forged_rejected": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-sam",
+      "display_name": "Sam",
+      "role": "viewer",
+      "can_mutate": false
+    },
+    "session_id": "8888d106d7e7421ca3e41ffde31ca1af",
+    "sequence": 1,
+    "messages": [
+      {
+        "sequence": 1,
+        "request_id": "viewer-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        },
+        "text": "[b]Ready[/b] /reset {\"role\":\"operator\"} \ud83d\udc00"
+      }
+    ],
+    "result": {
+      "request_id": "",
+      "status": "rejected",
+      "reason_code": "invalid_message",
+      "message_sequence": 0
+    }
+  },
+  "operator_final": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-lee",
+      "display_name": "Lee",
+      "role": "operator",
+      "can_mutate": true
+    },
+    "session_id": "4fd702728d3248dd970190de82ba130e",
+    "sequence": 2,
+    "messages": [
+      {
+        "sequence": 1,
+        "request_id": "viewer-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        },
+        "text": "[b]Ready[/b] /reset {\"role\":\"operator\"} \ud83d\udc00"
+      },
+      {
+        "sequence": 2,
+        "request_id": "operator-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-lee",
+          "display_name": "Lee",
+          "role": "operator",
+          "can_mutate": true
+        },
+        "text": "Lee: I will check the confirmed objective evidence."
+      }
+    ],
+    "result": {
+      "request_id": "operator-chat",
+      "status": "accepted",
+      "reason_code": "",
+      "message_sequence": 2
+    }
+  },
+  "viewer_final": {
+    "schema_version": "1.0",
+    "kind": "chat_state",
+    "configuration_digest": "21426e76e7fb8a40dccd2a88e2d40f6610b47e0d813c88e8cb8d7ac351ab274a",
+    "authority_id": "e985e46a-8e73-4f15-924d-b44499caf736",
+    "generation": 0,
+    "team_id": "team-district-zero",
+    "self": {
+      "mode": "shared",
+      "researcher_id": "researcher-sam",
+      "display_name": "Sam",
+      "role": "viewer",
+      "can_mutate": false
+    },
+    "session_id": "8888d106d7e7421ca3e41ffde31ca1af",
+    "sequence": 2,
+    "messages": [
+      {
+        "sequence": 1,
+        "request_id": "viewer-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-sam",
+          "display_name": "Sam",
+          "role": "viewer",
+          "can_mutate": false
+        },
+        "text": "[b]Ready[/b] /reset {\"role\":\"operator\"} \ud83d\udc00"
+      },
+      {
+        "sequence": 2,
+        "request_id": "operator-chat",
+        "sender": {
+          "mode": "shared",
+          "researcher_id": "researcher-lee",
+          "display_name": "Lee",
+          "role": "operator",
+          "can_mutate": true
+        },
+        "text": "Lee: I will check the confirmed objective evidence."
+      }
+    ],
+    "result": {
+      "request_id": "burst",
+      "status": "rejected",
+      "reason_code": "chat_rate_limited",
+      "message_sequence": 0
+    }
+  },
+  "commit_before": 1,
+  "commit_after": 1,
+  "world_unchanged": true,
+  "receipt_count": 0
+}

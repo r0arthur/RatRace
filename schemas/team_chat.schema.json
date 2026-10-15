@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RatRace bounded team chat policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "team_id",
+    "allowed_roles",
+    "max_members",
+    "max_message_characters",
+    "history_capacity",
+    "request_capacity",
+    "queue_capacity",
+    "minimum_interval_seconds",
+    "heartbeat_seconds",
+    "ping_seconds",
+    "expiry_seconds",
+    "commands_per_second",
+    "max_command_bytes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "team_id": {
+      "const": "team-district-zero"
+    },
+    "allowed_roles": {
+      "const": [
+        "operator",
+        "viewer"
+      ]
+    },
+    "max_members": {
+      "const": 8
+    },
+    "max_message_characters": {
+      "const": 280
+    },
+    "history_capacity": {
+      "const": 50
+    },
+    "request_capacity": {
+      "const": 64
+    },
+    "queue_capacity": {
+      "const": 2
+    },
+    "minimum_interval_seconds": {
+      "const": 1.0
+    },
+    "heartbeat_seconds": {
+      "const": 1.0
+    },
+    "ping_seconds": {
+      "const": 5.0
+    },
+    "expiry_seconds": {
+      "const": 15.0
+    },
+    "commands_per_second": {
+      "const": 10
+    },
+    "max_command_bytes": {
+      "const": 2048
+    }
+  }
+}

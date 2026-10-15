@@ -1,0 +1,22 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS viewer renders the other researcher as a separate avatar
+PASS server spawn slots separate local and remote players
+PASS teammate uses the existing articulated model and identity label
+PASS remote avatars cannot push players or operate colliders
+PASS local nameplate identifies the current player
+PASS local movement prepares only an owned presentation pose
+PASS confirmation of the same session does not overwrite local movement
+PASS receiving teammate poses cannot move the local camera
+PASS team panel shows actual connected membership and roles
+PASS online teammates can be selected for map location
+PASS locating a teammate changes only the local map focus
+PASS disconnect hides avatar ghosts and disables stale teammate locations
+PASS team disconnect does not grant world permissions or alter cached evidence
+PASS another researcher's charter cannot board or teleport the viewer
+PASS confirmed charter still carries its owning operator
+PASS offline play creates no remote player bodies
+TEAM_SCENE_TESTS 16 checks, 0 failures

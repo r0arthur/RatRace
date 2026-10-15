@@ -21,6 +21,7 @@ from .regional_api import router as regional_router
 from .regional_stream import attach_region_stream
 from .researchers import configured_researchers
 from .team import Team, attach_team_stream
+from .team_chat import TeamChat, attach_chat_stream
 from .coordination import CoordinationCommand, project
 from .team_reports import ReportRequest, REPORT_REASONS
 
@@ -88,6 +89,7 @@ def create_app(authority=None, ticking=True, lease_path=None, storage_path=None)
         try:
             await store.start()
             app.state.team = Team(store, app.state.researchers)
+            app.state.team_chat = TeamChat(store, app.state.researchers)
             task = asyncio.create_task(clock()) if ticking else None
             yield
         finally:
@@ -114,6 +116,7 @@ def create_app(authority=None, ticking=True, lease_path=None, storage_path=None)
 
     attach_region_stream(app, authenticate)
     attach_team_stream(app, authenticate)
+    attach_chat_stream(app, authenticate)
 
     @app.middleware("http")
     async def boundary(request: Request, call_next):

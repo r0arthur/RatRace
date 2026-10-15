@@ -1,0 +1,50 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS authenticated owner books their own journey
+PASS booking retry returns exactly the original journey
+PASS another researcher books an independent mode and destination
+PASS shared bookings do not mutate the offline charter or country
+PASS a researcher with no booking inherits no other journey
+PASS an owner cannot board a second craft during their trip
+PASS concurrent in-flight bookings restore exactly
+PASS restored simultaneous journeys advance deterministically
+PASS one arrival changes only its owner's country
+PASS the slower independent booking continues after another arrival
+PASS arrived owner can depart from their own new terminal
+PASS later arrival leaves another owner's in-progress journey unchanged
+PASS arrived and in-transit records restore together
+PASS forged owner booking restore fails atomically
+PASS forged country booking restore fails atomically
+PASS forged source booking restore fails atomically
+PASS forged clock booking restore fails atomically
+PASS forged counter booking restore fails atomically
+PASS forged missing booking restore fails atomically
+PASS forged payload booking restore fails atomically
+PASS forged action booking restore fails atomically
+PASS forged action_shape booking restore fails atomically
+PASS forged arrival booking restore fails atomically
+PASS forged extra booking restore fails atomically
+PASS bounded plane accepts researcher-one
+PASS bounded plane accepts researcher-two
+PASS a full plane fleet rejects a third simultaneous booking
+PASS another mode has independent capacity
+PASS helicopter capacity is enforced
+PASS verified arrival releases the origin fleet slot
+PASS invalid or distant boarding position grants no booking
+PASS invalid or distant boarding position grants no booking
+PASS invalid or distant boarding position grants no booking
+PASS invalid or distant boarding position grants no booking
+PASS payload cannot select another booking owner
+PASS v9 singleton migrates without fabricating new booking history
+PASS malformed older departure payload fails atomically without a script error
+PASS older in-transit shared charter remains scoped to its original owner
+PASS legacy owner cannot abandon an active saved charter
+PASS legacy charter reserves only its occupied fleet slot
+PASS old and new journeys arrive independently after migration
+PASS legacy arrival becomes the origin for that owner's first new booking
+PASS mixed legacy and owned travel history remains replayable
+PASS eight distinct owners fit the bounded travel roster
+PASS a ninth historical travel owner is explicitly refused
+PASS 64 completed bookings remain bounded and release fleet slots
+PASS booking 65 is explicitly refused without dropping or mutating retained journeys
+RESEARCHER_TRAVEL_TESTS 47 checks, 0 failures

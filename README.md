@@ -37,7 +37,9 @@ The visual upgrade adds stepped tower rooflines, glass and masonry facades, roof
 
 **Milestone 18** adds portable read-only team reports: objective ownership, handover receipts, exercise evidence, archive export and offline import. Reports are labeled unsigned synthetic records. See [report controls and integrity limits](docs/34_PORTABLE_TEAM_SESSION_REPORTS.md).
 
-**Milestone 19** adds independent operator travel bookings, shared fleet capacity and owner-specific arrival/reconnect behavior. Open **F → Travel**. See [travel controls and migration](docs/35_INDEPENDENT_RESEARCHER_TRAVEL.md). Proposed next: Milestone 20, bounded authenticated team communication.
+**Milestone 19** adds independent operator travel bookings, shared fleet capacity and owner-specific arrival/reconnect behavior. Open **F → Travel**. See [travel controls and migration](docs/35_INDEPENDENT_RESEARCHER_TRAVEL.md).
+
+**Milestone 20** adds private team chat for authenticated viewers and operators, confirmed delivery, bounded history and reconnect handling. Open **Menu → Team multiplayer / researchers → Private team chat**. Chat is ephemeral display text and is excluded from simulation evidence, saves and reports. See [chat controls and retention](docs/36_BOUNDED_TEAM_COMMUNICATION.md). Proposed next: Milestone 21, shared session readiness and connection diagnostics.
 
 ## Independent companies and international travel
 

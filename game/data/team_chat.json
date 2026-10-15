@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "team_id": "team-district-zero",
+  "allowed_roles": ["operator", "viewer"],
+  "max_members": 8,
+  "max_message_characters": 280,
+  "history_capacity": 50,
+  "request_capacity": 64,
+  "queue_capacity": 2,
+  "minimum_interval_seconds": 1.0,
+  "heartbeat_seconds": 1.0,
+  "ping_seconds": 5.0,
+  "expiry_seconds": 15.0,
+  "commands_per_second": 10,
+  "max_command_bytes": 2048
+}

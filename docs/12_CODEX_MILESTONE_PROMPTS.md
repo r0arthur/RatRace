@@ -60,8 +60,11 @@ See full, paste-ready `CODEX_START_HERE.md`. Key: create Godot 4.7.2 runnable pr
 ## Prompt 19 — Independent researcher travel (implemented)
 > Replace the single shared charter slot with bounded per-researcher bookings under the same authority. Preserve authenticated ownership, viewer/operator permissions, transport capacity, pause/arrival, deterministic saves and disconnected read-only behavior. Separate local presentation from verified journey state so one player cannot board or move another. Verify concurrent bookings, arrival/reconnect, reset/restore, older saves and offline travel. Keep live LAN acceptance limits explicit.
 
-## Proposed prompt 20 — Bounded team communication
+## Prompt 20 — Bounded team communication (implemented)
 > Add bounded authenticated team communication to the existing shared session. Keep message ownership tied to the authenticated identity, explicit viewer/operator communication permissions, private team scope and reconnect/disconnect handling. Treat all text as display data; messages cannot submit domain actions, change roles or alter simulation evidence. Use finite message/history/rate/queue bounds, accessible controls and honest retention labels. Verify two-client consistency, forged identity rejection, stale generation fencing and disconnected behavior. Preserve offline play and the single world authority. Public rooms, external messaging services and multi-host authority remain separate work.
+
+## Proposed prompt 21 — Shared session readiness and connection diagnostics
+> Add a bounded shared-session status view for world authority, region subscriptions, team presence and private chat. Show actual channel readiness, identity/role and cached versus connected state. Provide actionable local connection failures without exposing credentials. Preserve independent channel recovery, trusted LAN boundaries, viewer permissions and offline play. Add a guided two-machine LAN acceptance procedure and retain honest pending labels until that live test is actually performed. Do not add public hosting, external messaging or multi-host authority.
 
 ## Repair prompt
 > The previous build failed. Do not add new features. Read the failure log, reproduce the issue, fix only the root cause, run the relevant headless/import/runtime checks, and summarize proof. Preserve saved data and interfaces.

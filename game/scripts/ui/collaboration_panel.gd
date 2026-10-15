@@ -12,6 +12,7 @@ var locate: Button
 var rejoin: Button
 var objectives: TeamObjectiveControls
 var reports: TeamReportControls
+var chat: TeamChatControls
 var content_scroll: ScrollContainer
 var _dirty := true
 
@@ -53,6 +54,9 @@ func _ready() -> void:
 	team_actions.add_child(locate)
 	rejoin = hud.button("Rejoin team", _rejoin)
 	team_actions.add_child(rejoin)
+	chat = TeamChatControls.new()
+	chat.hud = hud
+	content.add_child(chat)
 	objectives = TeamObjectiveControls.new()
 	objectives.hud = hud
 	content.add_child(objectives)
@@ -67,6 +71,7 @@ func _ready() -> void:
 	WorldService.event_created.connect(func(_event: Dictionary) -> void: _dirty = true)
 	WorldService.world_loaded.connect(func() -> void: _dirty = true)
 	WorldService.team_changed.connect(func() -> void: _dirty = true)
+	WorldService.chat_changed.connect(func() -> void: _dirty = true)
 
 func _label(parent: Node) -> Label:
 	var label: Label = hud.label("", 14)
@@ -126,6 +131,7 @@ func refresh() -> void:
 	history.text = "\n\n".join(lines)
 	objectives.refresh()
 	reports.refresh()
+	chat.refresh()
 
 func _locate() -> void:
 	if teammate.selected < 0 or not WorldService.adapter is RemoteWorldAdapter: return
