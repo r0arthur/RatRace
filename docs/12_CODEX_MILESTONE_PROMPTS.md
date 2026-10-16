@@ -69,8 +69,11 @@ See full, paste-ready `CODEX_START_HERE.md`. Key: create Godot 4.7.2 runnable pr
 ## Prompt 22 — Bounded private LAN acceptance runner (implemented)
 > Build an explicitly invoked, bounded acceptance harness for one configured private LAN endpoint using the existing trusted individual bundles. Collect sanitized observations for two actual clients, four channels, identity/generation consistency, reconnect and permission/refusal cases. Label local, in-process, synthetic and real-network results separately, and leave unexecuted checks pending. Never export credentials or private material, auto-discover targets, weaken TLS/allowlists, replay uncertain domain actions or create another authority. Keep offline play intact.
 
-## Proposed prompt 23 — Read-only acceptance report review in the game
+## Prompt 23 — Read-only acceptance report review in the game (implemented)
 > Add bounded read-only import and review of the Milestone 22 client and paired acceptance reports in the existing team panel. Validate closed shapes, sizes, checksums, result inventories and scope joins before replacing the displayed record. Keep local/ASGI/synthetic/real-network provenance and manual pending checks explicit; unsigned imports cannot certify deployment, grant roles, reconnect channels, restore state or replay operations. Preserve offline play and existing report/clipboard controls. Demonstrate real UI behavior for valid, failed, incomplete and corrupt imports.
+
+## Proposed prompt 24 — Reproducible desktop packaging and release checks
+> Add an explicit local Linux desktop build workflow for RatRace with a versioned manifest, required runtime data and offline launch checks. Detect matching export-template availability and report actual build limits; do not download executables or claim a packaged launch without running it. Exclude credentials, private bundles, server state, test fixtures and development artifacts from distribution. Preserve save compatibility, Compatibility rendering, source launch, optional backend configuration and honest LAN acceptance labels. Verify a real packaged offline session and report import where the environment permits. Publishing a release remains a separate action.
 
 ## Repair prompt
 > The previous build failed. Do not add new features. Read the failure log, reproduce the issue, fix only the root cause, run the relevant headless/import/runtime checks, and summarize proof. Preserve saved data and interfaces.

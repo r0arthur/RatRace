@@ -1,0 +1,412 @@
+{
+	"comparisons": [
+		{
+			"checksum": "a468b56b0657835c0d2be0eba43e701efdbec6e1c5cc7d9e5878e43306679092",
+			"matches_python": true,
+			"name": "actual_asgi_pair"
+		},
+		{
+			"checksum": "70394af38223fcae5ffde4545336643cb2d03d0c00c079cda8b36ebcfecc5766",
+			"matches_python": true,
+			"name": "different_run"
+		},
+		{
+			"checksum": "70394af38223fcae5ffde4545336643cb2d03d0c00c079cda8b36ebcfecc5766",
+			"matches_python": true,
+			"name": "different_certificate"
+		},
+		{
+			"checksum": "70394af38223fcae5ffde4545336643cb2d03d0c00c079cda8b36ebcfecc5766",
+			"matches_python": true,
+			"name": "different_endpoint"
+		},
+		{
+			"checksum": "58ad6b861d2ce94647e2efbcb4d68eb8693f2827006304edfdf0669a2bc78ab3",
+			"matches_python": true,
+			"name": "same_role"
+		},
+		{
+			"checksum": "8e915d91756d049c409ed6888cc0b67c2da9d1802e536910c28cf3f0aa07b5c4",
+			"matches_python": true,
+			"name": "missing_reciprocity"
+		},
+		{
+			"checksum": "8e915d91756d049c409ed6888cc0b67c2da9d1802e536910c28cf3f0aa07b5c4",
+			"matches_python": true,
+			"name": "different_node"
+		},
+		{
+			"checksum": "e4f625199f58a944a8b0969138e504b80a51a39ab43f288fd982a2a5b7e8d3c3",
+			"matches_python": true,
+			"name": "digest_conflict"
+		},
+		{
+			"checksum": "3aa3c3d05632ecc8778c4bf54014dacdc3241c49a88575dfb0e6a7feba64a830",
+			"matches_python": true,
+			"name": "different_revision"
+		},
+		{
+			"checksum": "b27c3c8d56170aff557b185a473c881f2caee49697fb51005caf4fab8ca8ca20",
+			"matches_python": true,
+			"name": "reconnect_failure"
+		},
+		{
+			"checksum": "70394af38223fcae5ffde4545336643cb2d03d0c00c079cda8b36ebcfecc5766",
+			"matches_python": true,
+			"name": "reconnect_scope_change"
+		},
+		{
+			"checksum": "02ff811e2e6f4dd1ad85f127ab1cf783b696f6f25a851ad640f248b825d298d6",
+			"matches_python": true,
+			"name": "failed_client"
+		},
+		{
+			"checksum": "a468b56b0657835c0d2be0eba43e701efdbec6e1c5cc7d9e5878e43306679092",
+			"matches_python": true,
+			"name": "pending_client"
+		},
+		{
+			"checksum": "df30b35cb83784d0d2bbd9c6fe6b9192f3fa47140ae926b6210ed6e6fea64aed",
+			"matches_python": true,
+			"name": "synthetic_pair"
+		},
+		{
+			"checksum": "c228aa1928770b6366f464859201d519a7003f2f10966d9b4e31fe6023137ccb",
+			"matches_python": true,
+			"name": "fixture_claimed_network"
+		},
+		{
+			"checksum": "e611e298b3dc0d691581fe10b4293c1819edc076d7a1df3db7de9f0ccf833dd5",
+			"matches_python": true,
+			"name": "fixture_same_network_source"
+		}
+	],
+	"network_executed": false,
+	"transport": "local_parser_test",
+	"vectors": [
+		{
+			"accepted": true,
+			"name": "actual_asgi_operator"
+		},
+		{
+			"accepted": true,
+			"name": "actual_asgi_viewer_pretty"
+		},
+		{
+			"accepted": true,
+			"name": "actual_local_preflight"
+		},
+		{
+			"accepted": true,
+			"name": "actual_pair"
+		},
+		{
+			"accepted": true,
+			"name": "synthetic_provenance"
+		},
+		{
+			"accepted": true,
+			"name": "honest_failed_client"
+		},
+		{
+			"accepted": true,
+			"name": "maximum_counter"
+		},
+		{
+			"accepted": true,
+			"name": "minimum_private_port"
+		},
+		{
+			"accepted": true,
+			"name": "maximum_private_port"
+		},
+		{
+			"accepted": true,
+			"name": "python_scope_default"
+		},
+		{
+			"accepted": true,
+			"name": "escaped_key"
+		},
+		{
+			"accepted": false,
+			"name": "unknown_root_field"
+		},
+		{
+			"accepted": false,
+			"name": "unknown_profile_field"
+		},
+		{
+			"accepted": false,
+			"name": "unknown_scope_field"
+		},
+		{
+			"accepted": false,
+			"name": "unknown_check_field"
+		},
+		{
+			"accepted": false,
+			"name": "bad_version"
+		},
+		{
+			"accepted": false,
+			"name": "bad_kind"
+		},
+		{
+			"accepted": false,
+			"name": "bad_authenticity"
+		},
+		{
+			"accepted": false,
+			"name": "bad_role"
+		},
+		{
+			"accepted": false,
+			"name": "self_peer"
+		},
+		{
+			"accepted": false,
+			"name": "unbounded_node"
+		},
+		{
+			"accepted": false,
+			"name": "bad_identity"
+		},
+		{
+			"accepted": false,
+			"name": "newline_identity"
+		},
+		{
+			"accepted": false,
+			"name": "newline_node"
+		},
+		{
+			"accepted": false,
+			"name": "newline_endpoint"
+		},
+		{
+			"accepted": false,
+			"name": "newline_report_id"
+		},
+		{
+			"accepted": false,
+			"name": "newline_certificate"
+		},
+		{
+			"accepted": false,
+			"name": "newline_authority"
+		},
+		{
+			"accepted": false,
+			"name": "missing_peer_nonce"
+		},
+		{
+			"accepted": false,
+			"name": "public_endpoint"
+		},
+		{
+			"accepted": false,
+			"name": "loopback_endpoint"
+		},
+		{
+			"accepted": false,
+			"name": "dns_endpoint"
+		},
+		{
+			"accepted": false,
+			"name": "endpoint_credentials"
+		},
+		{
+			"accepted": false,
+			"name": "endpoint_query"
+		},
+		{
+			"accepted": false,
+			"name": "noncanonical_address"
+		},
+		{
+			"accepted": false,
+			"name": "noncanonical_port"
+		},
+		{
+			"accepted": false,
+			"name": "privileged_port"
+		},
+		{
+			"accepted": false,
+			"name": "asgi_network_source"
+		},
+		{
+			"accepted": false,
+			"name": "asgi_tls_claim"
+		},
+		{
+			"accepted": false,
+			"name": "tls_refusal_claim"
+		},
+		{
+			"accepted": false,
+			"name": "manual_promotion"
+		},
+		{
+			"accepted": false,
+			"name": "external_peer_promotion"
+		},
+		{
+			"accepted": false,
+			"name": "unknown_reason"
+		},
+		{
+			"accepted": false,
+			"name": "pass_with_reason"
+		},
+		{
+			"accepted": false,
+			"name": "fail_without_reason"
+		},
+		{
+			"accepted": false,
+			"name": "missing_check"
+		},
+		{
+			"accepted": false,
+			"name": "duplicate_check"
+		},
+		{
+			"accepted": false,
+			"name": "reordered_checks"
+		},
+		{
+			"accepted": false,
+			"name": "duplicate_channel"
+		},
+		{
+			"accepted": false,
+			"name": "missing_positive_scope"
+		},
+		{
+			"accepted": false,
+			"name": "missing_reconnect_scope"
+		},
+		{
+			"accepted": false,
+			"name": "bad_scope_join"
+		},
+		{
+			"accepted": false,
+			"name": "bad_world_digest"
+		},
+		{
+			"accepted": false,
+			"name": "nonworld_digest"
+		},
+		{
+			"accepted": false,
+			"name": "negative_counter"
+		},
+		{
+			"accepted": false,
+			"name": "counter_overflow"
+		},
+		{
+			"accepted": false,
+			"name": "boolean_counter"
+		},
+		{
+			"accepted": false,
+			"name": "float_counter"
+		},
+		{
+			"accepted": false,
+			"name": "null_scopes"
+		},
+		{
+			"accepted": false,
+			"name": "checksum_corruption"
+		},
+		{
+			"accepted": false,
+			"name": "outcome_laundering"
+		},
+		{
+			"accepted": false,
+			"name": "duplicate_root"
+		},
+		{
+			"accepted": false,
+			"name": "duplicate_escaped_key"
+		},
+		{
+			"accepted": false,
+			"name": "duplicate_nested_key"
+		},
+		{
+			"accepted": false,
+			"name": "trailing_comma"
+		},
+		{
+			"accepted": false,
+			"name": "extra_document"
+		},
+		{
+			"accepted": false,
+			"name": "exponent_counter"
+		},
+		{
+			"accepted": false,
+			"name": "leading_zero_counter"
+		},
+		{
+			"accepted": false,
+			"name": "huge_integer_before_normalization"
+		},
+		{
+			"accepted": true,
+			"name": "negative_zero_integer"
+		},
+		{
+			"accepted": false,
+			"name": "over_depth"
+		},
+		{
+			"accepted": false,
+			"name": "oversized"
+		},
+		{
+			"accepted": false,
+			"name": "not_json"
+		},
+		{
+			"accepted": false,
+			"name": "array_root"
+		},
+		{
+			"accepted": false,
+			"name": "null_root"
+		},
+		{
+			"accepted": true,
+			"name": "fixture_claimed_network_client"
+		},
+		{
+			"accepted": true,
+			"name": "fixture_claimed_network_pair"
+		},
+		{
+			"accepted": false,
+			"name": "claimed_network_missing_tls"
+		},
+		{
+			"accepted": false,
+			"name": "claimed_network_public_source"
+		},
+		{
+			"accepted": true,
+			"name": "pair_shape_valid_wrong_sources"
+		},
+		{
+			"accepted": false,
+			"name": "pair_manual_promotion"
+		}
+	]
+}

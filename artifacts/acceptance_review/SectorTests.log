@@ -1,0 +1,60 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS sector engine initializes offline with a bank
+PASS unknown source cannot change services
+PASS defense input must be boolean
+PASS payload cannot expand service scope
+PASS NPC cannot impersonate the exercise controller
+PASS bounded topology denies feedback cycles
+PASS duplicate edges fail closed
+PASS defended power exercise starts through the existing provider model
+PASS power outage and plant backup are measured separately
+PASS CIV-001 remains available with declared backup
+PASS AIC-001 remains available with declared backup
+PASS builder-community-bank remains available with declared backup
+PASS service backup does not add AI to a conventional bank
+PASS overlapping exercise is rejected
+PASS active exercise keeps topology fixed
+PASS unguarded power variant starts
+PASS CIV-001 follows only its declared failed service paths
+PASS AIC-001 follows only its declared failed service paths
+PASS builder-community-bank follows only its declared failed service paths
+PASS hospital initially uses its finite reserve and independent power backup
+PASS hospital degrades only after modeled water reserve exhaustion
+PASS cross-organization incident expands with measured evidence
+PASS staff complete scoped cooperative status reviews
+PASS city administrator receives verified local service observations
+PASS active cross-sector incident restores:
+PASS snapshot preserves services, phases, graph and response provenance
+PASS forged availability fails atomic restore
+PASS snapshot cannot invent a dependency path
+PASS severity cannot exceed evidenced organizations
+PASS restored graph cannot omit a declared service path
+PASS malformed incident evidence fails atomic restore
+PASS staff execution cannot acquire another employer's role
+PASS response audit cannot erase a completed delivery
+PASS malformed response records fail atomic restore
+PASS consumer projection cannot survive a missing active exercise
+PASS controller can restore the fictional source
+PASS measured recovery closes the multi-sector incident
+PASS resolved exercise releases the bank's temporary process model
+PASS resolved history remains restorable
+PASS telecom source has a separate curated exercise
+PASS unprotected communications affect connected public and business services
+PASS local conventional water control prevents invented telecom-driven clinical outages
+PASS builder inclusion flag preserves an out-of-scope business
+PASS curated comparison creates three private variants
+PASS baseline deterministic replay matches
+PASS defense_enabled deterministic replay matches
+PASS defense_disabled deterministic replay matches
+PASS comparison measures the bank's actual backup effect
+PASS comparison contains measured clinical service impact
+PASS private comparison preserves the live society and process state
+PASS replay detects a changed defense input
+PASS older snapshots initialize the new sector runtime
+PASS reset clears sector exercises and history
+PASS temporary adapters release their recorder cycles
+PASS classroom supports the four-business, sixteen-staff authoring limit
+PASS largest classroom propagates within the bounded service graph
+PASS multi-business graph survives JSON key ordering on save/load
+SECTOR_TESTS 57 checks, 0 failures

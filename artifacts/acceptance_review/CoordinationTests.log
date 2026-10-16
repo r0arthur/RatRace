@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS executed shared objective fixtures exist
+PASS shared metadata accepts the bounded coordination projection
+PASS objective ownership loads with its confirmed world
+PASS handover updates ownership without changing domain state
+PASS older metadata cannot roll back ownership at the same world revision
+PASS domain closure updates evidence while objective completion stays explicit
+PASS same-revision ownership conflict fails closed without cache replacement
+PASS invalid duplicate evidence cannot replace the confirmed cache
+PASS invalid budget evidence cannot replace the confirmed cache
+PASS invalid revision evidence cannot replace the confirmed cache
+PASS invalid root evidence cannot replace the confirmed cache
+PASS invalid closure evidence cannot replace the confirmed cache
+PASS invalid phase evidence cannot replace the confirmed cache
+PASS invalid owner evidence cannot replace the confirmed cache
+PASS invalid status evidence cannot replace the confirmed cache
+PASS invalid extra evidence cannot replace the confirmed cache
+PASS invalid completion evidence cannot replace the confirmed cache
+PASS viewer can inspect the same completed objective
+PASS direct viewer callbacks cannot enqueue objective mutations
+PASS disconnected objective inspection grants no local authority
+COORDINATION: 20 checks, 0 failures

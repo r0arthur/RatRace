@@ -14,6 +14,7 @@ var objectives: TeamObjectiveControls
 var reports: TeamReportControls
 var chat: TeamChatControls
 var readiness: SessionReadinessControls
+var acceptance: AcceptanceReportControls
 var content_scroll: ScrollContainer
 var _dirty := true
 
@@ -48,6 +49,9 @@ func _ready() -> void:
 	readiness = SessionReadinessControls.new()
 	readiness.hud = hud
 	content.add_child(readiness)
+	acceptance = AcceptanceReportControls.new()
+	acceptance.hud = hud
+	content.add_child(acceptance)
 	team = _label(content)
 	var team_actions := HBoxContainer.new()
 	content.add_child(team_actions)

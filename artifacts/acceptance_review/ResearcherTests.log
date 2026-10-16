@@ -1,0 +1,28 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS actual distinct two-client packets exist
+PASS both confirmed client packets load
+PASS both clients observe the exact same authoritative world
+PASS viewer identity has confirmed read-only permissions
+PASS operator identity is distinct and can request mutations
+PASS confirmed status names the viewer and role
+PASS bounded roster and committed provenance are available
+PASS viewer action never queues or changes cached state
+PASS viewer control never queues or changes cached state
+PASS viewer reset never queues or changes cached state
+PASS viewer restore never queues or changes cached state
+PASS viewer can request a fresh confirmed snapshot
+PASS operator command waits for backend confirmation
+PASS invalid role metadata fails closed before replacing the world
+PASS invalid flag metadata fails closed before replacing the world
+PASS invalid identity metadata fails closed before replacing the world
+PASS invalid missing_session metadata fails closed before replacing the world
+PASS invalid roster metadata fails closed before replacing the world
+PASS invalid receipt_identity metadata fails closed before replacing the world
+PASS invalid receipt_count metadata fails closed before replacing the world
+PASS invalid receipt_clock metadata fails closed before replacing the world
+PASS invalid future_generation metadata fails closed before replacing the world
+PASS invalid future_revision metadata fails closed before replacing the world
+PASS shared viewer presentation cannot advance simulation
+PASS disconnection preserves a read-only confirmed cache
+RESEARCHER_TESTS 25 checks, 0 failures

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "kind": "lan_acceptance_pair",
+  "left_report_id": "ffd73a10938c457a9bf0aa02137c903b",
+  "right_report_id": "f9a5fcd9e14b4ffeaaa67e379c99fdf8",
+  "checks": [
+    {
+      "id": "same_run_scope",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "distinct_roles",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "reciprocal_observations",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "reconnect_scopes",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "client_results",
+      "status": "not_run",
+      "reason": "not_attempted"
+    },
+    {
+      "id": "same_revision_snapshot",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "real_network_both",
+      "status": "not_run",
+      "reason": "asgi_only"
+    },
+    {
+      "id": "distinct_network_sources",
+      "status": "not_run",
+      "reason": "local_only"
+    },
+    {
+      "id": "unlisted_peer",
+      "status": "not_run",
+      "reason": "requires_external_peer"
+    },
+    {
+      "id": "physical_two_machines",
+      "status": "not_run",
+      "reason": "manual_verification"
+    }
+  ],
+  "outcome": "incomplete",
+  "authenticity": "unsigned_observation",
+  "checksum": "a468b56b0657835c0d2be0eba43e701efdbec6e1c5cc7d9e5878e43306679092"
+}

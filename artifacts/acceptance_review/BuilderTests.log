@@ -1,0 +1,72 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS builder initializes offline
+PASS bank fixture passes the closed configuration contract
+PASS RatRace fixture cannot author a different active world
+PASS type fails fixture validation
+PASS type cannot mutate the world
+PASS core_model fails fixture validation
+PASS core_model cannot mutate the world
+PASS brain fails fixture validation
+PASS brain cannot mutate the world
+PASS plot fails fixture validation
+PASS plot cannot mutate the world
+PASS staff fails fixture validation
+PASS staff cannot mutate the world
+PASS provider fails fixture validation
+PASS provider cannot mutate the world
+PASS service fails fixture validation
+PASS service cannot mutate the world
+PASS redundancy fails fixture validation
+PASS redundancy cannot mutate the world
+PASS scope fails fixture validation
+PASS scope cannot mutate the world
+PASS path fails fixture validation
+PASS path cannot mutate the world
+PASS status fails fixture validation
+PASS status cannot mutate the world
+PASS schedule fails fixture validation
+PASS schedule cannot mutate the world
+PASS duplicate_key fails fixture validation
+PASS duplicate_key cannot mutate the world
+PASS duplicate_plot fails fixture validation
+PASS duplicate_plot cannot mutate the world
+PASS duplicate_model fails fixture validation
+PASS duplicate_model cannot mutate the world
+PASS challenge fails fixture validation
+PASS challenge cannot mutate the world
+PASS numeric_synthetic fails fixture validation
+PASS numeric_synthetic cannot mutate the world
+PASS visitor cannot author the world
+PASS bank placement commits through the adapter
+PASS placement action ID is idempotent
+PASS reimport of the same configuration is a no-op
+PASS bank stays conventional with zero core AI services
+PASS bank core contains a conventional IT system
+PASS AI employees are independently assigned to the bank
+PASS new staff join existing society routines
+PASS WTP-001 retains its protected facility state
+PASS AIC-001 retains its protected facility state
+PASS CIV-001 retains its protected facility state
+PASS PWR-001 retains its protected facility state
+PASS TEL-001 retains its protected facility state
+PASS HSP-001 retains its protected facility state
+PASS placement preserves company, incident and research state
+PASS AI-native building and scoped challenge references can be configured
+PASS building services and employee identities remain separate
+PASS hybrid facility type is supported
+PASS occupied plots reject a second owner
+PASS import cannot silently rewrite a placed business
+PASS later batch conflict cannot partially place an earlier valid facility
+PASS fourth reserved plot is available within the facility budget
+PASS all occupied plots prevent over-budget creation
+PASS export contains a portable four-facility configuration
+PASS export imports into a fresh world repeatably
+PASS builder entities and assignments survive a disk snapshot:
+PASS snapshot preserves the authored configuration
+PASS snapshot cannot turn a traditional bank into an AI core
+PASS builder snapshot requires creation evidence
+PASS snapshot cannot move authored content outside its RatRace scope
+PASS version-five snapshots initialize an empty builder
+PASS world reset removes authored content
+BUILDER_TESTS 69 checks, 0 failures

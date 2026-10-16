@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS team panel attributes actual confirmed messages to both authenticated roles
+PASS chat markup and commands are literal display text
+PASS message controls have a character bound, keyboard focus and selectable history
+PASS recorded packets cannot enable a send without a live chat socket
+PASS matching host confirmation clears the submitted UI draft
+PASS disabled send cannot enter either chat or world command queues
+PASS disconnect labels cached messages and disables sending
+PASS generation change clears both transcript and draft in the visible panel
+PASS offline play has no shared chat controls or stale private messages
+PASS returning offline retains one local authority
+TEAM_CHAT_SCENE_TESTS 10 checks, 0 failures

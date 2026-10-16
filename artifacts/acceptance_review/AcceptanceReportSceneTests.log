@@ -1,0 +1,28 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+COMPANY_WORLD 8 independent campuses in 6 cities / 3 new country islands
+INTERIOR_INVENTORY 243 walkable rooms, 385 regional people
+VISUAL_BATCHES 18199 static sources into 1355 batches
+PASS actual team panel provides offline acceptance review
+PASS review text supports plain selectable keyboard access
+PASS open button presents the local multi-file import dialog
+PASS actual file-selection signal renders incomplete ASGI evidence
+PASS local preflight retains absent scope and pending result labels
+PASS synthetic input is visibly separate from network evidence
+PASS honest failed report is reviewable with its failed check
+PASS unordered pair and source files render only after recomputing all joins
+PASS pair without sources preserves the complete previous review
+PASS checksummed pair with wrong source IDs cannot replace evidence
+PASS corrupt file leaves the last valid pair and details intact
+PASS rejection feedback exposes neither untrusted content nor file paths
+PASS oversized file is rejected before parsing and retains the prior view
+PASS invalid selection size changes no displayed evidence
+PASS offline imports preserve world state, saves and the single local authority
+PASS fabricated network fixture stays an unsigned recorded claim in the actual UI
+PASS even a claimed-network pair cannot certify deployment or physical checks
+PASS recorded operator role never grants permissions to the disconnected viewer
+PASS imports do not reconnect channels, replay pending requests or change chat/status caches
+PASS existing team-report and public-status controls remain available
+PASS existing clipboard control retains truthful headless feedback
+PASS clear button drops only the local acceptance view
+ACCEPTANCE_REPORT_SCENES: 22 checks, 0 failures

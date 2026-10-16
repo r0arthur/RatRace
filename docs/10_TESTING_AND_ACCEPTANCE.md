@@ -166,3 +166,11 @@ Next recommended task:
 - Bound duration, operations, frames, queues, body sizes and report sizes. Close/cancel pending work, preserve unexecuted checks, and refuse existing output files.
 - Validate closed unsigned report shapes, checksum, counters, scope/receipt metadata and result inventories. Omit credentials/private paths/raw errors/payloads. Local, ASGI, synthetic and real-network records must retain distinct provenance.
 - Compare two reports without certifying physical machines or unlisted-peer refusal from allowed-client observations. Leave those checks pending and keep actual live LAN/Docker limits explicit.
+
+## Milestone 23 — In-game acceptance review
+
+- Validate bounded UTF-8 files, strict JSON syntax, duplicate decoded keys, closed shapes, integer counters, checksums, inventories, transport consistency and source scopes before replacing the current review.
+- Require a pair and both client files together. Recompute every paired check and preserve the previous report, sources and detail text on any failure. Accept honestly failed/incomplete observations without promoting their results.
+- Demonstrate actual team-panel file selection and labels for local/ASGI/synthetic/claimed-network records, manual pending checks, failed checks and corrupt imports. Keep text plain, selectable and keyboard accessible.
+- Show that imports/clear cannot mutate the world, assume a recorded role, reconnect channels, replay pending requests or change chat/readiness caches. Preserve offline play and existing report/clipboard controls.
+- Run AcceptanceReportTests, AcceptanceReportSceneTests, Python contract vectors, full regressions and the independent acceptance-review validator. Retain genuine graphical captures only when executed; distinguish local review from live LAN acceptance. See [review controls and limits](39_IN_GAME_ACCEPTANCE_REVIEW.md).

@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "kind": "lan_acceptance_client",
+  "report_id": "ffd73a10938c457a9bf0aa02137c903b",
+  "run_id": "a22ca22ca22ca22ca22ca22ca22ca22c",
+  "node_label": "machine-0",
+  "transport": "real_network",
+  "endpoint": "wss://192.168.50.10:8765/v1/worlds/district-zero/stream",
+  "certificate_sha256": "0824c7018df7ead29a8c5bec056803de3c74d005f7b6884310f293987804d6d0",
+  "researcher": {
+    "researcher_id": "researcher-lee",
+    "role": "operator"
+  },
+  "peer_id": "researcher-sam",
+  "peer_report_id": "f9a5fcd9e14b4ffeaaa67e379c99fdf8",
+  "source_ip": "192.168.50.11",
+  "tls_version": "TLSv1.3",
+  "scopes": [
+    {
+      "channel": "world",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 0,
+      "snapshot_digest": "39c10bb95ad1f0e18734b41adaa86dbef7e51a0022640a90aeb36964f0d7e1d3"
+    },
+    {
+      "channel": "regions",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 0,
+      "snapshot_digest": ""
+    },
+    {
+      "channel": "presence",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 1,
+      "snapshot_digest": ""
+    },
+    {
+      "channel": "chat",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 0,
+      "snapshot_digest": ""
+    }
+  ],
+  "reconnect_scopes": [
+    {
+      "channel": "world",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 0,
+      "snapshot_digest": "39c10bb95ad1f0e18734b41adaa86dbef7e51a0022640a90aeb36964f0d7e1d3"
+    },
+    {
+      "channel": "regions",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 0,
+      "snapshot_digest": ""
+    },
+    {
+      "channel": "presence",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 5,
+      "snapshot_digest": ""
+    },
+    {
+      "channel": "chat",
+      "authority_id": "cc56683f-a55f-4c3c-8d5e-b0e0f6a4dfc6",
+      "generation": 0,
+      "cursor": 2,
+      "snapshot_digest": ""
+    }
+  ],
+  "checks": [
+    {
+      "id": "bundle_valid",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "run_budget",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "trusted_tls",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "world",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "regions",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "presence",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "chat",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "scope_consistency",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "peer_presence",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "own_chat_marker",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "peer_chat_marker",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "viewer_mutation_refused",
+      "status": "not_run",
+      "reason": "operator_not_probed"
+    },
+    {
+      "id": "reconnect_world",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "reconnect_regions",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "reconnect_presence",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "reconnect_chat",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "http_missing_credential",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "http_bad_credential",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "http_wrong_host",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "http_wrong_origin",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "ws_missing_world",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "ws_missing_regions",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "ws_missing_presence",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "ws_missing_chat",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "ws_wrong_origin",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "untrusted_certificate",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "id": "unlisted_peer",
+      "status": "not_run",
+      "reason": "requires_external_peer"
+    },
+    {
+      "id": "physical_two_machines",
+      "status": "not_run",
+      "reason": "manual_verification"
+    }
+  ],
+  "outcome": "incomplete",
+  "authenticity": "unsigned_observation",
+  "checksum": "a92416458b0169074b5fff3de0a139b96fcd0988117b0b3e77561bb4365d9545"
+}

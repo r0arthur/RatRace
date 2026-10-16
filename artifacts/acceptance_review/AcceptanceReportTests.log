@@ -1,0 +1,125 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS cross-runtime parser: actual_asgi_operator
+PASS cross-runtime parser: actual_asgi_viewer_pretty
+PASS cross-runtime parser: actual_local_preflight
+PASS cross-runtime parser: actual_pair
+PASS cross-runtime parser: synthetic_provenance
+PASS cross-runtime parser: honest_failed_client
+PASS cross-runtime parser: maximum_counter
+PASS cross-runtime parser: minimum_private_port
+PASS cross-runtime parser: maximum_private_port
+PASS cross-runtime parser: python_scope_default
+PASS cross-runtime parser: escaped_key
+PASS cross-runtime parser: unknown_root_field
+PASS cross-runtime parser: unknown_profile_field
+PASS cross-runtime parser: unknown_scope_field
+PASS cross-runtime parser: unknown_check_field
+PASS cross-runtime parser: bad_version
+PASS cross-runtime parser: bad_kind
+PASS cross-runtime parser: bad_authenticity
+PASS cross-runtime parser: bad_role
+PASS cross-runtime parser: self_peer
+PASS cross-runtime parser: unbounded_node
+PASS cross-runtime parser: bad_identity
+PASS cross-runtime parser: newline_identity
+PASS cross-runtime parser: newline_node
+PASS cross-runtime parser: newline_endpoint
+PASS cross-runtime parser: newline_report_id
+PASS cross-runtime parser: newline_certificate
+PASS cross-runtime parser: newline_authority
+PASS cross-runtime parser: missing_peer_nonce
+PASS cross-runtime parser: public_endpoint
+PASS cross-runtime parser: loopback_endpoint
+PASS cross-runtime parser: dns_endpoint
+PASS cross-runtime parser: endpoint_credentials
+PASS cross-runtime parser: endpoint_query
+PASS cross-runtime parser: noncanonical_address
+PASS cross-runtime parser: noncanonical_port
+PASS cross-runtime parser: privileged_port
+PASS cross-runtime parser: asgi_network_source
+PASS cross-runtime parser: asgi_tls_claim
+PASS cross-runtime parser: tls_refusal_claim
+PASS cross-runtime parser: manual_promotion
+PASS cross-runtime parser: external_peer_promotion
+PASS cross-runtime parser: unknown_reason
+PASS cross-runtime parser: pass_with_reason
+PASS cross-runtime parser: fail_without_reason
+PASS cross-runtime parser: missing_check
+PASS cross-runtime parser: duplicate_check
+PASS cross-runtime parser: reordered_checks
+PASS cross-runtime parser: duplicate_channel
+PASS cross-runtime parser: missing_positive_scope
+PASS cross-runtime parser: missing_reconnect_scope
+PASS cross-runtime parser: bad_scope_join
+PASS cross-runtime parser: bad_world_digest
+PASS cross-runtime parser: nonworld_digest
+PASS cross-runtime parser: negative_counter
+PASS cross-runtime parser: counter_overflow
+PASS cross-runtime parser: boolean_counter
+PASS cross-runtime parser: float_counter
+PASS cross-runtime parser: null_scopes
+PASS cross-runtime parser: checksum_corruption
+PASS cross-runtime parser: outcome_laundering
+PASS cross-runtime parser: duplicate_root
+PASS cross-runtime parser: duplicate_escaped_key
+PASS cross-runtime parser: duplicate_nested_key
+PASS cross-runtime parser: trailing_comma
+PASS cross-runtime parser: extra_document
+PASS cross-runtime parser: exponent_counter
+PASS cross-runtime parser: leading_zero_counter
+PASS cross-runtime parser: huge_integer_before_normalization
+PASS cross-runtime parser: negative_zero_integer
+PASS cross-runtime parser: over_depth
+PASS cross-runtime parser: oversized
+PASS cross-runtime parser: not_json
+PASS cross-runtime parser: array_root
+PASS cross-runtime parser: null_root
+PASS cross-runtime parser: fixture_claimed_network_client
+PASS cross-runtime parser: fixture_claimed_network_pair
+PASS cross-runtime parser: claimed_network_missing_tls
+PASS cross-runtime parser: claimed_network_public_source
+PASS cross-runtime parser: pair_shape_valid_wrong_sources
+PASS cross-runtime parser: pair_manual_promotion
+PASS Python comparison oracle: actual_asgi_pair
+PASS atomic unordered pair and sources: actual_asgi_pair
+PASS Python comparison oracle: different_run
+PASS atomic unordered pair and sources: different_run
+PASS Python comparison oracle: different_certificate
+PASS atomic unordered pair and sources: different_certificate
+PASS Python comparison oracle: different_endpoint
+PASS atomic unordered pair and sources: different_endpoint
+PASS Python comparison oracle: same_role
+PASS atomic unordered pair and sources: same_role
+PASS Python comparison oracle: missing_reciprocity
+PASS atomic unordered pair and sources: missing_reciprocity
+PASS Python comparison oracle: different_node
+PASS atomic unordered pair and sources: different_node
+PASS Python comparison oracle: digest_conflict
+PASS atomic unordered pair and sources: digest_conflict
+PASS Python comparison oracle: different_revision
+PASS atomic unordered pair and sources: different_revision
+PASS Python comparison oracle: reconnect_failure
+PASS atomic unordered pair and sources: reconnect_failure
+PASS Python comparison oracle: reconnect_scope_change
+PASS atomic unordered pair and sources: reconnect_scope_change
+PASS Python comparison oracle: failed_client
+PASS atomic unordered pair and sources: failed_client
+PASS Python comparison oracle: pending_client
+PASS atomic unordered pair and sources: pending_client
+PASS Python comparison oracle: synthetic_pair
+PASS atomic unordered pair and sources: synthetic_pair
+PASS Python comparison oracle: fixture_claimed_network
+PASS atomic unordered pair and sources: fixture_claimed_network
+PASS Python comparison oracle: fixture_same_network_source
+PASS atomic unordered pair and sources: fixture_same_network_source
+PASS pair alone cannot assert joined evidence
+PASS two unpaired clients cannot become a paired report
+PASS missing right source is refused
+PASS multiple summaries are refused
+PASS rechecksummed false paired claims disagree with their actual sources
+PASS reused report ID cannot hide a changed run scope
+PASS ASGI provenance, manual checks and unsigned limits are explicit
+PASS pair details retain both clients, scope cursors/digests and individual results
+PASS missing local file fails without exposing a path
+ACCEPTANCE_REPORT: 122 checks, 0 failures

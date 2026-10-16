@@ -1,0 +1,31 @@
+{
+  "godot": {
+    "initial_full_run_checks": 1752,
+    "final_checks": 1760,
+    "suites": 40,
+    "final_review_reruns": [
+      "AcceptanceReportTests",
+      "AcceptanceReportSceneTests"
+    ],
+    "all_passed": true
+  },
+  "backend": {
+    "full_suite_tests": 548,
+    "final_contract_tests": 98,
+    "additional_contract_vectors_after_full_collection": 8,
+    "all_passed": true
+  },
+  "independent_validators": {
+    "passed": 23,
+    "total": 23
+  },
+  "editor_import_passed": true,
+  "default_game_smoke_frames": 120,
+  "default_game_smoke_passed": true,
+  "headless_preview_passed": true,
+  "native_graphical_preview_executed": true,
+  "native_graphical_renderer": "Compatibility",
+  "live_lan_executed": false,
+  "docker_acceptance_executed": false,
+  "save_version": 10
+}

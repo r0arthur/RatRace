@@ -43,7 +43,9 @@ The visual upgrade adds stepped tower rooflines, glass and masonry facades, roof
 
 **Milestone 21** adds a four-channel session status view, independent recovery controls, a public status copy, local LAN bundle preflight and a guided two-machine check procedure. See [session readiness](docs/37_SHARED_SESSION_READINESS.md).
 
-**Milestone 22** adds an explicitly invoked private LAN acceptance runner with four-channel probes, reconnect/refusal checks, sanitized client reports and paired review. See [runner usage and verification limits](docs/38_PRIVATE_LAN_ACCEPTANCE_RUNNER.md). Proposed next: Milestone 23, read-only acceptance report review in the game.
+**Milestone 22** adds an explicitly invoked private LAN acceptance runner with four-channel probes, reconnect/refusal checks, sanitized client reports and paired review. See [runner usage and verification limits](docs/38_PRIVATE_LAN_ACCEPTANCE_RUNNER.md).
+
+**Milestone 23** adds offline read-only review of acceptance reports in the team panel. Open one client report, or select a pair and both sources together; corrupt imports preserve the current review. Transport provenance and pending physical-network checks remain explicit. See [acceptance review controls](docs/39_IN_GAME_ACCEPTANCE_REVIEW.md). Proposed next: Milestone 24, reproducible desktop packaging and release checks.
 
 ## Independent companies and international travel
 
@@ -107,6 +109,9 @@ bash scripts/launch.sh test-population-scenes # existing bodies, personal UI and
 bash scripts/launch.sh preview-capacity # paused offline capacity and recovery demo
 bash scripts/launch.sh test-capacity # stock/queue balances, authority and replay
 bash scripts/launch.sh test-capacity-scenes # history chart and confirmed backend projections
+bash scripts/launch.sh test-acceptance-reports # bounded acceptance parser and Python comparison parity
+bash scripts/launch.sh test-acceptance-report-scenes # actual file import, atomic failure and session isolation
+bash scripts/launch.sh preview-acceptance-reports # recorded ASGI, failed and corrupt report review
 bash scripts/launch.sh test-team-reports # portable report integrity and viewer permissions
 bash scripts/launch.sh test-team-report-scenes # export, file round trip and offline isolation
 bash scripts/launch.sh preview-team-reports # recorded portable team report

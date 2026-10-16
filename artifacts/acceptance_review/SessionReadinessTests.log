@@ -1,0 +1,54 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS offline status has four bounded channels and grants no remote authority
+PASS offline status cannot create a remote connection
+PASS unconfirmed backend does not advertise its default local operator identity
+PASS recorded validated snapshots on closed sockets are caches, not live readiness
+PASS subordinate readiness waits for the current world connection
+PASS cached identity comes from the authenticated world profile
+PASS synthetic open-transport observation allows viewer communication readiness without world operation
+PASS even all-ready channels cannot certify two-machine LAN acceptance
+PASS current validated world channel needs no retry
+PASS current validated regions channel needs no retry
+PASS current validated presence channel needs no retry
+PASS current validated chat channel needs no retry
+PASS open world socket without a validated baseline is not ready
+PASS open regions socket without a validated baseline is not ready
+PASS failure of regions preserves world readiness
+PASS open presence socket without a validated baseline is not ready
+PASS failure of presence preserves world readiness
+PASS open chat socket without a validated baseline is not ready
+PASS failure of chat preserves world readiness
+PASS stale regions authority/generation/identity cannot appear ready
+PASS stale presence authority/generation/identity cannot appear ready
+PASS stale chat authority/generation/identity cannot appear ready
+PASS configured address and pending handshake are visibly distinct
+PASS duplicate chat identity shows explicit takeover recovery without disabling other channels
+PASS operator availability is a read-only projection, not a role or world mutation
+PASS local backend identity cannot rejoin shared channels
+PASS actionable bounded guidance exists for address
+PASS actionable bounded guidance exists for credential
+PASS actionable bounded guidance exists for trust
+PASS actionable bounded guidance exists for protocol
+PASS actionable bounded guidance exists for timeout
+PASS actionable bounded guidance exists for session_policy
+PASS actionable bounded guidance exists for connect_failed
+PASS actionable bounded guidance exists for send
+PASS actionable bounded guidance exists for resync
+PASS immediate connection failure is retained before any baseline exists
+PASS closed-before-first-packet failure is observed and attempt count stays bounded
+PASS generic disconnect cannot erase a known policy refusal
+PASS valid baseline clears the previous connection issue
+PASS public status omits raw errors, headers and chat content with a fixed-size projection
+PASS unknown and world-disconnected retry requests are refused
+PASS region retry retains selection and schedules only a regional reconnect
+PASS region recovery preserves world, chat, presence and domain state
+PASS chat rejoin leaves other channels and confirmed chat history intact
+PASS a new world generation releases a prior presence takeover block
+PASS world retry cancels unconfirmed commands and schedules a fresh handshake
+PASS world retry preserves confirmed caches and private connection configuration
+PASS invalid configured endpoint cannot be retried or echoed
+PASS configuration rejection preserves domain cache and redacts private arguments
+PASS local LAN credential failure has a specific safe recovery hint
+PASS local missing-trust failure is diagnosed without exposing the certificate path
+SESSION_READINESS_TESTS 51 checks, 0 failures
